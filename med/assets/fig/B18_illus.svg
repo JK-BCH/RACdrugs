@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>유출로를 둘로 나누는 과정과 어긋난 모습</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="420" fill="#fff"/>
+<defs></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">심장에서 나가는 관 하나가 둘로 나뉜다</text>
+<path d="M66 96H134V214H66Z" fill="#a98acb" stroke="#7a2d22" stroke-width="3"/><path d="M68 112C96 120 96 150 80 176C74 190 70 200 68 212ZM132 100C108 112 106 146 118 170C126 186 130 200 132 212Z" fill="#f6dfa0" stroke="#a8863a" stroke-width="1.6"/>
+<path d="M30 214C22 274 60 318 100 326C142 318 178 274 170 214Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><path d="M42 214C38 264 66 300 93 306V248L93 214Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.4"/><path d="M158 214C162 264 134 300 107 306V214Z" fill="#e8644f" stroke="#7a2d22" stroke-width="1.4"/>
+<rect x="91" y="215" width="18" height="30" fill="#a98acb"/>
+<text x="68" y="264" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<text x="132" y="264" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<circle cx="30" cy="90" r="8" fill="#8a6d00" stroke="#fff"/>
+<circle cx="24" cy="122" r="8" fill="#8a6d00" stroke="#fff"/>
+<circle cx="170" cy="90" r="8" fill="#8a6d00" stroke="#fff"/>
+<circle cx="178" cy="122" r="8" fill="#8a6d00" stroke="#fff"/>
+<path d="M40 92C52 96 58 104 72 122" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M40 92C52 96 58 104 72 122" fill="none" stroke="#8a6d00" stroke-width="3" marker-end="url(#m8a6d00)"/>
+<path d="M160 92C150 96 142 102 128 116" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M160 92C150 96 142 102 128 116" fill="none" stroke="#8a6d00" stroke-width="3" marker-end="url(#m8a6d00)"/>
+<text x="100" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">신경능선세포가 들어온다</text>
+<path d="M196 190 L238 190" fill="none" stroke="#444444" stroke-width="5" marker-end="url(#m444444)"/>
+<path d="M256 214C248 274 286 318 326 326C368 318 404 274 396 214Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><path d="M268 214C264 264 292 300 319 306V214L319 214Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.4"/><path d="M384 214C388 264 360 300 333 306V214Z" fill="#e8644f" stroke="#7a2d22" stroke-width="1.4"/>
+<text x="294" y="264" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<text x="358" y="264" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M356 214C352 180 300 160 300 130V84" stroke="#333" stroke-width="30.4"/><path d="M356 214C352 180 300 160 300 130V84" stroke="#e8644f" stroke-width="28"/><path d="M356 214C352 180 300 160 300 130V84" stroke="#f7a99b" stroke-width="7.8" transform="translate(-5.6 -3.4)"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M296 214C300 180 352 164 356 130V84" stroke="#333" stroke-width="30.4"/><path d="M296 214C300 180 352 164 356 130V84" stroke="#7fb0d6" stroke-width="28"/><path d="M296 214C300 180 352 164 356 130V84" stroke="#c4dcee" stroke-width="7.8" transform="translate(-5.6 -3.4)"/></g>
+<text x="288" y="72" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">대동맥</text>
+<text x="372" y="72" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐동맥</text>
+<text x="100" y="350" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">한 관 안의 두 융기</text>
+<text x="326" y="350" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">나선으로 돌며 갈라진다</text>
+<rect x="428" y="64" width="412" height="250" rx="8" fill="#fbfaf7" stroke="#bbb" stroke-width="1.6"/>
+<text x="446" y="92" text-anchor="start" font-size="15" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">이 과정에서 같이 봐야 할 네 가지</text>
+<circle cx="456" cy="121" r="7" fill="#8a6d00"/>
+<text x="472" y="126" text-anchor="start" font-size="14.5" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">신경능선세포</text>
+<text x="472" y="146" text-anchor="start" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">관을 가르는 벽이 된다</text>
+<circle cx="456" cy="169" r="7" fill="#1f4e9c"/>
+<text x="472" y="174" text-anchor="start" font-size="14.5" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">앞쪽 이차심장영역(SHF)</text>
+<text x="472" y="194" text-anchor="start" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">유출로와 우심실의 길이를 늘린다</text>
+<circle cx="456" cy="217" r="7" fill="#b3261e"/>
+<text x="472" y="222" text-anchor="start" font-size="14.5" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">인두활동맥</text>
+<text x="472" y="242" text-anchor="start" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">대동맥활과 큰 가지가 된다</text>
+<circle cx="456" cy="265" r="7" fill="#6b3fa0"/>
+<text x="472" y="270" text-anchor="start" font-size="14.5" font-weight="700" fill="#6b3fa0" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">TBX1(22q11.2)</text>
+<text x="472" y="290" text-anchor="start" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">인두활과 SHF에서 일하고 신경능선과 신호를 주고받는다</text>
+<text x="16" y="380" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. 오른쪽 그림은 심실중격까지 닫힌 뒤의 모습이다. 나뉘지 않으면 총동맥간이, 고르지 않게 나뉘면 활로 사징 등이 생긴다.</text>
+<text x="16" y="400" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모든 그림을 직접 그렸다.</text>
+</svg>

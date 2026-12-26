@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 760" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>우심실이 후부하에 적응하다가 풀리는 모습</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="760" fill="#fff"/>
+<defs></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">우심실은 먼저 두꺼워지고, 버티지 못하면 늘어난다</text>
+<rect x="20" y="48" width="262" height="526" rx="12" fill="#fff" stroke="#0f5f5c" stroke-width="2"/>
+<text x="151" y="76" text-anchor="middle" font-size="19" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">정상</text>
+<text x="151" y="96" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">얇은 벽, 초승달 모양</text>
+<path d="M180 119C138 114 84 146 84 176S138 238 180 233Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/>
+<path d="M176 126C141 124 92 149 92 176S141 228 176 226Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="192" cy="176" r="60" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><circle cx="192" cy="176" r="38" fill="#e8644f" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="213" cy="197" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="167" cy="194" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="178" cy="149" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<text x="192" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#f6b3a6" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<text x="116.0" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#c4dcee" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<g transform="translate(40 300)"><path d="M34 96C30 170 56 236 128 254C200 246 228 170 220 96Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="36" y="34" width="77" height="64" rx="16" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="113" y="34" width="105" height="64" rx="16" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="43" y="42" width="63" height="52" rx="10" fill="#7fb0d6" stroke="#7a2d22" stroke-width="2"/><rect x="120" y="42" width="91" height="52" rx="10" fill="#e8644f" stroke="#7a2d22" stroke-width="2"/><path d="M41 104H103C103 140 106 190 118 236C75 222 41 170 41 104Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="2"/><path d="M121 104H200C202 160 180 216 144 232C124 190 121 140 121 104Z" fill="#e8644f" stroke="#7a2d22" stroke-width="2"/>
+<rect x="45" y="90" width="54" height="17" fill="#7fb0d6"/><path d="M43 99L72.0 113M101 99L72.0 113" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M43 99L72.0 113M101 99L72.0 113" stroke="#7a2d22" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="125" y="90" width="71" height="17" fill="#e8644f"/><path d="M123 99L160.5 113M198 99L160.5 113" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M123 99L160.5 113M198 99L160.5 113" stroke="#7a2d22" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<text x="112" y="370" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RA</text>
+<text x="200" y="373" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LA</text>
+<text x="114" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<text x="200" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<rect x="299" y="48" width="262" height="526" rx="12" fill="#fff" stroke="#8a6d00" stroke-width="2"/>
+<text x="430" y="76" text-anchor="middle" font-size="19" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">적응</text>
+<text x="430" y="96" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">두꺼운 벽, 비슷한 용적</text>
+<path d="M459 114C417 101 350 146 350 176S417 251 459 238Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/>
+<path d="M455 126C420 124 371 149 371 176S420 228 455 226Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="471" cy="176" r="60" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><circle cx="471" cy="176" r="38" fill="#e8644f" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="492" cy="197" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="446" cy="194" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="457" cy="149" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<text x="471" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#f6b3a6" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<text x="395.0" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#c4dcee" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<g transform="translate(319 300)"><path d="M20 96C16 170 56 236 128 254C200 246 228 170 220 96Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="22" y="34" width="93" height="64" rx="16" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="115" y="34" width="103" height="64" rx="16" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="29" y="42" width="79" height="52" rx="10" fill="#7fb0d6" stroke="#7a2d22" stroke-width="2"/><rect x="122" y="42" width="89" height="52" rx="10" fill="#e8644f" stroke="#7a2d22" stroke-width="2"/><path d="M46 104H105C105 140 108 190 118 227C88 213 46 170 46 104Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="2"/><path d="M123 104H200C202 160 180 216 144 232C126 190 123 140 123 104Z" fill="#e8644f" stroke="#7a2d22" stroke-width="2"/>
+<rect x="50" y="90" width="51" height="17" fill="#7fb0d6"/><path d="M48 99L75.5 113M103 99L75.5 113" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M48 99L75.5 113M103 99L75.5 113" stroke="#7a2d22" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="127" y="90" width="69" height="17" fill="#e8644f"/><path d="M125 99L161.5 113M198 99L161.5 113" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M125 99L161.5 113M198 99L161.5 113" stroke="#7a2d22" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<text x="394" y="370" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RA</text>
+<text x="481" y="373" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LA</text>
+<text x="396" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<text x="481" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<rect x="578" y="48" width="262" height="526" rx="12" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="709" y="76" text-anchor="middle" font-size="19" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">부적응</text>
+<text x="709" y="96" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">늘어난 우심실, 밀린 중격</text>
+<path d="M764 117C698 104 617 144 617 176S698 248 764 235Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/>
+<path d="M760 121C704 119 630 147 630 176S704 233 760 231Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.6"/>
+<path d="M764 116A60 60 0 0 1 764 236C739 236 747 206 741 176S739 116 764 116Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/>
+<path d="M764 138A38 38 0 0 1 764 214C750 214 756 195 760 176S750 138 764 138Z" fill="#e8644f" stroke="#7a2d22" stroke-width="1.6"/>
+<text x="776" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#f6b3a6" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<text x="689.0" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#c4dcee" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<g transform="translate(598 300)"><path d="M0 96C-4 170 56 236 128 254C200 246 228 170 220 96Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="2" y="8" width="115" height="90" rx="16" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="117" y="34" width="101" height="64" rx="16" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><rect x="9" y="16" width="101" height="78" rx="10" fill="#7fb0d6" stroke="#7a2d22" stroke-width="2"/><rect x="124" y="42" width="87" height="52" rx="10" fill="#e8644f" stroke="#7a2d22" stroke-width="2"/><path d="M10 104H107C137 140 140 190 127 235C77 221 10 170 10 104Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="2"/><path d="M125 104H200C202 160 180 216 153 232C158 190 155 140 125 104Z" fill="#e8644f" stroke="#7a2d22" stroke-width="2"/>
+<rect x="14" y="90" width="89" height="17" fill="#7fb0d6"/><path d="M12 99L46.5 113M105 99L70.5 113" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M12 99L46.5 113M105 99L70.5 113" stroke="#7a2d22" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="129" y="90" width="67" height="17" fill="#e8644f"/><path d="M127 99L162.5 113M198 99L162.5 113" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M127 99L162.5 113M198 99L162.5 113" stroke="#7a2d22" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<text x="656" y="339" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RA</text>
+<text x="762" y="373" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LA</text>
+<text x="642" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RV</text>
+<text x="772" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<path d="M656 442V358" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".9"/><path d="M656 442V358" fill="none" stroke="#6b3fa0" stroke-width="6" marker-end="url(#m6b3fa0)"/>
+<path d="M720 490 L758 490" fill="none" stroke="#444444" stroke-width="5" marker-end="url(#m444444)"/>
+<path d="M700 176 L736 176" fill="none" stroke="#444444" stroke-width="5" marker-end="url(#m444444)"/>
+<text x="38" y="264" text-anchor="start" font-size="13" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">위: 가로로 자른 면</text>
+<text x="38" y="284" text-anchor="start" font-size="13" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">아래: 네 방 단면</text>
+<path d="M284 318 L297 318" fill="none" stroke="#444444" stroke-width="5" marker-end="url(#m444444)"/>
+<path d="M563 318 L576 318" fill="none" stroke="#444444" stroke-width="5" marker-end="url(#m444444)"/>
+<rect x="20" y="588" width="262" height="80" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="151.0" y="615.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">정상</text>
+<text x="151.0" y="633.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">낮은 저항을 상대하는 방</text>
+<text x="151.0" y="651.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">얇은 벽으로 충분하다</text>
+<rect x="299" y="588" width="262" height="80" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="615.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Ees가 쉴 때 2–3배 오른다</text>
+<text x="430.0" y="633.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">먼저 닳는 것은 운동 때의 예비력</text>
+<text x="430.0" y="651.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">쉴 때는 멀쩡해 보인다</text>
+<rect x="578" y="588" width="262" height="80" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="709.0" y="615.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">판륜이 늘어 삼첨판이 샌다</text>
+<text x="709.0" y="633.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">중격이 왼쪽으로 밀려</text>
+<text x="709.0" y="651.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">좌심실이 덜 찬다</text>
+<text x="430" y="696" text-anchor="middle" font-size="15" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">그 결과: 심박출량이 줄고 정맥에 피가 고인다</text>
+<text x="16" y="724" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. 보라 화살표는 삼첨판 역류, 회색 화살표는 중격이 밀리는 방향이다. 벽 두께와 크기를 과장했다.</text>
+<text x="16" y="744" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모든 그림을 직접 그렸다.</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>들숨과 날숨에서 횡격막과 압력의 변화</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<defs></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">조용한 호흡: 들숨은 근육이, 날숨은 탄성반동이 한다</text>
+<rect x="20" y="48" width="400" height="430" rx="12" fill="#fff" stroke="#1f4e9c" stroke-width="2"/>
+<text x="40" y="78" text-anchor="start" font-size="19" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">들숨</text>
+<path d="M190 122C130 130 83 190 83 280V458C136 412 186 424 220 426C254 424 304 412 357 458V280C357 190 310 130 250 122Z" fill="#fbe3dc" stroke="#c98f80" stroke-width="7"/>
+<ellipse cx="108" cy="168" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="332" cy="168" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="84" cy="208" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="356" cy="208" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="73" cy="248" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="367" cy="248" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="70" cy="288" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="370" cy="288" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="70" cy="328" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="370" cy="328" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="70" cy="368" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="370" cy="368" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<path d="M83 458C136 412 186 424 220 426C254 424 304 412 357 458" fill="none" stroke="#b5483c" stroke-width="10" stroke-linecap="round"/>
+<path d="M194 150C150 142 99 200 99 286V422C130 390 170 392 198 404C204 300 200 200 194 150Z" fill="#f3b3b0" stroke="#8a4a4e" stroke-width="2.4"/>
+<path d="M246 150C290 142 341 200 341 286V422C310 390 270 392 242 404C236 300 240 200 246 150Z" fill="#f3b3b0" stroke="#8a4a4e" stroke-width="2.4"/>
+<path d="M220 66V176M220 176C204 196 180 204 162 232M220 176C236 196 260 204 278 232" fill="none" stroke="#5f7480" stroke-width="18" stroke-linecap="round"/><path d="M220 66V176M220 176C204 196 180 204 162 232M220 176C236 196 260 204 278 232" fill="none" stroke="#e6f1f6" stroke-width="14" stroke-linecap="round"/>
+<circle cx="150" cy="270" r="30" fill="#eaf5fc" stroke="#8d3f57" stroke-width="4"/>
+<circle cx="290" cy="270" r="30" fill="#eaf5fc" stroke="#8d3f57" stroke-width="4"/>
+<path d="M220 88V152" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9"/><path d="M220 88V152" fill="none" stroke="#1f4e9c" stroke-width="5" marker-end="url(#m1f4e9c)"/>
+<path d="M154 384V424" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9"/><path d="M154 384V424" fill="none" stroke="#b3261e" stroke-width="5" marker-end="url(#mb3261e)"/>
+<path d="M116 330H94" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M116 330H94" fill="none" stroke="#1f4e9c" stroke-width="4" marker-end="url(#m1f4e9c)"/>
+<path d="M286 384V424" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9"/><path d="M286 384V424" fill="none" stroke="#b3261e" stroke-width="5" marker-end="url(#mb3261e)"/>
+<path d="M324 330H346" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M324 330H346" fill="none" stroke="#1f4e9c" stroke-width="4" marker-end="url(#m1f4e9c)"/>
+<text x="220" y="462" text-anchor="middle" font-size="15" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">횡격막이 수축해 내려간다</text>
+<text x="402" y="78" text-anchor="end" font-size="15" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">공기가 들어온다</text>
+<text x="220" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐가 펴진다</text>
+<text x="150" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#1f4e9c" stroke="#eaf5fc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text x="290" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#1f4e9c" stroke="#eaf5fc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<rect x="440" y="48" width="400" height="430" rx="12" fill="#fff" stroke="#0f5f5c" stroke-width="2"/>
+<text x="460" y="78" text-anchor="start" font-size="19" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">날숨</text>
+<path d="M610 122C550 130 512 190 512 280V422C556 362 606 374 640 390C674 374 724 362 768 422V280C768 190 730 130 670 122Z" fill="#fbe3dc" stroke="#c98f80" stroke-width="7"/>
+<ellipse cx="535" cy="168" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="745" cy="168" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="512" cy="208" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="768" cy="208" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="502" cy="248" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="778" cy="248" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="499" cy="288" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="781" cy="288" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="499" cy="328" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="781" cy="328" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="499" cy="368" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<ellipse cx="781" cy="368" rx="11" ry="8" fill="#f3ead2" stroke="#8a7a55" stroke-width="1.6"/>
+<path d="M512 422C556 362 606 374 640 390C674 374 724 362 768 422" fill="none" stroke="#b5483c" stroke-width="10" stroke-linecap="round"/>
+<path d="M614 150C570 142 528 200 528 286V380C550 348 590 350 618 362C624 300 620 200 614 150Z" fill="#f3b3b0" stroke="#8a4a4e" stroke-width="2.4"/>
+<path d="M666 150C710 142 752 200 752 286V380C730 348 690 350 662 362C656 300 660 200 666 150Z" fill="#f3b3b0" stroke="#8a4a4e" stroke-width="2.4"/>
+<path d="M640 66V176M640 176C624 196 600 204 582 232M640 176C656 196 680 204 698 232" fill="none" stroke="#5f7480" stroke-width="18" stroke-linecap="round"/><path d="M640 66V176M640 176C624 196 600 204 582 232M640 176C656 196 680 204 698 232" fill="none" stroke="#e6f1f6" stroke-width="14" stroke-linecap="round"/>
+<circle cx="570" cy="270" r="23" fill="#eaf5fc" stroke="#8d3f57" stroke-width="4"/>
+<circle cx="710" cy="270" r="23" fill="#eaf5fc" stroke="#8d3f57" stroke-width="4"/>
+<path d="M640 152V88" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9"/><path d="M640 152V88" fill="none" stroke="#0f5f5c" stroke-width="5" marker-end="url(#m0f5f5c)"/>
+<path d="M574 424V388" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9"/><path d="M574 424V388" fill="none" stroke="#444444" stroke-width="5" marker-end="url(#m444444)"/>
+<path d="M532 330H556" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M532 330H556" fill="none" stroke="#0f5f5c" stroke-width="4" marker-end="url(#m0f5f5c)"/>
+<path d="M706 424V388" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9"/><path d="M706 424V388" fill="none" stroke="#444444" stroke-width="5" marker-end="url(#m444444)"/>
+<path d="M748 330H724" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M748 330H724" fill="none" stroke="#0f5f5c" stroke-width="4" marker-end="url(#m0f5f5c)"/>
+<text x="640" y="462" text-anchor="middle" font-size="15" font-weight="700" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">횡격막이 이완해 올라간다</text>
+<text x="822" y="78" text-anchor="end" font-size="15" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">공기가 나간다</text>
+<text x="640" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐가 줄어든다</text>
+<text x="570" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#0f5f5c" stroke="#eaf5fc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<text x="710" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#0f5f5c" stroke="#eaf5fc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<rect x="20" y="490" width="400" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="220.0" y="516.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">폐포압이 대기압보다 낮다</text>
+<text x="220.0" y="534.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">흉막압이 더 내려가 폐를 편다</text>
+<rect x="440" y="490" width="400" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="640.0" y="516.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">폐포압이 대기압보다 높다</text>
+<text x="640.0" y="534.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">늘어난 폐와 흉벽이 제자리로 돌아간다</text>
+<text x="16" y="568" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. 둥근 것은 크게 그린 폐포이고 −와 +는 대기압과 견준 폐포압이다. 움직임을 과장했다. 심장은 뺐다.</text>
+<text x="16" y="588" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모든 그림을 직접 그렸다.</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>압력 부하와 용적 부하가 만드는 두 가지 비대</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="660" fill="#fff"/>
+<defs></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">좌심실을 가로로 자른 면(왼쪽이 우심실)</text>
+<rect x="20" y="48" width="262" height="400" rx="12" fill="#fff" stroke="#0f5f5c" stroke-width="2"/>
+<text x="151" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">정상</text>
+<text x="151" y="96" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">대조군 6명</text>
+<path d="M166 151C129 146 78 177 78 206S129 266 166 261Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/>
+<path d="M162 158C131 156 86 180 86 206S131 256 162 254Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="178" cy="206" r="58" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><circle cx="178" cy="206" r="38" fill="#e8644f" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="199" cy="227" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="153" cy="224" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="164" cy="179" r="5.7" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<text x="178" y="211" text-anchor="middle" font-size="15" font-weight="700" fill="#222" stroke="#f6b3a6" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<text x="151" y="330" text-anchor="middle" font-size="15" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">벽과 내강의 기준</text>
+<text x="151" y="352" text-anchor="middle" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke"></text>
+<path d="M124 376v22M178 376v22" stroke="#444" stroke-width="3"/><path d="M124 381h21.6M124 393h21.6M178 381h-21.6M178 393h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M134.8 387h32.4" stroke="#c0504d" stroke-width="5"/>
+<text x="151" y="428" text-anchor="middle" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">근절</text>
+<rect x="299" y="48" width="262" height="400" rx="12" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="430" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">압력 부하</text>
+<text x="430" y="96" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">대동맥판협착, 고혈압</text>
+<path d="M432 151C394 146 350 177 350 206S394 266 432 261Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/>
+<path d="M428 158C397 156 358 180 358 206S397 256 428 254Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="457" cy="206" r="65" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><circle cx="457" cy="206" r="31" fill="#e8644f" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="475" cy="224" r="4.6" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="437" cy="221" r="4.6" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="446" cy="184" r="4.6" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<text x="457" y="211" text-anchor="middle" font-size="15" font-weight="700" fill="#222" stroke="#f6b3a6" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<text x="430" y="330" text-anchor="middle" font-size="15" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">벽이 두꺼워진다</text>
+<text x="430" y="352" text-anchor="middle" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">벽/반지름 비가 커진다</text>
+<path d="M403 356v22M457 356v22" stroke="#444" stroke-width="3"/><path d="M403 361h21.6M403 373h21.6M457 361h-21.6M457 373h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M413.8 367h32.4" stroke="#c0504d" stroke-width="5"/>
+<path d="M403 378v22M457 378v22" stroke="#444" stroke-width="3"/><path d="M403 383h21.6M403 395h21.6M457 383h-21.6M457 395h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M413.8 389h32.4" stroke="#c0504d" stroke-width="5"/>
+<path d="M403 400v22M457 400v22" stroke="#444" stroke-width="3"/><path d="M403 405h21.6M403 417h21.6M457 405h-21.6M457 417h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M413.8 411h32.4" stroke="#c0504d" stroke-width="5"/>
+<text x="430" y="440" text-anchor="middle" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">근절이 나란히 붙어 세포가 굵어진다</text>
+<rect x="578" y="48" width="262" height="400" rx="12" fill="#fff" stroke="#1f4e9c" stroke-width="2"/>
+<text x="709" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">용적 부하</text>
+<text x="709" y="96" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">승모판·대동맥판 역류</text>
+<path d="M684 151C646 146 610 177 610 206S646 266 684 261Z" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/>
+<path d="M680 158C649 156 618 180 618 206S649 256 680 254Z" fill="#7fb0d6" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="736" cy="206" r="84" fill="#d9776a" stroke="#7a2d22" stroke-width="2"/><circle cx="736" cy="206" r="55" fill="#e8644f" stroke="#7a2d22" stroke-width="1.6"/>
+<circle cx="767" cy="237" r="8.2" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="700" cy="232" r="8.2" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<circle cx="716" cy="167" r="8.2" fill="#d9776a" stroke="#7a2d22" stroke-width="1"/>
+<text x="736" y="211" text-anchor="middle" font-size="15" font-weight="700" fill="#222" stroke="#f6b3a6" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LV</text>
+<text x="709" y="330" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">내강이 넓어진다</text>
+<text x="709" y="352" text-anchor="middle" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">벽/반지름 비는 정상이다</text>
+<path d="M601 376v22M655 376v22" stroke="#444" stroke-width="3"/><path d="M601 381h21.6M601 393h21.6M655 381h-21.6M655 393h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M611.8 387h32.4" stroke="#c0504d" stroke-width="5"/>
+<path d="M655 376v22M709 376v22" stroke="#444" stroke-width="3"/><path d="M655 381h21.6M655 393h21.6M709 381h-21.6M709 393h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M665.8 387h32.4" stroke="#c0504d" stroke-width="5"/>
+<path d="M709 376v22M763 376v22" stroke="#444" stroke-width="3"/><path d="M709 381h21.6M709 393h21.6M763 381h-21.6M763 393h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M719.8 387h32.4" stroke="#c0504d" stroke-width="5"/>
+<path d="M763 376v22M817 376v22" stroke="#444" stroke-width="3"/><path d="M763 381h21.6M763 393h21.6M817 381h-21.6M817 393h-21.6" stroke="#2b8a3e" stroke-width="3"/><path d="M773.8 387h32.4" stroke="#c0504d" stroke-width="5"/>
+<text x="709" y="428" text-anchor="middle" font-size="13.5" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">근절이 길이 방향으로 늘어선다</text>
+<text x="20" y="478" text-anchor="start" font-size="16" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Grossman 1975의 측정값</text>
+<text x="30" y="502" text-anchor="start" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">벽응력 단위 ×10³ dyn/cm²</text>
+<text x="420" y="502" text-anchor="middle" font-size="14" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">대조군</text>
+<text x="585" y="502" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">압력 부하</text>
+<text x="750" y="502" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">용적 부하</text>
+<rect x="20" y="510" width="820" height="26" fill="#f4f6f8"/>
+<text x="30" y="528" text-anchor="start" font-size="14" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">수축기 최고압(mmHg)</text>
+<text x="420" y="528" text-anchor="middle" font-size="14" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">117</text>
+<text x="585" y="528" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">220</text>
+<text x="750" y="528" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">–</text>
+<text x="30" y="554" text-anchor="start" font-size="14" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">수축기 최고 벽응력</text>
+<text x="420" y="554" text-anchor="middle" font-size="14" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">151</text>
+<text x="585" y="554" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">161</text>
+<text x="750" y="554" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">–</text>
+<rect x="20" y="562" width="820" height="26" fill="#f4f6f8"/>
+<text x="30" y="580" text-anchor="start" font-size="14" font-weight="400" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">이완기말 벽응력</text>
+<text x="420" y="580" text-anchor="middle" font-size="14" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">17</text>
+<text x="585" y="580" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">23</text>
+<text x="750" y="580" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">41</text>
+<text x="430" y="606" text-anchor="middle" font-size="14.5" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">압력이 거의 두 배여도 두꺼운 벽 덕에 수축기 벽응력은 대조군과 비슷하다</text>
+<text x="16" y="630" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. 벽과 내강의 비율을 과장했다. 표의 ‘–’는 이 장에 싣지 않은 값이다.</text>
+<text x="16" y="650" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모든 그림을 직접 그렸다.</text>
+</svg>

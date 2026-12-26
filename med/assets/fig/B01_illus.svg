@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 650" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>폐포 액체가 빠지는 길</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="650" fill="#fff"/>
+<defs><image id="a-erythrocyte" width="98.419" height="95.395" preserveAspectRatio="none" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMCIgdmlld0JveD0iMCAwIDk4LjQxOSA5NS4zOTUiPjxkZWZzPjxjbGlwUGF0aCBjbGlwUGF0aFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgaWQ9ImEiPjxwYXRoIGQ9Ik0xLjA0IDMuMjc4SDk5LjNWOTguNzRIMS4wNHoiLz48L2NsaXBQYXRoPjwvZGVmcz48cGF0aCBjbGlwLXBhdGg9InVybCgjYSkiIGQ9Ik0yOC4wMjMgMTguNzg5QzE2LjE5IDI2LjU0NCA2LjIzNiAzMy40NTkgMy41NTggNDcuMzNjLTEuOTE5IDExLjM5My0xLjUyIDI0LjAyNiA1Ljc1NiAzNC4yMiAxNi4wMyAyMi44MjYgNTQuMjg3IDIwLjM4NyA3NS42NzQtNS42NzdDMTA2LjM3NiA0OS43NyA5Ny45ODEgMTcuMTUgNzkuNjMyIDguMTk1Yy0xNy45NS02LjU1Ni0yNy4xNDQtMy4yNzgtNTEuNjA5IDEwLjU5NHoiIGZpbGw9IiNmNTc2NWQiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGNsaXAtcGF0aD0idXJsKCNhKSIgZD0iTTc5LjI3MiAxMC4xOTRjLTYuNTE2LTIuMDM5LTExLjQ3My0zLjI3OC0xNi44My0yLjgzOCA0LjE5OCAwIDguMDM1IDEuMTk5IDEzLjAzMiAyLjgzOCAxNy41OSA4LjU1NSAyNS4yNjUgMzkuOTM2IDQuOTU3IDY0LjQtMTAuMzUzIDEzLjAzMy0yNS4yNjQgMTkuOTQ5LTM5LjQ1NiAyMC4zNDggMTQuOTUxLjQgMzEuNzgtNi4xMTYgNDMuMjk0LTIwLjM0NyAyMC4yNjgtMjQuNDY1IDEyLjIzMy01NS44NDYtNC45OTctNjQuNDAxeiIgZmlsbD0iI2Y0NGQzMiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBhdGggZD0iTTE0LjI3MSA3OS45NTJjLTYuODc1LTEwLjE5NC03LjI3NS0yMi4wMjctNS4zNTYtMzIuNjIgMi42NzgtMTIuNjMzIDExLjg3Mi0xOS41NDkgMjMuMzQ1LTI2LjQ2NUM0NS42NTIgMTIuNzEyIDU0LjQ0NyA4LjYzNSA2Mi40ODIgNy4zOTZjLTkuNTU0IDAtMTguMzQ5IDQuNTE3LTM0LjA2IDEzLjQ3MUMxNy4zNSAyNy43ODMgNy43NTYgMzQuNyA1LjQ3OCA0Ny4zMzFjLTIuMzE5IDExLjAzNC0xLjUyIDIyLjgyNiA1LjM1NiAzMi42MiA3LjYzNiAxMC45OTQgMjAuNjY4IDE1Ljg3IDM0LjQ2IDE0LjY3Mi0xMi4yNzMgMC0yMy43NDYtNC44NzctMzEuMDIyLTE0LjY3MXoiIGZpbGw9IiNmOWJiYTYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGQ9Ik01OC42MDQgMjUuMzA1YzIzLjcwNi44NCAyMi45NDcgMzAuNjIxLTIuMjc4IDQzLjY1My0yNS4yMjUgMTMuMDMyLTM1LjU3OS00LjA3Ny0zNC43OC0xNC42Ny43Ni0xMy44NzIgMjIuOTQ3LTI4LjU0NCAzNy4wNTgtMjguOTgzeiIgZmlsbD0iI2Y0NGQzMiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBhdGggZD0iTTcwLjExOCAyOS4zMDJjNi41MTYgOS43OTQgMS4xNTkgMjYuOTQ0LTE2Ljg3IDM2LjMzOC0xMy4zOTIgNi45MTYtMjIuNTQ3IDUuMjc3LTI3Ljk0My44IDQuOTk3IDYuOTE2IDE0Ljk1IDEwLjk5MyAzMS4wMiAyLjQzOCAyMC4zMDktMTAuMTk0IDI0Ljg2Ni0zMC45ODEgMTMuNzkzLTM5LjU3NnpNNDkuODUgMjYuNTA0Yy05Ljk1NCAyLjAzOS0yMi41ODcgMTIuMjcyLTI1LjY2NSAxOS45ODggNC45OTctNS4yNzcgMTYuMTEtMTUuODcgMjUuNjY1LTE5Ljk4OHoiIGZpbGw9IiNlMTJhMTkiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGQ9Ik00MC4yNTYgNzQuNjM1YzcuNjc1LjggMzUuOTM4LTkuNzk0IDM2LjMzOC0zMy4xIDEuODc4IDkuODM0LTkuNTU1IDMzLjktMzYuMzM4IDMzLjF6IiBmaWxsPSIjZmVmZWZlIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBjbGlwLXBhdGg9InVybCgjYSkiIGQ9Ik0yOC4wNjMgMTguODI5QzE2LjIzIDI2LjU4NCA2LjI3NiAzMy40OTkgMy41OTggNDcuMzdjLTEuOTE5IDExLjM5My0xLjUyIDI0LjAyNiA1Ljc1NiAzNC4yMiAxNi4wMyAyMi44MjYgNTQuMjg3IDIwLjM4NyA3NS42NzQtNS42NzdDMTA2LjQxNiA0OS44MSA5OC4wMjEgMTcuMTkgNzkuNjcyIDguMjM1Yy0xNy45NS02LjU1Ni0yNy4xNDQtMy4yNzgtNTEuNjA5IDEwLjU5NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEuNjc5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNTguNjQ0IDI1LjMwNWM5LjE5NS40NCAxNC45MTEgNS4zMTYgMTYuNDMgMTMuMDcyIDEuOTIgOC45NTQtMy4wMzggMjEuOTg2LTE4LjcwOCAzMC4xNDEtMTQuMTUyIDcuMzE2LTIyLjU4NiA0Ljg3OC0yNy4xODQgMS42LTUuMzU2LTQuMDM4LTguMDM1LTEwLjk5NC03LjYzNS0xNS44Ny0uNCA1LjI3NiAxLjUxOSAxMi4yMzIgNy4yNzYgMTYuMzEgNC45NTcgMy42MzcgMTMuMzkxIDYuMDc2IDI3LjkwMy0xLjI0IDE1LjcxLTguMTU1IDIxLjAyNy0yMS45ODcgMTkuMTQ4LTMxLjM4MS0xLjU1OS03LjcxNS04LjAzNS0xMi4xOTMtMTcuMjMtMTIuNjMyeiIgZmlsbD0iIzMzMyIgZmlsbC1ydWxlPSJldmVub2RkIi8+PC9zdmc+"/></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">물은 Na+를 따라 폐포 밖으로 나간다</text>
+<rect x="20" y="48" width="820" height="52" fill="#fbfdff"/><path d="M20 100Q60 94 100 100T180 100T260 100T340 100T420 100T500 100T580 100T660 100T740 100T840 100V190H20Z" fill="#cfe8f5"/><rect x="20" y="286" width="820" height="210" fill="#fdf3e4"/><rect x="20" y="280" width="820" height="7" fill="#d9c08a"/>
+<path d="M22 190H506Q514 190 514 200V268Q514 278 506 278H22Z" fill="#f3b7c3" stroke="#8d3f57" stroke-width="1.6" stroke-linejoin="round" />
+<path d="M524 190Q524 164 552 160H640Q668 164 668 190V270Q668 278 660 278H532Q524 278 524 270Z" fill="#f7d9a8" stroke="#8a6420" stroke-width="1.6" stroke-linejoin="round" />
+<path d="M678 200Q678 190 686 190H838V278H686Q678 278 678 268Z" fill="#f3b7c3" stroke="#8d3f57" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="511" y="204" width="16" height="16" rx="3" fill="#444444" stroke="#fff"/>
+<rect x="665" y="204" width="16" height="16" rx="3" fill="#444444" stroke="#fff"/>
+<ellipse cx="464" cy="240" rx="28" ry="18" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 464 240)"/>
+<ellipse cx="600" cy="246" rx="26" ry="20" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 600 246)"/>
+<circle cx="556.0" cy="200.0" r="11.0" fill="#fff3c4" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="556.0" cy="200.0" r="8.1" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="556.0" cy="200.0" r="5.3" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="556.0" cy="200.0" r="2.4" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="640.0" cy="204.0" r="11.0" fill="#fff3c4" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="640.0" cy="204.0" r="8.1" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="640.0" cy="204.0" r="5.3" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="640.0" cy="204.0" r="2.4" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="578.0" cy="188.0" r="11.0" fill="#fff3c4" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="578.0" cy="188.0" r="8.1" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="578.0" cy="188.0" r="5.3" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="578.0" cy="188.0" r="2.4" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="646.0" cy="246.0" r="11.0" fill="#fff3c4" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="646.0" cy="246.0" r="8.1" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="646.0" cy="246.0" r="5.3" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="646.0" cy="246.0" r="2.4" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="550.0" cy="244.0" r="11.0" fill="#fff3c4" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="550.0" cy="244.0" r="8.1" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="550.0" cy="244.0" r="5.3" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<circle cx="550.0" cy="244.0" r="2.4" fill="none" stroke="#a87900" stroke-width="1.32"/>
+<path d="M163 320q27 2 45 0t45 1" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M67 300q49 -4 82 0t82 -3" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M588 317q49 -0 82 0t82 1" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M114 323q51 0 84 0t84 2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M406 302q45 2 76 0t76 -2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M47 331q32 4 53 0t53 4" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M430 333q28 5 47 0t47 -1" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M554 332q14 -7 23 0t23 -3" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M571 316q39 -4 65 0t65 0" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M246 313q37 2 62 0t62 4" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M412 333q50 9 84 0t84 2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M121 331q55 7 92 0t92 1" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M430 308q49 1 82 0t82 -2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M66 331q57 -7 94 0t94 3" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M260 305q23 5 39 0t39 4" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M55 322q11 4 19 0t19 -2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M523 335q33 9 55 0t55 -2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M73 322q11 -5 18 0t18 -1" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M372 306q11 7 18 0t18 -2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M567 332q27 -1 45 0t45 0" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M391 321q36 2 60 0t60 4" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M314 316q44 -5 73 0t73 -2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M578 319q35 -9 59 0t59 -1" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M355 301q39 2 64 0t64 -4" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M381 317q42 -3 69 0t69 2" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M443 301q12 3 20 0t20 5" fill="none" stroke="#c9a15a" stroke-width="2" opacity=".85"/>
+<path d="M76 177h10v28h-10zM94 177h10v28h-10z" fill="#b3261e" stroke="#fff" stroke-width="1.4"/>
+<path d="M236 177h10v28h-10zM254 177h10v28h-10z" fill="#1f4e9c" stroke="#fff" stroke-width="1.4"/>
+<path d="M586 147h10v28h-10zM604 147h10v28h-10z" fill="#b3261e" stroke="#fff" stroke-width="1.4"/>
+<circle cx="90" cy="279" r="17" fill="#6b3fa0" stroke="#fff" stroke-width="2"/>
+<text x="90" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">ATP</text>
+<circle cx="600" cy="279" r="17" fill="#6b3fa0" stroke="#fff" stroke-width="2"/>
+<text x="600" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">ATP</text>
+<path d="M90 116V166" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M90 116V166" fill="none" stroke="#b3261e" stroke-width="4" marker-end="url(#mb3261e)"/>
+<path d="M90 206V256" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M90 206V256" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M90 300V342" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M90 300V342" fill="none" stroke="#b3261e" stroke-width="4" marker-end="url(#mb3261e)"/>
+<path d="M600 116V138" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M600 116V138" fill="none" stroke="#b3261e" stroke-width="4" marker-end="url(#mb3261e)"/>
+<path d="M572 296V342" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M572 296V342" fill="none" stroke="#b3261e" stroke-width="4" marker-end="url(#mb3261e)"/>
+<path d="M250 116V166" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M250 116V166" fill="none" stroke="#1f4e9c" stroke-width="4" marker-end="url(#m1f4e9c)"/>
+<path d="M250 206V342" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M250 206V342" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M519 120V340" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M519 120V340" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="64" y="134" text-anchor="end" font-size="15" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Na+</text>
+<text x="266" y="134" text-anchor="start" font-size="15" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">물</text>
+<text x="508" y="134" text-anchor="end" font-size="15" font-weight="700" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Cl−, 물</text>
+<text x="622" y="134" text-anchor="start" font-size="15" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Na+</text>
+<circle cx="116" cy="180" r="13" fill="#b3261e" stroke="#fff" stroke-width="2"/><text x="116" y="185.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<text x="132" y="184" text-anchor="start" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ENaC</text>
+<circle cx="122" cy="268" r="13" fill="#6b3fa0" stroke="#fff" stroke-width="2"/><text x="122" y="273.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<text x="138" y="272" text-anchor="start" font-size="14" font-weight="700" fill="#6b3fa0" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Na,K-ATPase</text>
+<circle cx="538" cy="134" r="13" fill="#444444" stroke="#fff" stroke-width="2"/><text x="538" y="139.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<circle cx="296" cy="128" r="13" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="296" y="133.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
+<text x="276" y="200" text-anchor="start" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">AQP5</text>
+<text x="330" y="230" text-anchor="start" font-size="17" font-weight="700" fill="#8d3f57" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">AT1</text>
+<text x="330" y="252" text-anchor="start" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">표면의 약 93%</text>
+<text x="700" y="236" text-anchor="start" font-size="17" font-weight="700" fill="#8d3f57" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">AT1</text>
+<text x="746" y="170" text-anchor="start" font-size="17" font-weight="700" fill="#8a6420" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">AT2</text>
+<path d="M742 166L660 182" stroke="#222" stroke-width="1.1"/><circle cx="660" cy="182" r="2.6" fill="#222"/>
+<text x="30" y="72" text-anchor="start" font-size="15" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐포 공기</text>
+<text x="700" y="122" text-anchor="start" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐포 쪽 액체</text>
+<text x="830" y="312" text-anchor="end" font-size="15" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">간질</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M40 412H420" stroke="#333" stroke-width="48.4"/><path d="M40 412H420" stroke="#e98f8f" stroke-width="46"/><path d="M40 412H420" stroke="#f7c4c0" stroke-width="12.9" transform="translate(-9.2 -5.5)"/></g>
+<g opacity="1"><svg x="59.0" y="393.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(47.0 114.0 420.0)" opacity="1"><svg x="103.0" y="409.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(94.0 158.0 404.0)" opacity="1"><svg x="147.0" y="393.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(141.0 202.0 420.0)" opacity="1"><svg x="191.0" y="409.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(188.0 246.0 404.0)" opacity="1"><svg x="235.0" y="393.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(235.0 290.0 420.0)" opacity="1"><svg x="279.0" y="409.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(282.0 334.0 404.0)" opacity="1"><svg x="323.0" y="393.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(329.0 378.0 420.0)" opacity="1"><svg x="367.0" y="409.0" width="22.0" height="22.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<path d="M470 390C540 376 600 402 660 388S780 380 820 392V436C780 446 700 430 660 440S540 430 470 438Z" fill="#dff0d8" stroke="#5d8a4a" stroke-width="2"/><path d="M600 390q24 14 8 24M600 436q24 -14 8 -22" fill="none" stroke="#5d8a4a" stroke-width="2.4"/>
+<text x="230" y="462" text-anchor="middle" font-size="15" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">모세혈관</text>
+<text x="650" y="466" text-anchor="middle" font-size="15" font-weight="700" fill="#4a7338" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">림프관</text>
+<circle cx="440" cy="372" r="13" fill="#0f5f5c" stroke="#fff" stroke-width="2"/><text x="440" y="377.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">5</text>
+<path d="M424 362C390 372 370 376 350 384" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M424 362C390 372 370 376 350 384" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M456 362C490 372 520 378 540 388" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M456 362C490 372 520 378 540 388" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<rect x="20" y="512" width="400" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="220.0" y="539.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">동력은 2번이다</text>
+<text x="220.0" y="557.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Na+를 내보내야 Cl−와 물이 따라간다</text>
+<rect x="440" y="512" width="400" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="640.0" y="539.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">AQP5를 없애도 폐액 흡수는 정상이다</text>
+<text x="640.0" y="557.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">αENaC를 없애면 갓 난 마우스가 죽는다</text>
+<text x="16" y="608" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. AT1은 실제로 훨씬 얇다. 통로를 보이려고 두껍게 그렸다. AT2 안의 둥근 것은 층판소체다.</text>
+<text x="16" y="628" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">그림 소재: Servier Medical Art(smart.servier.com), CC BY 3.0, 조합·변형함. 세포, 통로, 림프관은 직접 그렸다.</text>
+</svg>

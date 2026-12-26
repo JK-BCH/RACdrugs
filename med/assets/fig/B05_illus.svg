@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 790" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>심근세포의 흥분-수축 결합, 그리고 미숙 심근</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="790" fill="#fff"/>
+<defs></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">A. 막의 전기에서 힘까지</text>
+<rect x="20" y="46" width="820" height="54" fill="#eaf5fc"/><rect x="20" y="100" width="820" height="330" fill="#fdeeee"/>
+<path d="M20 100H330C352 100 352 116 352 130V360C352 384 408 384 408 360V130C408 116 408 100 430 100H840" fill="#eaf5fc" stroke="#7a4a52" stroke-width="9"/><path d="M20 100H330C352 100 352 116 352 130V360C352 384 408 384 408 360V130C408 116 408 100 430 100H840" fill="none" stroke="#f0c36a" stroke-width="5"/><rect x="348" y="46" width="64" height="60" fill="#eaf5fc"/>
+<path d="M448 170C448 150 470 146 486 150C520 156 560 146 620 150C700 154 740 146 776 160C800 172 800 214 776 226C740 238 700 226 620 230C560 234 520 226 486 232C464 236 448 230 448 210Z" fill="#fbe7b8" stroke="#8a6420" stroke-width="3"/>
+<circle cx="470" cy="168" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="529" cy="173" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="577" cy="169" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="636" cy="174" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="684" cy="170" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="732" cy="175" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="492" cy="185" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="540" cy="190" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="588" cy="186" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="647" cy="182" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="695" cy="187" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="743" cy="183" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="503" cy="202" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="551" cy="198" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="610" cy="203" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="658" cy="199" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="706" cy="204" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="765" cy="200" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="514" cy="210" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="562" cy="215" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="621" cy="211" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="669" cy="216" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="717" cy="212" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="776" cy="217" r="4" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<rect x="397" y="174" width="22" height="24" rx="4" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><path d="M438 168h22v36h-22z" fill="#8a6d00" stroke="#fff" stroke-width="2"/>
+<circle cx="690" cy="230" r="17" fill="#6b3fa0" stroke="#fff" stroke-width="2"/><rect x="716" y="88" width="26" height="24" rx="4" fill="#0f5f5c" stroke="#fff" stroke-width="2"/>
+<path d="M470 286l8 11l-8 11l8 11l-8 11l8 11l-8 11l8 11l-8 11" fill="none" stroke="#444" stroke-width="5"/>
+<path d="M770 286l8 11l-8 11l8 11l-8 11l8 11l-8 11l8 11l-8 11" fill="none" stroke="#444" stroke-width="5"/>
+<path d="M476 298H592M768 298H652" stroke="#2b8a3e" stroke-width="4"/>
+<path d="M530 309H714" stroke="#c0504d" stroke-width="7" stroke-linecap="round"/><path d="M544 309l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M558 309l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M572 309l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M586 309l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M660 309l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M674 309l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M688 309l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M702 309l7 -8" stroke="#c0504d" stroke-width="3"/>
+<path d="M476 320H592M768 320H652" stroke="#2b8a3e" stroke-width="4"/>
+<path d="M530 331H714" stroke="#c0504d" stroke-width="7" stroke-linecap="round"/><path d="M544 331l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M558 331l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M572 331l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M586 331l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M660 331l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M674 331l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M688 331l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M702 331l7 -8" stroke="#c0504d" stroke-width="3"/>
+<path d="M476 342H592M768 342H652" stroke="#2b8a3e" stroke-width="4"/>
+<path d="M530 353H714" stroke="#c0504d" stroke-width="7" stroke-linecap="round"/><path d="M544 353l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M558 353l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M572 353l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M586 353l-7 -8" stroke="#c0504d" stroke-width="3"/><path d="M660 353l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M674 353l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M688 353l7 -8" stroke="#c0504d" stroke-width="3"/><path d="M702 353l7 -8" stroke="#c0504d" stroke-width="3"/>
+<path d="M476 364H592M768 364H652" stroke="#2b8a3e" stroke-width="4"/>
+<circle cx="500" cy="292" r="4.5" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="520" cy="314" r="4.5" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="752" cy="292" r="4.5" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="736" cy="336" r="4.5" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="506" cy="358" r="4.5" fill="#b3261e" stroke="#fff" stroke-width="1.2"/>
+<path d="M130 76 L300 76" fill="none" stroke="#8a6d00" stroke-width="5" marker-end="url(#m8a6d00)"/>
+<path d="M366 60 L366 160" fill="none" stroke="#8a6d00" stroke-width="4" marker-end="url(#m8a6d00)"/>
+<circle cx="112" cy="76" r="13" fill="#8a6d00" stroke="#fff" stroke-width="2"/><text x="112" y="81.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<text x="50" y="132" text-anchor="start" font-size="14" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">활동전위가 T세관을 따라</text>
+<text x="50" y="152" text-anchor="start" font-size="14" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">안쪽까지 들어간다</text>
+<path d="M200 214L392 190" stroke="#222" stroke-width="1.1"/><circle cx="392" cy="190" r="2.6" fill="#222"/>
+<circle cx="60" cy="214" r="13" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="60" y="219.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<text x="78" y="219" text-anchor="start" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">L형 Ca 통로가 열린다</text>
+<text x="78" y="238" text-anchor="start" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">적은 양의 Ca2+가 들어온다</text>
+<path d="M300 282L440 200" stroke="#222" stroke-width="1.1"/><circle cx="440" cy="200" r="2.6" fill="#222"/>
+<circle cx="60" cy="286" r="13" fill="#8a6d00" stroke="#fff" stroke-width="2"/><text x="60" y="291.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<text x="78" y="291" text-anchor="start" font-size="14" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RyR2가 열려 Ca2+가 쏟아진다</text>
+<text x="78" y="310" text-anchor="start" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">틈은 약 15 nm, 이것이 CICR다</text>
+<path d="M452 212C452 246 470 262 490 276" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M452 212C452 246 470 262 490 276" fill="none" stroke="#b3261e" stroke-width="4" marker-end="url(#mb3261e)"/>
+<circle cx="60" cy="354" r="13" fill="#b3261e" stroke="#fff" stroke-width="2"/><text x="60" y="359.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
+<text x="78" y="359" text-anchor="start" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">트로포닌 C에 붙어 액틴 자리가 열린다</text>
+<circle cx="60" cy="398" r="13" fill="#444444" stroke="#fff" stroke-width="2"/><text x="60" y="403.5" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">5</text>
+<text x="78" y="403" text-anchor="start" font-size="14" font-weight="700" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">미오신이 액틴을 당겨 근절이 짧아진다</text>
+<path d="M716 284C730 266 706 258 698 250" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/><path d="M716 284C730 266 706 258 698 250" fill="none" stroke="#6b3fa0" stroke-width="4" marker-end="url(#m6b3fa0)"/>
+<text x="730" y="262" text-anchor="start" font-size="14" font-weight="700" fill="#6b3fa0" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">SERCA</text>
+<path d="M806 280C826 220 816 140 744 118" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M806 280C826 220 816 140 744 118" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="752" y="84" text-anchor="start" font-size="14" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">NCX</text>
+<text x="620" y="192" text-anchor="middle" font-size="15" font-weight="700" fill="#6d4f10" stroke="#fbe7b8" stroke-width="4" stroke-linejoin="round" paint-order="stroke">근소포체(SR)</text>
+<text x="620" y="412" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">근절: 액틴(초록)과 미오신(빨강)</text>
+<text x="420" y="70" text-anchor="start" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">세포 밖</text>
+<path d="M20 450H840" stroke="#999"/>
+<text x="20" y="480" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">B. 성체 심근과 신생 심근(대부분 동물 자료)</text>
+<rect x="40" y="500" width="360" height="120" rx="10" fill="#f6c9c4" stroke="#8d3f3f" stroke-width="2.4"/>
+<path d="M82 498V546M82 622V574" stroke="#4a7ea8" stroke-width="6"/><path d="M94 506V614M112 506V614M94 530H112M94 560H112M94 592H112" stroke="#c79a2a" stroke-width="3" fill="none"/>
+<path d="M126 498V546M126 622V574" stroke="#4a7ea8" stroke-width="6"/><path d="M138 506V614M156 506V614M138 530H156M138 560H156M138 592H156" stroke="#c79a2a" stroke-width="3" fill="none"/>
+<path d="M170 498V546M170 622V574" stroke="#4a7ea8" stroke-width="6"/><path d="M182 506V614M200 506V614M182 530H200M182 560H200M182 592H200" stroke="#c79a2a" stroke-width="3" fill="none"/>
+<path d="M214 498V546M214 622V574" stroke="#4a7ea8" stroke-width="6"/><path d="M226 506V614M244 506V614M226 530H244M226 560H244M226 592H244" stroke="#c79a2a" stroke-width="3" fill="none"/>
+<path d="M258 498V546M258 622V574" stroke="#4a7ea8" stroke-width="6"/><path d="M270 506V614M288 506V614M270 530H288M270 560H288M270 592H288" stroke="#c79a2a" stroke-width="3" fill="none"/>
+<path d="M302 498V546M302 622V574" stroke="#4a7ea8" stroke-width="6"/><path d="M314 506V614M332 506V614M314 530H332M314 560H332M314 592H332" stroke="#c79a2a" stroke-width="3" fill="none"/>
+<path d="M346 498V546M346 622V574" stroke="#4a7ea8" stroke-width="6"/><path d="M358 506V614M376 506V614M358 530H376M358 560H376M358 592H376" stroke="#c79a2a" stroke-width="3" fill="none"/>
+<ellipse cx="218" cy="560" rx="30" ry="13" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 218 560)"/>
+<path d="M470 562C530 528 590 524 650 524S780 532 830 560C780 590 710 598 650 598S530 594 470 562Z" fill="#f6c9c4" stroke="#8d3f3f" stroke-width="2.4"/><path d="M520 550C580 534 620 534 660 534M690 536C740 540 770 548 784 554M540 578C590 590 630 590 650 589" fill="none" stroke="#c79a2a" stroke-width="3" stroke-dasharray="14 8"/>
+<ellipse cx="650" cy="562" rx="30" ry="14" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 650 562)"/>
+<text x="220" y="646" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">성체: T세관(파랑)과 SR(노랑)이 촘촘하다</text>
+<text x="220" y="666" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">지름 20–30 µm. Ca2+의 약 70–90%가 CICR</text>
+<text x="650" y="646" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">신생: T세관이 없거나 적고 SR이 성기다</text>
+<text x="650" y="666" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">지름 5–10 µm. CICR 약 40%, 막을 넘는 Ca2+에 더 기댄다</text>
+<rect x="120" y="682" width="620" height="44" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="709.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">사람 신생아에서 그대로 잰 값이 아니다. 큰 포유류는 자궁 안에서 T세관이 생긴다</text>
+<text x="16" y="750" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. 붉은 점은 Ca2+다. 막 사이의 거리와 단백질 크기는 실제 비율이 아니다.</text>
+<text x="16" y="770" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모든 그림을 직접 그렸다.</text>
+</svg>

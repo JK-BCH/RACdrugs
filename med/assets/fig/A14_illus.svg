@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 790" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>GM 혈관이 약한 까닭과 IVH의 등급</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="790" fill="#fff"/>
+<defs><image id="a-erythrocyte" width="98.419" height="95.395" preserveAspectRatio="none" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMCIgdmlld0JveD0iMCAwIDk4LjQxOSA5NS4zOTUiPjxkZWZzPjxjbGlwUGF0aCBjbGlwUGF0aFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgaWQ9ImEiPjxwYXRoIGQ9Ik0xLjA0IDMuMjc4SDk5LjNWOTguNzRIMS4wNHoiLz48L2NsaXBQYXRoPjwvZGVmcz48cGF0aCBjbGlwLXBhdGg9InVybCgjYSkiIGQ9Ik0yOC4wMjMgMTguNzg5QzE2LjE5IDI2LjU0NCA2LjIzNiAzMy40NTkgMy41NTggNDcuMzNjLTEuOTE5IDExLjM5My0xLjUyIDI0LjAyNiA1Ljc1NiAzNC4yMiAxNi4wMyAyMi44MjYgNTQuMjg3IDIwLjM4NyA3NS42NzQtNS42NzdDMTA2LjM3NiA0OS43NyA5Ny45ODEgMTcuMTUgNzkuNjMyIDguMTk1Yy0xNy45NS02LjU1Ni0yNy4xNDQtMy4yNzgtNTEuNjA5IDEwLjU5NHoiIGZpbGw9IiNmNTc2NWQiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGNsaXAtcGF0aD0idXJsKCNhKSIgZD0iTTc5LjI3MiAxMC4xOTRjLTYuNTE2LTIuMDM5LTExLjQ3My0zLjI3OC0xNi44My0yLjgzOCA0LjE5OCAwIDguMDM1IDEuMTk5IDEzLjAzMiAyLjgzOCAxNy41OSA4LjU1NSAyNS4yNjUgMzkuOTM2IDQuOTU3IDY0LjQtMTAuMzUzIDEzLjAzMy0yNS4yNjQgMTkuOTQ5LTM5LjQ1NiAyMC4zNDggMTQuOTUxLjQgMzEuNzgtNi4xMTYgNDMuMjk0LTIwLjM0NyAyMC4yNjgtMjQuNDY1IDEyLjIzMy01NS44NDYtNC45OTctNjQuNDAxeiIgZmlsbD0iI2Y0NGQzMiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBhdGggZD0iTTE0LjI3MSA3OS45NTJjLTYuODc1LTEwLjE5NC03LjI3NS0yMi4wMjctNS4zNTYtMzIuNjIgMi42NzgtMTIuNjMzIDExLjg3Mi0xOS41NDkgMjMuMzQ1LTI2LjQ2NUM0NS42NTIgMTIuNzEyIDU0LjQ0NyA4LjYzNSA2Mi40ODIgNy4zOTZjLTkuNTU0IDAtMTguMzQ5IDQuNTE3LTM0LjA2IDEzLjQ3MUMxNy4zNSAyNy43ODMgNy43NTYgMzQuNyA1LjQ3OCA0Ny4zMzFjLTIuMzE5IDExLjAzNC0xLjUyIDIyLjgyNiA1LjM1NiAzMi42MiA3LjYzNiAxMC45OTQgMjAuNjY4IDE1Ljg3IDM0LjQ2IDE0LjY3Mi0xMi4yNzMgMC0yMy43NDYtNC44NzctMzEuMDIyLTE0LjY3MXoiIGZpbGw9IiNmOWJiYTYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGQ9Ik01OC42MDQgMjUuMzA1YzIzLjcwNi44NCAyMi45NDcgMzAuNjIxLTIuMjc4IDQzLjY1My0yNS4yMjUgMTMuMDMyLTM1LjU3OS00LjA3Ny0zNC43OC0xNC42Ny43Ni0xMy44NzIgMjIuOTQ3LTI4LjU0NCAzNy4wNTgtMjguOTgzeiIgZmlsbD0iI2Y0NGQzMiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBhdGggZD0iTTcwLjExOCAyOS4zMDJjNi41MTYgOS43OTQgMS4xNTkgMjYuOTQ0LTE2Ljg3IDM2LjMzOC0xMy4zOTIgNi45MTYtMjIuNTQ3IDUuMjc3LTI3Ljk0My44IDQuOTk3IDYuOTE2IDE0Ljk1IDEwLjk5MyAzMS4wMiAyLjQzOCAyMC4zMDktMTAuMTk0IDI0Ljg2Ni0zMC45ODEgMTMuNzkzLTM5LjU3NnpNNDkuODUgMjYuNTA0Yy05Ljk1NCAyLjAzOS0yMi41ODcgMTIuMjcyLTI1LjY2NSAxOS45ODggNC45OTctNS4yNzcgMTYuMTEtMTUuODcgMjUuNjY1LTE5Ljk4OHoiIGZpbGw9IiNlMTJhMTkiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGQ9Ik00MC4yNTYgNzQuNjM1YzcuNjc1LjggMzUuOTM4LTkuNzk0IDM2LjMzOC0zMy4xIDEuODc4IDkuODM0LTkuNTU1IDMzLjktMzYuMzM4IDMzLjF6IiBmaWxsPSIjZmVmZWZlIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBjbGlwLXBhdGg9InVybCgjYSkiIGQ9Ik0yOC4wNjMgMTguODI5QzE2LjIzIDI2LjU4NCA2LjI3NiAzMy40OTkgMy41OTggNDcuMzdjLTEuOTE5IDExLjM5My0xLjUyIDI0LjAyNiA1Ljc1NiAzNC4yMiAxNi4wMyAyMi44MjYgNTQuMjg3IDIwLjM4NyA3NS42NzQtNS42NzdDMTA2LjQxNiA0OS44MSA5OC4wMjEgMTcuMTkgNzkuNjcyIDguMjM1Yy0xNy45NS02LjU1Ni0yNy4xNDQtMy4yNzgtNTEuNjA5IDEwLjU5NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEuNjc5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNTguNjQ0IDI1LjMwNWM5LjE5NS40NCAxNC45MTEgNS4zMTYgMTYuNDMgMTMuMDcyIDEuOTIgOC45NTQtMy4wMzggMjEuOTg2LTE4LjcwOCAzMC4xNDEtMTQuMTUyIDcuMzE2LTIyLjU4NiA0Ljg3OC0yNy4xODQgMS42LTUuMzU2LTQuMDM4LTguMDM1LTEwLjk5NC03LjYzNS0xNS44Ny0uNCA1LjI3NiAxLjUxOSAxMi4yMzIgNy4yNzYgMTYuMzEgNC45NTcgMy42MzcgMTMuMzkxIDYuMDc2IDI3LjkwMy0xLjI0IDE1LjcxLTguMTU1IDIxLjAyNy0yMS45ODcgMTkuMTQ4LTMxLjM4MS0xLjU1OS03LjcxNS04LjAzNS0xMi4xOTMtMTcuMjMtMTIuNjMyeiIgZmlsbD0iIzMzMyIgZmlsbC1ydWxlPSJldmVub2RkIi8+PC9zdmc+"/></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">A. 배아바탕질(GM)의 혈관은 약하다</text>
+<text x="220" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">성숙한 뇌혈관</text>
+<g transform="translate(60 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(60 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(100 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(100 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(140 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(140 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(180 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(180 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(220 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(220 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(260 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(260 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(300 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(300 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(340 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(340 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(380 106) rotate(180)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<g transform="translate(380 210) rotate(0)"><path d="M-17 0C-17 -7 17 -7 17 0C12 5 6 6 4 26H-4C-6 6 -12 5 -17 0Z" fill="#cfe3a8" stroke="#6d8a35" stroke-width="1.2"/></g>
+<rect x="40" y="118" width="360" height="80" fill="#e98f8f"/>
+<rect x="40" y="112" width="360" height="9" fill="#f3b7c3" stroke="#8d3f57" stroke-width="1.2"/>
+<ellipse cx="80" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="152" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="224" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="296" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="368" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<rect x="40" y="193" width="360" height="9" fill="#f3b7c3" stroke="#8d3f57" stroke-width="1.2"/>
+<ellipse cx="80" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="152" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="224" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="296" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="368" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<path d="M40 109.5H400" stroke="#b58a2b" stroke-width="4" />
+<path d="M40 204.5H400" stroke="#b58a2b" stroke-width="4" />
+<path d="M54 109C74 107 76 97 88 97S102 107 122 109Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<path d="M54 205C74 207 76 217 88 217S102 207 122 205Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<path d="M142 109C162 107 164 97 176 97S190 107 210 109Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<path d="M142 205C162 207 164 217 176 217S190 207 210 205Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<path d="M230 109C250 107 252 97 264 97S278 107 298 109Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<path d="M230 205C250 207 252 217 264 217S278 207 298 205Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<path d="M318 109C338 107 340 97 352 97S366 107 386 109Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<path d="M318 205C338 207 340 217 352 217S366 207 386 205Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<g opacity="1"><svg x="48.0" y="134.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(50.0 87.0 167.0)" opacity="1"><svg x="77.0" y="157.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(100.0 116.0 148.0)" opacity="1"><svg x="106.0" y="138.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(150.0 145.0 171.0)" opacity="1"><svg x="135.0" y="161.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(200.0 174.0 152.0)" opacity="1"><svg x="164.0" y="142.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(250.0 203.0 175.0)" opacity="1"><svg x="193.0" y="165.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(300.0 232.0 156.0)" opacity="1"><svg x="222.0" y="146.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(350.0 261.0 179.0)" opacity="1"><svg x="251.0" y="169.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(400.0 290.0 160.0)" opacity="1"><svg x="280.0" y="150.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(450.0 319.0 183.0)" opacity="1"><svg x="309.0" y="173.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(500.0 348.0 164.0)" opacity="1"><svg x="338.0" y="154.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(550.0 377.0 145.0)" opacity="1"><svg x="367.0" y="135.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<text x="640" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">GM의 혈관</text>
+<rect x="460" y="118" width="360" height="80" fill="#e98f8f"/>
+<rect x="460" y="112" width="360" height="9" fill="#f3b7c3" stroke="#8d3f57" stroke-width="1.2"/>
+<ellipse cx="500" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="572" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="644" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="716" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="788" cy="116.5" rx="13" ry="4" fill="#6f679b"/>
+<rect x="460" y="193" width="360" height="9" fill="#f3b7c3" stroke="#8d3f57" stroke-width="1.2"/>
+<ellipse cx="500" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="572" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="644" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="716" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<ellipse cx="788" cy="197.5" rx="13" ry="4" fill="#6f679b"/>
+<path d="M460 109.5H820" stroke="#b58a2b" stroke-width="1.6" stroke-dasharray="10 9"/>
+<path d="M460 204.5H820" stroke="#b58a2b" stroke-width="1.6" stroke-dasharray="10 9"/>
+<path d="M650 109C670 107 672 97 684 97S698 107 718 109Z" fill="#8a6bbd" stroke="#4b3570" stroke-width="1.2"/>
+<g opacity="1"><svg x="468.0" y="134.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(50.0 507.0 167.0)" opacity="1"><svg x="497.0" y="157.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(100.0 536.0 148.0)" opacity="1"><svg x="526.0" y="138.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(150.0 565.0 171.0)" opacity="1"><svg x="555.0" y="161.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(200.0 594.0 152.0)" opacity="1"><svg x="584.0" y="142.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(250.0 623.0 175.0)" opacity="1"><svg x="613.0" y="165.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(300.0 652.0 156.0)" opacity="1"><svg x="642.0" y="146.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(350.0 681.0 179.0)" opacity="1"><svg x="671.0" y="169.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(400.0 710.0 160.0)" opacity="1"><svg x="700.0" y="150.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(450.0 739.0 183.0)" opacity="1"><svg x="729.0" y="173.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(500.0 768.0 164.0)" opacity="1"><svg x="758.0" y="154.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g transform="rotate(550.0 797.0 145.0)" opacity="1"><svg x="787.0" y="135.0" width="20.0" height="20.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g opacity="1"><svg x="556.0" y="104.0" width="16.0" height="16.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g opacity="1"><svg x="548.0" y="92.0" width="16.0" height="16.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g opacity="1"><svg x="570.0" y="90.0" width="16.0" height="16.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g opacity="1"><svg x="700.0" y="214.0" width="16.0" height="16.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g opacity="1"><svg x="712.0" y="226.0" width="16.0" height="16.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g opacity="1"><svg x="688.0" y="228.0" width="16.0" height="16.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<g opacity="1"><svg x="704.0" y="240.0" width="16.0" height="16.0" viewBox="0 0 98.419 95.395" preserveAspectRatio="xMidYMid meet"><use href="#a-erythrocyte"/></svg></g>
+<path d="M110 250L100 222" stroke="#222" stroke-width="1.1"/><circle cx="100" cy="222" r="2.6" fill="#222"/>
+<text x="60" y="266" text-anchor="start" font-size="14" font-weight="700" fill="#5b752b" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">별아교세포 말단(GFAP)</text>
+<path d="M288 250L312 212" stroke="#222" stroke-width="1.1"/><circle cx="312" cy="212" r="2.6" fill="#222"/>
+<text x="250" y="266" text-anchor="start" font-size="14" font-weight="700" fill="#6b3fa0" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">주피세포</text>
+<path d="M392 250L388 206" stroke="#222" stroke-width="1.1"/><circle cx="388" cy="206" r="2.6" fill="#222"/>
+<text x="340" y="266" text-anchor="start" font-size="14" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">기저막</text>
+<text x="640" y="266" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">주피세포·fibronectin·GFAP이 적다 → 새기 쉽다</text>
+<text x="430" y="292" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">GM은 34–36주면 거의 사라진다. 그 뒤에는 IVH가 드물다.</text>
+<path d="M20 310H840" stroke="#999"/>
+<text x="20" y="340" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">B. 등급: 앞에서 본 뇌의 단면</text>
+<text x="118" y="374" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5f5c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1등급</text>
+<g transform="translate(118 474) scale(0.98)">
+<g><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<g transform="scale(-1 1)"><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<path d="M0 -76V-34" stroke="#5d5148" stroke-width="3"/><path d="M-24 -30Q0 -40 24 -30" fill="none" stroke="#d8c3a4" stroke-width="7" stroke-linecap="round"/><ellipse cx="0" cy="16" rx="2.6" ry="12" fill="#cfe6f5" stroke="#578"/>
+<g><path d="M-4 -22C-16 -27 -32 -30 -43 -25C-37 -19 -20 -13 -8 -3C-4 -7 -3 -15 -4 -22Z" fill="#cfe6f5" stroke="#345" stroke-width="1.4"/>
+<ellipse cx="-33" cy="-12" rx="10" ry="6" fill="#a81e2a" stroke="#5a3a6a" stroke-width="1" transform="rotate(28 -33 -12)"/>
+</g>
+<g transform="scale(-1 1)"><path d="M-4 -22C-16 -27 -32 -30 -43 -25C-37 -19 -20 -13 -8 -3C-4 -7 -3 -15 -4 -22Z" fill="#cfe6f5" stroke="#345" stroke-width="1.4"/>
+<ellipse cx="-33" cy="-12" rx="8" ry="4.4" fill="#c9b3dd" stroke="#5a3a6a" stroke-width="1" transform="rotate(28 -33 -12)"/>
+</g>
+</g>
+<text x="118" y="578" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">GM 안에만</text>
+<text x="118" y="598" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke"></text>
+<text x="326" y="374" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2등급</text>
+<g transform="translate(326 474) scale(0.98)">
+<g><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<g transform="scale(-1 1)"><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<path d="M0 -76V-34" stroke="#5d5148" stroke-width="3"/><path d="M-24 -30Q0 -40 24 -30" fill="none" stroke="#d8c3a4" stroke-width="7" stroke-linecap="round"/><ellipse cx="0" cy="16" rx="2.6" ry="12" fill="#cfe6f5" stroke="#578"/>
+<g><path d="M-4 -22C-16 -27 -32 -30 -43 -25C-37 -19 -20 -13 -8 -3C-4 -7 -3 -15 -4 -22Z" fill="#cfe6f5" stroke="#345" stroke-width="1.4"/>
+<path d="M-42 -25C-37 -19 -20 -13 -8 -3C-6 -8 -5 -10 -6 -14C-16 -18 -28 -24 -42 -25Z" fill="#a81e2a"/>
+<ellipse cx="-33" cy="-12" rx="10" ry="6" fill="#a81e2a" stroke="#5a3a6a" stroke-width="1" transform="rotate(28 -33 -12)"/>
+</g>
+<g transform="scale(-1 1)"><path d="M-4 -22C-16 -27 -32 -30 -43 -25C-37 -19 -20 -13 -8 -3C-4 -7 -3 -15 -4 -22Z" fill="#cfe6f5" stroke="#345" stroke-width="1.4"/>
+<ellipse cx="-33" cy="-12" rx="8" ry="4.4" fill="#c9b3dd" stroke="#5a3a6a" stroke-width="1" transform="rotate(28 -33 -12)"/>
+</g>
+</g>
+<text x="326" y="578" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">뇌실로 들어가지만</text>
+<text x="326" y="598" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">뇌실이 늘지 않는다</text>
+<text x="534" y="374" text-anchor="middle" font-size="16" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3등급</text>
+<g transform="translate(534 474) scale(0.98)">
+<g><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<g transform="scale(-1 1)"><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<path d="M0 -76V-34" stroke="#5d5148" stroke-width="3"/><path d="M-24 -30Q0 -40 24 -30" fill="none" stroke="#d8c3a4" stroke-width="7" stroke-linecap="round"/><ellipse cx="0" cy="16" rx="2.6" ry="12" fill="#cfe6f5" stroke="#578"/>
+<g><path d="M-3 -26C-20 -40 -48 -44 -60 -30C-58 -14 -32 -2 -9 8C-3 2 -2 -16 -3 -26Z" fill="#a81e2a" stroke="#345" stroke-width="1.4"/>
+<ellipse cx="-33" cy="-12" rx="10" ry="6" fill="#a81e2a" stroke="#5a3a6a" stroke-width="1" transform="rotate(28 -33 -12)"/>
+</g>
+<g transform="scale(-1 1)"><path d="M-3 -26C-20 -40 -48 -44 -60 -30C-58 -14 -32 -2 -9 8C-3 2 -2 -16 -3 -26Z" fill="#a81e2a" stroke="#345" stroke-width="1.4"/>
+</g>
+</g>
+<text x="534" y="578" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">뇌실을 채우고</text>
+<text x="534" y="598" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">처음부터 늘린다</text>
+<text x="742" y="374" text-anchor="middle" font-size="16" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">PVHI(이른바 4등급)</text>
+<g transform="translate(742 474) scale(0.98)">
+<g><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<g transform="scale(-1 1)"><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58Z" fill="#fbf3e4"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#5d5148" stroke-width="9"/><path d="M0 -72C-18 -88 -66 -86 -86 -46C-100 -14 -96 14 -78 24C-70 28 -68 34 -76 42C-74 66 -44 78 -24 66C-14 58 -8 56 0 58" fill="none" stroke="#e3c3bb" stroke-width="7"/><ellipse cx="-22" cy="14" rx="17" ry="15" fill="#e9cfc6" stroke="#b7958a"/><ellipse cx="-48" cy="6" rx="10" ry="19" fill="#efd9d1" stroke="#b7958a" transform="rotate(14 -48 6)"/></g>
+<path d="M0 -76V-34" stroke="#5d5148" stroke-width="3"/><path d="M-24 -30Q0 -40 24 -30" fill="none" stroke="#d8c3a4" stroke-width="7" stroke-linecap="round"/><ellipse cx="0" cy="16" rx="2.6" ry="12" fill="#cfe6f5" stroke="#578"/>
+<g><path d="M-3 -26C-20 -40 -48 -44 -60 -30C-58 -14 -32 -2 -9 8C-3 2 -2 -16 -3 -26Z" fill="#a81e2a" stroke="#345" stroke-width="1.4"/>
+<path d="M-52 -40C-64 -46 -74 -44 -80 -32C-84 -18 -80 -4 -68 2C-62 -8 -60 -20 -52 -40Z" fill="#7c1420" stroke="#4d0b13"/><path d="M-58 -30L-76 -34M-60 -22L-78 -20M-61 -14L-74 -6" stroke="#d8606c" stroke-width="1.6"/>
+<ellipse cx="-33" cy="-12" rx="10" ry="6" fill="#a81e2a" stroke="#5a3a6a" stroke-width="1" transform="rotate(28 -33 -12)"/>
+</g>
+<g transform="scale(-1 1)"><path d="M-4 -22C-16 -27 -32 -30 -43 -25C-37 -19 -20 -13 -8 -3C-4 -7 -3 -15 -4 -22Z" fill="#cfe6f5" stroke="#345" stroke-width="1.4"/>
+<ellipse cx="-33" cy="-12" rx="8" ry="4.4" fill="#c9b3dd" stroke="#5a3a6a" stroke-width="1" transform="rotate(28 -33 -12)"/>
+</g>
+</g>
+<text x="742" y="578" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">뇌실 옆 백질의</text>
+<text x="742" y="598" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">정맥 출혈경색</text>
+<path d="M208 410L151 461" stroke="#222" stroke-width="1.1"/><circle cx="151" cy="461" r="2.6" fill="#222"/>
+<text x="212" y="406" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b3fa0" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">GM</text>
+<rect x="20" y="626" width="400" height="84" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="220.0" y="655.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">4등급은 3등급이 번진 것이 아니다</text>
+<text x="220.0" y="673.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">GM의 피가 말단정맥 배출을 막는다</text>
+<text x="220.0" y="691.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">→ 백질 울혈 → 정맥경색</text>
+<rect x="440" y="626" width="400" height="84" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="640.0" y="655.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">그림의 색</text>
+<text x="640.0" y="673.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">하늘색: 뇌척수액  ·  붉은색: 피</text>
+<text x="640.0" y="691.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">연보라: 피가 없는 쪽의 GM</text>
+<text x="16" y="746" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. 실제 초음파나 MRI 영상이 아니며 크기는 과장했다. 3등급을 빼고는 한쪽에만 병변을 그렸다.</text>
+<text x="16" y="766" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">그림 소재: Servier Medical Art(smart.servier.com), CC BY 3.0, 조합·변형함. 적혈구만 가져왔고 나머지는 모두 직접 그렸다.</text>
+</svg>

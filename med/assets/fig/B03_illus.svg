@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 700" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>폐 중간엽 세포가 있는 자리</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker><marker id="m8a6d00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker></defs><rect width="860" height="700" fill="#fff"/>
+<defs></defs>
+<text x="20" y="32" text-anchor="start" font-size="18" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">무엇 옆에 붙어 있는가로 나눈 세 축</text>
+<rect x="20" y="46" width="820" height="450" rx="14" fill="#fdf3e4"/>
+<path d="M20 150H250C300 150 300 90 350 74C400 60 440 84 446 120C452 84 500 62 548 78C586 92 590 124 584 146C620 104 690 108 712 150C736 200 706 240 660 244C708 256 728 300 700 340C670 372 610 366 588 330C586 372 540 398 496 384C452 372 444 336 450 312C430 350 380 362 340 340C300 318 306 262 250 262H20Z" fill="#eaf5fc" stroke="#8d3f57" stroke-width="9"/><path d="M20 150H250C300 150 300 90 350 74C400 60 440 84 446 120C452 84 500 62 548 78C586 92 590 124 584 146C620 104 690 108 712 150C736 200 706 240 660 244C708 256 728 300 700 340C670 372 610 366 588 330C586 372 540 398 496 384C452 372 444 336 450 312C430 350 380 362 340 340C300 318 306 262 250 262H20Z" fill="none" stroke="#f3b7c3" stroke-width="6"/>
+<rect x="14" y="155" width="10" height="102" fill="#eaf5fc"/>
+<path d="M20 136Q46 123 72 136Q46 149 20 136Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="46" cy="136" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 46 136)"/>
+<path d="M78 136Q104 123 130 136Q104 149 78 136Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="104" cy="136" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 104 136)"/>
+<path d="M136 136Q162 123 188 136Q162 149 136 136Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="162" cy="136" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 162 136)"/>
+<path d="M194 136Q220 123 246 136Q220 149 194 136Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="220" cy="136" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 220 136)"/>
+<path d="M20 276Q46 263 72 276Q46 289 20 276Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="46" cy="276" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 46 276)"/>
+<path d="M78 276Q104 263 130 276Q104 289 78 276Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="104" cy="276" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 104 276)"/>
+<path d="M136 276Q162 263 188 276Q162 289 136 276Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="162" cy="276" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 162 276)"/>
+<path d="M194 276Q220 263 246 276Q220 289 194 276Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<ellipse cx="220" cy="276" rx="8" ry="3.4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 220 276)"/>
+<circle cx="446" cy="126" r="13" fill="#6b3fa0" stroke="#fff" stroke-width="2"/>
+<circle cx="446" cy="126" r="5" fill="#d9cdf0"/>
+<circle cx="584" cy="152" r="13" fill="#6b3fa0" stroke="#fff" stroke-width="2"/>
+<circle cx="584" cy="152" r="5" fill="#d9cdf0"/>
+<circle cx="590" cy="324" r="13" fill="#6b3fa0" stroke="#fff" stroke-width="2"/>
+<circle cx="590" cy="324" r="5" fill="#d9cdf0"/>
+<circle cx="450" cy="306" r="13" fill="#6b3fa0" stroke="#fff" stroke-width="2"/>
+<circle cx="450" cy="306" r="5" fill="#d9cdf0"/>
+<circle cx="300" cy="128" r="13" fill="#b98ae0" stroke="#4b3570" stroke-width="1.6"/>
+<ellipse cx="300" cy="128" rx="5" ry="5" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 300 128)"/>
+<circle cx="308" cy="288" r="13" fill="#b98ae0" stroke="#4b3570" stroke-width="1.6"/>
+<ellipse cx="308" cy="288" rx="5" ry="5" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 308 288)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 420H330C420 420 440 452 520 452" stroke="#333" stroke-width="36.4"/><path d="M20 420H330C420 420 440 452 520 452" stroke="#1f4e9c" stroke-width="34"/><path d="M20 420H330C420 420 440 452 520 452" stroke="#9dbde6" stroke-width="9.5" transform="translate(-6.8 -4.1)"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M520 452C620 452 760 440 790 340C806 280 790 200 760 150" stroke="#333" stroke-width="19.4"/><path d="M520 452C620 452 760 440 790 340C806 280 790 200 760 150" stroke="#e98f8f" stroke-width="17"/><path d="M520 452C620 452 760 440 790 340C806 280 790 200 760 150" stroke="#f7c4c0" stroke-width="4.8" transform="translate(-3.4 -2.0)"/></g>
+<path d="M26 400Q50 389 74 400Q50 411 26 400Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M26 440Q50 429 74 440Q50 451 26 440Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M82 400Q106 389 130 400Q106 411 82 400Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M82 440Q106 429 130 440Q106 451 82 440Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M138 400Q162 389 186 400Q162 411 138 400Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M138 440Q162 429 186 440Q162 451 138 440Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M194 400Q218 389 242 400Q218 411 194 400Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M194 440Q218 429 242 440Q218 451 194 440Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M250 400Q274 389 298 400Q274 411 250 400Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<path d="M250 440Q274 429 298 440Q274 451 250 440Z" fill="#e58a7c" stroke="#7a2d22" stroke-width="1.3"/>
+<g transform="translate(640 430) rotate(-10)"><path d="M-34 5C-20 4 -14 -9 0 -9S20 4 34 5C16 9 -16 9 -34 5Z" fill="#8a6d00" stroke="#4d3f00" stroke-width="1.3"/></g>
+<ellipse cx="640" cy="429" rx="7" ry="4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 640 429)"/>
+<g transform="translate(770 372) rotate(-64)"><path d="M-34 5C-20 4 -14 -9 0 -9S20 4 34 5C16 9 -16 9 -34 5Z" fill="#8a6d00" stroke="#4d3f00" stroke-width="1.3"/></g>
+<ellipse cx="770" cy="371" rx="7" ry="4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 770 371)"/>
+<g transform="translate(788 240) rotate(84)"><path d="M-34 5C-20 4 -14 -9 0 -9S20 4 34 5C16 9 -16 9 -34 5Z" fill="#8a6d00" stroke="#4d3f00" stroke-width="1.3"/></g>
+<ellipse cx="788" cy="239" rx="7" ry="4" fill="#77709f" stroke="#443" stroke-width="1" transform="rotate(0 788 239)"/>
+<g transform="translate(170 338) rotate(0) scale(0.85)"><path d="M-62 4C-40 -2 -26 -13 0 -13S42 -4 64 -8C44 4 34 12 6 13S-36 6 -62 4Z" fill="#cfe0a0" stroke="#5d7a26" stroke-width="1.5"/><ellipse cx="0" cy="0" rx="15" ry="7" fill="#77709f" stroke="#443" stroke-width=".9"/></g>
+<g transform="translate(730 262) rotate(-70) scale(0.5)"><path d="M-62 4C-40 -2 -26 -13 0 -13S42 -4 64 -8C44 4 34 12 6 13S-36 6 -62 4Z" fill="#cfe0a0" stroke="#5d7a26" stroke-width="1.5"/><ellipse cx="0" cy="0" rx="15" ry="7" fill="#77709f" stroke="#443" stroke-width=".9"/></g>
+<g transform="translate(520 422) rotate(0) scale(0.62)"><path d="M-62 4C-40 -2 -26 -13 0 -13S42 -4 64 -8C44 4 34 12 6 13S-36 6 -62 4Z" fill="#cfe0a0" stroke="#5d7a26" stroke-width="1.5"/><ellipse cx="0" cy="0" rx="15" ry="7" fill="#77709f" stroke="#443" stroke-width=".9"/></g>
+<g transform="translate(756 100) rotate(20) scale(0.62)"><path d="M-62 4C-40 -2 -26 -13 0 -13S42 -4 64 -8C44 4 34 12 6 13S-36 6 -62 4Z" fill="#cfe0a0" stroke="#5d7a26" stroke-width="1.5"/><ellipse cx="0" cy="0" rx="15" ry="7" fill="#77709f" stroke="#443" stroke-width=".9"/></g>
+<text x="130" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">기도</text>
+<text x="510" y="226" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐포관</text>
+<text x="398" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐포</text>
+<text x="650" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐포</text>
+<text x="170" y="474" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐동맥 쪽 혈관</text>
+<path d="M72 104L104 130" stroke="#222" stroke-width="1.1"/><circle cx="104" cy="130" r="2.6" fill="#222"/>
+<text x="72" y="100" text-anchor="start" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">기도평활근세포</text>
+<path d="M232 80L298 118" stroke="#222" stroke-width="1.1"/><circle cx="298" cy="118" r="2.6" fill="#222"/>
+<text x="232" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#6b3fa0" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">관 근섬유모세포(DMF)</text>
+<path d="M462 272L451 300" stroke="#222" stroke-width="1.1"/><circle cx="451" cy="300" r="2.6" fill="#222"/>
+<text x="462" y="268" text-anchor="start" font-size="14" font-weight="700" fill="#6b3fa0" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐포 근섬유모세포(AMF)</text>
+<path d="M126 367L160 346" stroke="#222" stroke-width="1.1"/><circle cx="160" cy="346" r="2.6" fill="#222"/>
+<text x="126" y="372" text-anchor="middle" font-size="14" font-weight="700" fill="#5d7a26" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">다발 섬유모세포</text>
+<path d="M600 479L640 436" stroke="#222" stroke-width="1.1"/><circle cx="640" cy="436" r="2.6" fill="#222"/>
+<text x="600" y="484" text-anchor="start" font-size="14" font-weight="700" fill="#8a6d00" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">주피세포</text>
+<path d="M742 82L756 96" stroke="#222" stroke-width="1.1"/><circle cx="756" cy="96" r="2.6" fill="#222"/>
+<text x="742" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#5d7a26" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">폐포 섬유모세포</text>
+<path d="M380 479L282 444" stroke="#222" stroke-width="1.1"/><circle cx="282" cy="444" r="2.6" fill="#222"/>
+<text x="380" y="484" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">혈관평활근세포</text>
+<rect x="20" y="512" width="262" height="80" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="151.0" y="539.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">혈관 축</text>
+<text x="151.0" y="557.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">혈관평활근세포, 주피세포</text>
+<text x="151.0" y="575.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">표지 PDGFRB</text>
+<rect x="299" y="512" width="262" height="80" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="430.0" y="539.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">상피 축</text>
+<text x="430.0" y="557.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">기도평활근, DMF(HHIP·CDH4)</text>
+<text x="430.0" y="575.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">AMF(PDGFRA 높음)</text>
+<rect x="578" y="512" width="262" height="80" rx="8" fill="#f1f6e2" stroke="#5d7a26" stroke-width="1.6"/>
+<text x="709.0" y="539.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">간질 축</text>
+<text x="709.0" y="557.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">다발과 폐포의 섬유모세포</text>
+<text x="709.0" y="575.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">MEOX2, 폐포 쪽은 Wnt2</text>
+<text x="430" y="622" text-anchor="middle" font-size="14" font-weight="700" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">AMF는 마우스에서 생후 7일 무렵 가장 많고 30일에는 거의 없다. DMF는 남는다.</text>
+<text x="16" y="652" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모식도. 마우스 연구(Narvaez del Pilar 2022, Snitow 2026)의 자리를 한 장에 모았다. 크기는 실제 비율이 아니다.</text>
+<text x="16" y="672" text-anchor="start" font-size="11.5" font-weight="400" fill="#444444">모든 그림을 직접 그렸다.</text>
+</svg>
