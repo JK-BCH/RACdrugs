@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>HRCT 네 범주에서 다학제 논의를 거쳐 IPF 진단에 이르는 흐름</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">IPF가 의심될 때 (2022 지침을 간추린 그림)</text>
+<rect x="230" y="54" width="400" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="84.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">원인 모를 양측 섬유화</text>
+<text x="430.0" y="103.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">바닥 수포음, 대개 60세 초과</text>
+<path d="M430 124 L430 152" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="230" y="156" width="400" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="186.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">알려진 원인 찾기</text>
+<text x="430.0" y="205.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">노출, 약물, 결합조직질환</text>
+<path d="M430 226 V250 M115 250 H745" fill="none" stroke="#444444" stroke-width="2"/>
+<path d="M115 250 L115 280" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="20" y="284" width="190" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="115.0" y="316.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">UIP</text>
+<text x="115.0" y="335.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">벌집 있음, &gt;90%</text>
+<path d="M325 250 L325 280" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="230" y="284" width="190" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="325.0" y="316.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">probable UIP</text>
+<text x="325.0" y="335.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">벌집 없음, 70–89%</text>
+<path d="M535 250 L535 280" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="440" y="284" width="190" height="74" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="535.0" y="316.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">indeterminate</text>
+<text x="535.0" y="335.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">미만성, 51–69%</text>
+<path d="M745 250 L745 280" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="650" y="284" width="190" height="74" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="745.0" y="316.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">다른 진단 시사</text>
+<text x="745.0" y="335.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">≤50%</text>
+<path d="M115 358 L115 400" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<path d="M325 358 L325 400" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<path d="M535 358 L535 400" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<path d="M745 358 L745 400" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="20" y="404" width="820" height="66" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="432.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">다학제 논의(MDD)</text>
+<text x="430.0" y="451.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">probable UIP도 임상이 맞으면 조직검사 없이 IPF로 진단할 수 있다</text>
+<path d="M220 470 L220 496" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<path d="M640 470 L640 496" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="40" y="500" width="360" height="46" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="220.0" y="528.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">IPF 진단, 3–6개월마다 추적</text>
+<rect x="460" y="500" width="360" height="46" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="640.0" y="528.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">불확실하면 생검을 논의</text>
+</svg>

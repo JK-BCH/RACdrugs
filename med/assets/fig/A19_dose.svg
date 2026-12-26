@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>압박 이후의 판단과 epinephrine의 경로별 용량</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">압박 이후: epinephrine의 경로와 부피 (농도 0.1 mg/mL)</text>
+<rect x="230" y="46" width="400" height="66" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="74.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">환기 + 압박에도 심박수 &lt; 60</text>
+<text x="430.0" y="93.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">혈관을 잡는다: 제대정맥관, 안 되면 골내</text>
+<path d="M330 112 L210 148" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M530 112 L650 148" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<rect x="30" y="150" width="380" height="128" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="220.0" y="181.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">정맥·골내 (먼저)</text>
+<text x="220.0" y="200.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">0.01–0.03 mg/kg = 0.1–0.3 mL/kg</text>
+<text x="220.0" y="219.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">NRP 첫 용량 0.02 mg/kg = 0.2 mL/kg</text>
+<text x="220.0" y="238.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이어서 식염수 3 mL</text>
+<text x="220.0" y="257.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">3–5분마다 반복 (ERC 4분)</text>
+<rect x="450" y="150" width="380" height="128" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="640.0" y="181.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">기관내 (혈관을 잡는 동안)</text>
+<text x="640.0" y="200.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">0.05–0.1 mg/kg = 0.5–1 mL/kg</text>
+<text x="640.0" y="219.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">NRP 첫 용량 0.1 mg/kg = 1 mL/kg</text>
+<text x="640.0" y="238.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">반응이 없고 혈관이 생기면</text>
+<text x="640.0" y="257.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">간격을 기다리지 않고 정맥 투여</text>
+<path d="M450 214 L412 214" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<text x="430" y="312" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">NRP 첫 용량의 계산값</text>
+<text x="130" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">체중</text>
+<text x="300" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">정맥 mg</text>
+<text x="480" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">정맥 mL</text>
+<text x="690" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">기관내 mg = mL</text>
+<text x="130" y="366" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">1 kg</text>
+<text x="300" y="366" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.02</text>
+<text x="480" y="366" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.2</text>
+<text x="690" y="366" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.1 mg = 1 mL</text>
+<text x="130" y="390" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">2 kg</text>
+<text x="300" y="390" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.04</text>
+<text x="480" y="390" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.4</text>
+<text x="690" y="390" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.2 mg = 2 mL</text>
+<text x="130" y="414" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">3 kg</text>
+<text x="300" y="414" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.06</text>
+<text x="480" y="414" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.6</text>
+<text x="690" y="414" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0.3 mg = 3 mL</text>
+<path d="M430 428 L430 452" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="130" y="454" width="600" height="88" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="484.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">그래도 심박수 &lt; 60</text>
+<text x="430.0" y="503.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">환기를 다시 확인. 저혈량 단서가 있으면 10–20 mL/kg. 기흉도 생각</text>
+<text x="430.0" y="522.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심박수가 없으면 출생 뒤 20분쯤 중단을 의논</text>
+</svg>

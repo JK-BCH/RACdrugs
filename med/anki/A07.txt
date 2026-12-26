@@ -1,0 +1,20 @@
+RDS의 중심 원인과 그 결과로 호기말에 일어나는 일은?;surfactant 부족. 표면장력이 높아 호기말에 폐포가 허탈된다.;A07 Recall
+surfactant의 주성분 인지질은?;DPPC(포화 phosphatidylcholine);A07 Recall
+surfactant를 만드는 세포와 분비 전에 담아 두는 구조는?;AT2 세포, lamellar body;A07 Recall
+쓰고 난 surfactant는 어디로 가나?;AT2가 재활용하거나 폐포대식세포(AM)가 분해한다.;A07 Recall
+GM-CSF 수용체에 결함이 있으면 폐에 무엇이 쌓이고 병 이름은?;surfactant가 쌓인다. 폐포단백증(PAP). AM이 분해하지 못하기 때문이다.;A07 Application
+RDS에서 저산소가 스스로 나빠지는 두 길은?;저산소·산증 → PVR ↑ → 우좌단락, 그리고 단백 누출 → 남은 surfactant의 기능 억제;A07 Analysis
+신음(grunting)은 생리적으로 무슨 일을 하나?;성문을 반쯤 닫고 내쉬어 호기말 압력을 만들고 폐포 허탈을 막는다. CPAP과 같은 원리다.;A07 Application
+RDS의 전형적인 흉부 X선 소견은?;간유리 음영과 공기기관지조영, 폐 부피 감소;A07 Recall
+산전 스테로이드의 기본 대상 주수는(ACOG)?;24주 0일–33주 6일, 7일 안에 분만할 위험이 있을 때;A07 Recall
+산전 스테로이드가 줄이는 것과 RDS의 RR은(Cochrane 2020)?;주산기 사망, 신생아 사망, RDS, IVH를 줄인다. RDS RR 0.71.;A07 Recall
+후기 조산(34주 0일–36주 6일) betamethasone의 이득과 손해는?;호흡 문제 14.4% → 11.6%로 감소, 신생아 저혈당 15.0% → 24.0%로 증가;A07 Analysis
+자발호흡이 있는 조산아의 분만실 첫 호흡 보조는(유럽 2022)?;CPAP 6 cmH2O 이상;A07 Recall
+CPAP 중인 아기에게 surfactant를 주는 문턱은(유럽 2022)?;CPAP 6 cmH2O 이상인데 FiO2 0.30 초과, 또는 폐초음파가 필요를 시사할 때;A07 Recall
+FiO2 0.30 문턱은 확정된 값인가?;아니다. 네트워크 메타분석은 30주 이하에서 0.40 이상일 때 고려할 수 있다고 했고, 둘 중 무엇이 나은지 가릴 근거는 부족하다.;A07 Analysis
+LISA와 INSURE의 차이는?;LISA는 자발호흡과 CPAP을 유지한 채 가는 관으로 준다. INSURE는 삽관해 주고 짧게 양압환기한 뒤 발관한다.;A07 Application
+OPTIMIST-A의 1차 결과와 BPD 결과를 어떻게 읽나?;사망 또는 BPD(1차)는 유의하지 않았다(RR 0.87, 0.74–1.03). 생존아의 BPD 감소(RR 0.83)는 2차 결과다.;A07 Analysis
+surfactant를 준 직후 인공호흡기에서 바로 할 일은?;산소와 압력을 내린다. 폐가 빨리 펴져 그대로 두면 과환기와 과팽창이 된다.;A07 Application
+두 번째 surfactant를 주기 전에 확인할 것은?;관의 위치와 막힘, 기흉, 동맥관, 감염 같은 다른 원인;A07 Application
+만삭아가 심한 RDS처럼 보이고 surfactant에 반응이 없다. 의심할 유전자는?;SFTPB와 ABCA3. 둘 다 상염색체 열성이다.;A07 Application
+SFTPC 변이의 유전 방식과 기전은?;상염색체 우성, 침투율 불완전. 잘못 접힌 단백과 ER stress로 간질성 폐질환이 온다.;A07 Recall

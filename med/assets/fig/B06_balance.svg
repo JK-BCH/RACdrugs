@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>평활근의 힘을 정하는 MLCK와 MLCP의 균형 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="30" text-anchor="start" font-size="16" font-weight="700" fill="#444444">평활근의 힘: MLCK와 MLCP의 균형 (모식도)</text>
+<rect x="40" y="58" width="250" height="54" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="165.0" y="80.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Ca 상승</text>
+<text x="165.0" y="99.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">전압의존 통로 · IP3 수용체</text>
+<rect x="40" y="150" width="250" height="54" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="165.0" y="172.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">MLCK가 켜진다</text>
+<text x="165.0" y="191.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">MLC에 인산을 붙인다</text>
+<rect x="570" y="58" width="250" height="54" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="695.0" y="80.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">MLCP</text>
+<text x="695.0" y="99.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">MYPT1 + PP1c</text>
+<rect x="570" y="150" width="250" height="54" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="695.0" y="172.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">인산을 뗀다</text>
+<text x="695.0" y="191.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이완</text>
+<rect x="330" y="240" width="200" height="70" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="270.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">MLC 인산화 수준</text>
+<text x="430.0" y="289.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">= 수축하는 힘</text>
+<path d="M165 112 L165 150" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M695 112 L695 150" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M165 204 L165 275 L330 275" fill="none" stroke="#1f4e9c" stroke-width="4" marker-end="url(#m1f4e9c)"/>
+<path d="M695 204 L695 275 L530 275" fill="none" stroke="#0f5f5c" stroke-width="4" marker-end="url(#m0f5f5c)"/>
+<path d="M215 430 L215 345 L380 345 L380 312" fill="none" stroke="#b3261e" stroke-width="4" marker-end="url(#mb3261e)"/>
+<path d="M645 430 L645 345 L480 345 L480 312" fill="none" stroke="#6b3fa0" stroke-width="4" marker-end="url(#m6b3fa0)"/>
+<text x="372" y="332" text-anchor="end" font-size="14" font-weight="700" fill="#b3261e">힘 ↑</text>
+<text x="488" y="332" text-anchor="start" font-size="14" font-weight="700" fill="#6b3fa0">힘 ↓</text>
+<text x="430" y="400" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">칼슘 감작: Ca이 그대로여도 힘이 는다</text>
+<rect x="40" y="430" width="350" height="86" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="215.0" y="459.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">MLCP를 막는 길</text>
+<text x="215.0" y="478.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">RhoA–ROCK → MYPT1 Thr-696 · Thr-853</text>
+<text x="215.0" y="497.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">CPI-17 인산화</text>
+<rect x="470" y="430" width="350" height="86" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="645.0" y="459.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">MLCP를 푸는 길</text>
+<text x="645.0" y="478.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">NO → cGMP → PKG</text>
+<text x="645.0" y="497.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Ca 방출 ↓ · CPI-17 인산화 ↓</text>
+<text x="430" y="544" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">ROCK은 내피에서 eNOS 발현과 Ser1177 인산화도 낮춘다.</text>
+</svg>

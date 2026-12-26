@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>난원공과 동맥관의 단락 방향에 따른 해석, iNO에 반응하지 않을 때 찾을 원인</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">단락 방향을 읽고 치료를 고른다</text>
+<rect x="230" y="46" width="400" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="74.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">심초음파</text>
+<text x="430.0" y="93.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">구조, 폐정맥 4개, 심실 기능, 단락 방향</text>
+<path d="M290 112 L145 148" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M430 112 L430 148" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M570 112 L715 148" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="20" y="150" width="260" height="106" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="150.0" y="179.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PFO 우좌·양방향</text>
+<text x="150.0" y="198.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PDA 우좌·양방향</text>
+<text x="150.0" y="217.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">= 폐고혈압</text>
+<text x="150.0" y="236.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐 모집 뒤 iNO</text>
+<rect x="300" y="150" width="260" height="106" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="430.0" y="179.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PFO 좌우</text>
+<text x="430.0" y="198.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PDA 좌우</text>
+<text x="430.0" y="217.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">= 폐내 단락(폐질환)</text>
+<text x="430.0" y="236.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐를 먼저 고친다</text>
+<rect x="580" y="150" width="260" height="106" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="710.0" y="179.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PFO 좌우</text>
+<text x="710.0" y="198.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PDA 우좌</text>
+<text x="710.0" y="217.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">= 좌심실 부전</text>
+<text x="710.0" y="236.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐혈관 확장제가 해로울 수 있다</text>
+<text x="430" y="284" text-anchor="middle" font-size="15" font-weight="700" fill="#6b3fa0">PFO가 우좌로만 흐르면 TAPVC를 배제한다</text>
+<text x="430" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">iNO에 반응하지 않을 때 찾는 순서</text>
+<rect x="15" y="350" width="194" height="106" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="112.0" y="379.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1. 기계와 폐</text>
+<text x="112.0" y="398.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">iNO 전달, 관 위치</text>
+<text x="112.0" y="417.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">기흉, 폐 부피</text>
+<text x="112.0" y="436.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">먼저 X선</text>
+<rect x="227" y="350" width="194" height="106" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="324.0" y="379.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2. 심장과 순환</text>
+<text x="324.0" y="398.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">좌심실·우심실 부전</text>
+<text x="324.0" y="417.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">저혈압</text>
+<text x="324.0" y="436.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심초음파 다시</text>
+<rect x="439" y="350" width="194" height="106" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="536.0" y="379.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">3. 구조 이상</text>
+<text x="536.0" y="398.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">TAPVC, TGA</text>
+<text x="536.0" y="417.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">대동맥궁 이상</text>
+<text x="536.0" y="436.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐정맥 다시 확인</text>
+<rect x="651" y="350" width="194" height="106" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="748.0" y="379.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">4. 폐의 발달 이상</text>
+<text x="748.0" y="398.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">ACDMPV, 저형성</text>
+<text x="748.0" y="417.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">surfactant 단백 결핍</text>
+<text x="748.0" y="436.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">유전자 검사, 생검</text>
+<path d="M209 403 L226 403" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M421 403 L438 403" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M633 403 L650 403" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="130" y="486" width="600" height="86" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="515.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">찾는 동안</text>
+<text x="430.0" y="534.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">OI와 추세를 보고 ECMO 병원과 일찍 연락한다</text>
+<text x="430.0" y="553.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">반응 없는 iNO는 오래 끌지 않되, 갑자기 끊지 않는다</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>우심실을 보호하는 환기와 폐고혈압 환자의 삽관 순서</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="640" fill="#fff"/>
+<text x="215" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">ARDS에서 우심실이 커졌을 때</text>
+<text x="645" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">심한 PH 환자를 삽관해야 할 때</text>
+<rect x="20" y="46" width="390" height="66" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="215.0" y="74.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">심초음파: 면적비 &gt; 0.6 + 중격 이상</text>
+<text x="215.0" y="93.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">급성 폐성심으로 본다</text>
+<path d="M215 112 L215 140" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="142" width="390" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="215.0" y="170.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">고원압과 구동압을 다시 잰다</text>
+<text x="215.0" y="189.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">구동압 ≥ 18은 위험인자</text>
+<path d="M215 208 L215 236" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="238" width="390" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="215.0" y="266.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PEEP: 폐가 열리는지 확인</text>
+<text x="215.0" y="285.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">안 열리면 되돌린다</text>
+<path d="M215 304 L215 332" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="334" width="390" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="215.0" y="362.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PaCO2 ≥ 48이면 원인을 고친다</text>
+<text x="215.0" y="381.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Vt가 너무 줄지 않았는지 본다</text>
+<path d="M215 400 L215 428" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="430" width="390" height="66" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="215.0" y="458.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">P/F &lt; 150이면 엎드린다</text>
+<text x="215.0" y="477.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">16시간 이상</text>
+<path d="M215 496 L215 524" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="526" width="390" height="66" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="215.0" y="554.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">그래도 안 되면</text>
+<text x="215.0" y="573.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">정맥-정맥 ECMO를 의논</text>
+<rect x="450" y="46" width="390" height="66" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="645.0" y="74.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">정말 필요한가?</text>
+<text x="645.0" y="93.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">산소, 고유량 산소, 깨어 있는 ECMO</text>
+<path d="M645 112 L645 140" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="450" y="142" width="390" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="645.0" y="170.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">심초음파로 우심실을 본다</text>
+<text x="645.0" y="189.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">늘어난 우심실에 수액을 붓지 않는다</text>
+<path d="M645 208 L645 236" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="450" y="238" width="390" height="66" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="645.0" y="266.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">norepinephrine</text>
+<text x="645.0" y="285.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">저혈압이면 먼저 시작, 아니면 연결</text>
+<path d="M645 304 L645 332" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="450" y="334" width="390" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="645.0" y="362.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">유도: etomidate, propofol은 피함</text>
+<text x="645.0" y="381.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">무호흡 동안에도 산소를 준다</text>
+<path d="M645 400 L645 428" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="450" y="430" width="390" height="66" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="645.0" y="458.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">평균기도압은 낮게</text>
+<text x="645.0" y="477.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">무기폐·저산소·고탄산은 피함</text>
+<path d="M645 496 L645 524" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="450" y="526" width="390" height="66" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="645.0" y="554.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">나빠지면 흡입 NO와</text>
+<text x="645.0" y="573.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">ECMO를 의논</text>
+</svg>

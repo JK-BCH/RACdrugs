@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>산소가 충분할 때와 부족할 때 HIF-α의 운명</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="215" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#1f4e9c">산소가 충분하다</text>
+<text x="645" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#b3261e">산소가 부족하다</text>
+<rect x="75" y="84" width="280" height="48" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="215.0" y="113.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">HIF-α는 늘 만들어진다</text>
+<rect x="505" y="84" width="280" height="48" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="645.0" y="113.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">HIF-α는 늘 만들어진다</text>
+<path d="M215 132 L215 166" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<rect x="75" y="168" width="280" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="215.0" y="194.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PHD가 프롤린을 수산화</text>
+<text x="215.0" y="213.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">산소·Fe2+·α-KG가 필요</text>
+<path d="M215 230 L215 264" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<rect x="75" y="266" width="280" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="215.0" y="292.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">VHL이 알아보고</text>
+<text x="215.0" y="311.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">ubiquitin을 붙인다</text>
+<path d="M215 328 L215 362" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<rect x="75" y="364" width="280" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="215.0" y="390.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">proteasome에서 분해</text>
+<text x="215.0" y="409.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">표적 유전자 꺼짐</text>
+<path d="M645 132 L645 166" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="505" y="168" width="280" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="645.0" y="194.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PHD가 느려진다</text>
+<text x="645.0" y="213.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수산화가 줄어든다</text>
+<path d="M645 230 L645 264" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="505" y="266" width="280" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="645.0" y="292.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">HIF-α가 쌓여</text>
+<text x="645.0" y="311.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">HIF-β와 짝을 이룬다</text>
+<path d="M645 328 L645 362" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="505" y="364" width="280" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="645.0" y="390.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">HRE에 붙어 유전자를 켠다</text>
+<text x="645.0" y="409.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">해당과정·EPO·VEGF</text>
+<rect x="60" y="456" width="740" height="76" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="489.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">산소가 있어도 HIF가 오르는 경우</text>
+<text x="430.0" y="508.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">철 킬레이터 · 코발트 · DMOG · PHD 억제제 · VHL 돌연변이</text>
+</svg>

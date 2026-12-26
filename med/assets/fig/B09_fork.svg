@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>AT2 재생의 단계와 회복 또는 실패의 갈림 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="34" text-anchor="start" font-size="17" font-weight="700" fill="#444444">AT2에서 AT1으로 가는 단계(마우스)</text>
+<rect x="30" y="90" width="150" height="62" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="105.0" y="116.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">AT2</text>
+<text x="105.0" y="135.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">증식</text>
+<rect x="240" y="90" width="150" height="62" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="315.0" y="126.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">세포주기 정지</text>
+<rect x="450" y="90" width="170" height="62" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="535.0" y="116.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이행 상태</text>
+<text x="535.0" y="135.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">KRT8 높음</text>
+<rect x="680" y="90" width="150" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="755.0" y="116.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">AT1</text>
+<text x="755.0" y="135.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">회복</text>
+<path d="M180 121 L240 121" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M390 121 L450 121" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M620 121 L680 121" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<text x="130" y="192" text-anchor="start" font-size="14.5" font-weight="700" fill="#6b3fa0">TGF-β 신호</text>
+<path d="M130 250 C200 250 240 184 330 184 C420 184 470 200 540 218 C620 234 700 236 830 236" fill="none" stroke="#6b3fa0" stroke-width="3"/>
+<text x="330" y="210" text-anchor="middle" font-size="13.5" font-weight="400" fill="#6b3fa0">정지에 필요</text>
+<text x="755" y="224" text-anchor="middle" font-size="13.5" font-weight="400" fill="#6b3fa0">꺼져야 분화</text>
+<rect x="400" y="300" width="270" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="535.0" y="326.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이행 상태에 머묾</text>
+<text x="535.0" y="345.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">노화 표지, 섬유화와 함께</text>
+<path d="M560 152 L560 300" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<text x="572" y="268" text-anchor="start" font-size="13.5" font-weight="400" fill="#b3261e">IL-1β·TGF-β 지속, 섬유화 지속</text>
+<rect x="30" y="300" width="270" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="165.0" y="326.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">기도 쪽 전구세포 유입</text>
+<text x="165.0" y="345.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">AT2가 모자랄 때</text>
+<rect x="30" y="425" width="270" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="165.0" y="451.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">AT2·AT1로 분화</text>
+<text x="165.0" y="470.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Notch가 꺼진다</text>
+<rect x="400" y="425" width="270" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="535.0" y="451.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Krt5+ 세포가 남음</text>
+<text x="535.0" y="470.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Notch 지속, 작은 낭</text>
+<path d="M75 152 L75 300" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M165 362 L165 425" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M300 340 L350 340 L350 456 L400 456" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<text x="430" y="522" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444">마우스 실험을 모은 모식도다. 곡선은 측정값이 아니다.</text>
+<text x="430" y="545" text-anchor="middle" font-size="13.5" font-weight="400" fill="#444444">사람의 초기 ARDS에서는 이행 상태 세포가 섬유화 없이도 보인다.</text>
+</svg>

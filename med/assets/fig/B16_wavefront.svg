@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>허혈 시간과 심장벽의 괴사 범위</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">관상동맥을 막은 시간이 길수록 괴사가 바깥으로 번진다</text>
+<text x="430" y="60" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">개의 회선지 폐색(Reimer 1977). 막대 전체가 심장벽의 두께다</text>
+<rect x="170" y="110" width="110" height="330" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<rect x="170" y="314.6" width="110" height="125.4" fill="#b3261e" fill-opacity="0.75" stroke="#b3261e" stroke-width="1.6"/>
+<text x="225.0" y="385.3" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">38%</text>
+<text x="225.0" y="468" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">40분</text>
+<rect x="330" y="110" width="110" height="330" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<rect x="330" y="251.9" width="110" height="188.1" fill="#b3261e" fill-opacity="0.75" stroke="#b3261e" stroke-width="1.6"/>
+<text x="385.0" y="353.95" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">57%</text>
+<text x="385.0" y="468" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">3시간</text>
+<rect x="490" y="110" width="110" height="330" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<rect x="490" y="205.7" width="110" height="234.3" fill="#b3261e" fill-opacity="0.75" stroke="#b3261e" stroke-width="1.6"/>
+<text x="545.0" y="330.85" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">71%</text>
+<text x="545.0" y="468" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">6시간</text>
+<rect x="650" y="110" width="110" height="330" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<rect x="650" y="159.5" width="110" height="280.5" fill="#b3261e" fill-opacity="0.75" stroke="#b3261e" stroke-width="1.6"/>
+<text x="705.0" y="307.75" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">85%</text>
+<text x="705.0" y="468" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">24시간</text>
+<text x="155" y="126" text-anchor="end" font-size="15" font-weight="700" fill="#0f5f5c">심외막 쪽</text>
+<text x="155" y="434" text-anchor="end" font-size="15" font-weight="700" fill="#b3261e">심내막 쪽</text>
+<path d="M110 400 L110 150" fill="none" stroke="#b3261e" stroke-width="4" marker-end="url(#mb3261e)"/>
+<text x="98" y="275.0" text-anchor="end" font-size="14" font-weight="400" fill="#b3261e">괴사의</text>
+<text x="98" y="295.0" text-anchor="end" font-size="14" font-weight="400" fill="#b3261e">진행</text>
+<rect x="230" y="492" width="16" height="16" fill="#e6f4f2" stroke="#0f5f5c"/>
+<text x="254" y="505" text-anchor="start" font-size="14" font-weight="400" fill="#444444">살아 있는 심근(구할 수 있는 부분)</text>
+<rect x="510" y="492" width="16" height="16" fill="#b3261e" fill-opacity="0.75" stroke="#b3261e"/>
+<text x="534" y="505" text-anchor="start" font-size="14" font-weight="400" fill="#444444">괴사</text>
+<text x="430" y="540" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">40분·3시간·6시간은 폐색 뒤 재관류, 24시간은 영구 결찰. 사람의 시간표가 아니다.</text>
+</svg>

@@ -1,0 +1,20 @@
+리소좀과 미토콘드리아가 하는 일은?;리소좀은 삼킨 것과 낡은 부품을 분해한다. 미토콘드리아는 산소를 써서 ATP를 만든다.;C01 Recall
+사람 세포의 약 90%는 어떤 세포인가?;핵이 없는 적혈구와 혈소판이다(70 kg 남성 추정).;C01 Recall
+endocrine, paracrine, autocrine을 거리로 구분하면?;endocrine은 피를 타고 멀리, paracrine은 옆 세포로, autocrine은 자기 자신에게 간다.;C01 Recall
+같은 신호 물질이 세포마다 다른 결과를 내는 이유는?;수용체와 그다음 신호 단백질이 세포마다 다르기 때문이다.;C01 Analysis
+PAMP와 DAMP의 차이는?;PAMP는 병원체가 가진 무늬(예: LPS), DAMP는 다친 자기 세포에서 나온 물질이다.;C01 Recall
+NF-κB가 핵으로 들어가기까지의 순서는?;수용체 활성 → IKK가 IκB를 인산화 → IκB 분해 → NF-κB가 핵으로 이동;C01 Recall
+네 가지 기본 조직은?;상피, 결합, 근육, 신경;C01 Recall
+폐포 표면과 혈관 안쪽이 단층편평인 이유는?;물질이 오가려면 얇아야 한다. 닳는 곳은 중층편평이다.;C01 Application
+급성 염증의 다섯 징후는?;발적, 부종, 열, 통증, 기능 상실;C01 Recall
+내독소를 맞은 사람에서 TNF와 IL-6의 최고점은?;TNF 60–90분, IL-6 120–150분. TNF가 먼저다.;C01 Recall
+열이 난 지 2시간 된 환자의 CRP가 정상이다. 염증이 없다고 말할 수 있나?;없다. CRP는 약 6시간에 오르기 시작하고 48시간쯤 최고다.;C01 Application
+급성 염증에 가장 먼저 오는 백혈구와 NET의 역할은?;호중구. NET은 염색질과 과립 단백질의 그물로 세균을 붙잡아 죽인다.;C01 Recall
+호중구 수명 자료가 갈리는 두 값은?;Pillay 2010은 5.4일, Lahoz-Beneytez 2016은 혈중 반감기 19시간. 뒤 논문은 모형의 가정 차이로 설명한다.;C01 Analysis
+사람 단핵구 세 종류가 바뀌는 순서와 classical의 몫은?;classical → intermediate → nonclassical. classical이 약 85%다.;C01 Recall
+조직 대식세포의 두 기원은?;태아기에 자리 잡아 스스로 유지되는 세포와, 염증 때 단핵구에서 온 세포;C01 Recall
+IL-1β를 만드는 두 단계는?;① NF-κB가 비활성 전구체를 만든다. ② NLRP3 inflammasome의 caspase-1이 자른다.;C01 Recall
+Il1b mRNA가 올랐다. 활성 IL-1β가 늘었다고 결론 낼 수 있나?;없다. mRNA는 준비 단계다. 잘려 나온 단백질을 따로 재야 한다.;C01 Application
+대식세포를 손상 중에 없앨 때와 회복기에 없앨 때의 차이는(마우스 간)?;손상 중에는 간 손상이 줄고, 회복기에는 기질 분해가 안 되어 구조가 잘 돌아오지 않는다.;C01 Analysis
+섬유화의 주된 세포와 그 세포로 바꾸는 신호는?;근섬유모세포(α-SMA 양성, ECM 생산). TGF-β1이 섬유모세포를 바꾼다.;C01 Recall
+α-SMA 염색이 늘었다. 이것만으로 섬유화라고 하면 안 되는 이유는?;α-SMA는 평활근에도 있다. collagen 등 ECM을 함께 봐야 한다.;C01 Application

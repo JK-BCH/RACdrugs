@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>정맥영양에서 장관영양으로 옮겨 가는 과정</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">정맥영양(PN)에서 장관영양(EN)으로</text>
+<path d="M80,300 L80,120 C260,120 420,190 620,300 Z" fill="#e8eefb" stroke="#1f4e9c" stroke-width="2.5"/>
+<path d="M80,300 C250,292 430,220 620,120 L800,120 L800,300 Z" fill="#fff8e1" fill-opacity="0.75" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M80,70 L80,300 L815,300" fill="none" stroke="#444444" stroke-width="2"/>
+<text x="90" y="82" text-anchor="start" font-size="13" font-weight="400" fill="#444444">몫(모식도, 잰 값이 아니다)</text>
+<text x="120" y="190" text-anchor="start" font-size="15" font-weight="700" fill="#1f4e9c">PN: 포도당, 아미노산, 지방</text>
+<text x="660" y="200" text-anchor="start" font-size="15" font-weight="700" fill="#444444">EN: 젖</text>
+<text x="80" y="322" text-anchor="start" font-size="13" font-weight="400" fill="#444444">태어난 날</text>
+<text x="400" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#444444">이행기: 두 길을 더해서 센다</text>
+<text x="800" y="322" text-anchor="end" font-size="13" font-weight="400" fill="#444444">완전 장관영양</text>
+<rect x="30" y="350" width="255" height="112" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="157.5" y="382.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">첫날 PN</text>
+<text x="157.5" y="401.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">45–55 kcal/kg/일</text>
+<text x="157.5" y="420.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">아미노산 1.5–2.5 g/kg/일</text>
+<text x="157.5" y="439.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">인을 함께 준다</text>
+<rect x="302" y="350" width="255" height="112" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="429.5" y="382.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2일째부터 PN</text>
+<text x="429.5" y="401.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">90–120 kcal/kg/일</text>
+<text x="429.5" y="420.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">아미노산 2.5–3.5 g/kg/일</text>
+<text x="429.5" y="439.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">비단백 열량 65 초과</text>
+<rect x="574" y="350" width="255" height="112" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="701.5" y="382.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">EN</text>
+<text x="701.5" y="401.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">115–140 kcal/kg/일</text>
+<text x="701.5" y="420.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">단백질 3.5–4.0 g/kg/일</text>
+<text x="701.5" y="439.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">모유는 강화한다</text>
+<text x="430" y="500" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">증량: 느림 15–24, 빠름 30–40 mL/kg/일. 느린 쪽에서 NEC가 줄지 않았다.</text>
+<text x="430" y="535" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">값: ESPGHAN 2018(PN, 37주 미만), 2022(EN)</text>
+</svg>

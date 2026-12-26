@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>신생아 혈액가스를 읽는 일곱 단계와 판단</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="620" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">신생아 혈액가스를 읽는 일곱 단계</text>
+<rect x="20" y="48" width="150" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="95.0" y="83.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">1. 표본</text>
+<rect x="190" y="48" width="310" height="60" rx="8" fill="#ffffff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="345.0" y="83.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">동맥 / 모세 / 정맥, 관류와 기포</text>
+<rect x="520" y="48" width="320" height="60" rx="8" fill="#ffffff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="680.0" y="83.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아기와 맞지 않으면 다시 뽑는다</text>
+<path d="M95 108 L95 127" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="128" width="150" height="60" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="95.0" y="163.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">2. pH</text>
+<rect x="190" y="128" width="310" height="60" rx="8" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="345.0" y="163.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">산증인가 알칼리증인가</text>
+<rect x="520" y="128" width="320" height="60" rx="8" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="163.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이탈 중에는 7.22 초과를 본다</text>
+<path d="M95 188 L95 207" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="208" width="150" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="95.0" y="243.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">3. PaCO2</text>
+<rect x="190" y="208" width="310" height="60" rx="8" fill="#ffffff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="345.0" y="243.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">호흡이 pH를 설명하는가</text>
+<rect x="520" y="208" width="320" height="60" rx="8" fill="#ffffff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="680.0" y="243.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">35 mmHg 미만이면 과환기부터 찾는다</text>
+<path d="M95 268 L95 287" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="288" width="150" height="60" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="95.0" y="323.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">4. HCO3, BE</text>
+<rect x="190" y="288" width="310" height="60" rx="8" fill="#ffffff" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="345.0" y="323.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대사가 pH를 설명하는가</text>
+<rect x="520" y="288" width="320" height="60" rx="8" fill="#ffffff" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="680.0" y="323.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">낮으면 젖산, 음이온 차이를 본다</text>
+<path d="M95 348 L95 367" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="368" width="150" height="60" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="95.0" y="403.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">5. 보상</text>
+<rect x="190" y="368" width="310" height="60" rx="8" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="345.0" y="403.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">예상 PaCO2 = 1.5 × HCO3 + 8 ± 2</text>
+<rect x="520" y="368" width="320" height="60" rx="8" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="403.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">예상보다 높으면 환기도 모자란다</text>
+<path d="M95 428 L95 447" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="448" width="150" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="95.0" y="483.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">6. 산소화</text>
+<rect x="190" y="448" width="310" height="60" rx="8" fill="#ffffff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="345.0" y="483.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PaO2를 FiO2, MAP과 함께</text>
+<rect x="520" y="448" width="320" height="60" rx="8" fill="#ffffff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="680.0" y="483.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">OI = MAP × FiO2 × 100 ÷ PaO2</text>
+<path d="M95 508 L95 527" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="528" width="150" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="95.0" y="563.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">7. 결정</text>
+<rect x="190" y="528" width="310" height="60" rx="8" fill="#ffffff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="345.0" y="563.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아기, 설정, 앞의 값과의 차이</text>
+<rect x="520" y="528" width="320" height="60" rx="8" fill="#ffffff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="680.0" y="563.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">하나만 바꾸고 다시 잰다</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>38주 아기의 광선치료, 상향치료, 교환수혈 문턱</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="20" y="28" text-anchor="start" font-size="17" font-weight="700" fill="#1a1a1a">38주 아기의 문턱 (TSB, mg/dL)</text>
+<text x="230.0" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">신경독성 위험인자 없음</text>
+<path d="M80 408.2 H380" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="413.2" text-anchor="end" font-size="13" font-weight="400" fill="#444444">10</text>
+<path d="M80 328.6 H380" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="333.6" text-anchor="end" font-size="13" font-weight="400" fill="#444444">15</text>
+<path d="M80 249.1 H380" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="254.1" text-anchor="end" font-size="13" font-weight="400" fill="#444444">20</text>
+<path d="M80 169.5 H380" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="174.5" text-anchor="end" font-size="13" font-weight="400" fill="#444444">25</text>
+<path d="M80 90.0 H380" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="95.0" text-anchor="end" font-size="13" font-weight="400" fill="#444444">30</text>
+<path d="M80 90 V440 H380" stroke="#444444" stroke-width="1.5" fill="none"/>
+<text x="80.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">24</text>
+<text x="180.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">48</text>
+<text x="280.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">72</text>
+<text x="380.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">96</text>
+<text x="230.0" y="482" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">생후 시간</text>
+<path d="M80.0 226.8 L180.0 183.9 L280.0 153.6 L380.0 136.1" fill="none" stroke="#b3261e" stroke-width="3" stroke-dasharray=""/>
+<circle cx="80.0" cy="226.8" r="4" fill="#b3261e"/>
+<circle cx="180.0" cy="183.9" r="4" fill="#b3261e"/>
+<circle cx="280.0" cy="153.6" r="4" fill="#b3261e"/>
+<circle cx="380.0" cy="136.1" r="4" fill="#b3261e"/>
+<path d="M80.0 258.6 L180.0 215.7 L280.0 185.5 L380.0 168.0" fill="none" stroke="#8a6d00" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="80.0" cy="258.6" r="4" fill="#8a6d00"/>
+<circle cx="180.0" cy="215.7" r="4" fill="#8a6d00"/>
+<circle cx="280.0" cy="185.5" r="4" fill="#8a6d00"/>
+<circle cx="380.0" cy="168.0" r="4" fill="#8a6d00"/>
+<path d="M80.0 371.6 L180.0 312.7 L280.0 268.2 L380.0 236.4" fill="none" stroke="#1f4e9c" stroke-width="3" stroke-dasharray=""/>
+<circle cx="80.0" cy="371.6" r="4" fill="#1f4e9c"/>
+<circle cx="180.0" cy="312.7" r="4" fill="#1f4e9c"/>
+<circle cx="280.0" cy="268.2" r="4" fill="#1f4e9c"/>
+<circle cx="380.0" cy="236.4" r="4" fill="#1f4e9c"/>
+<text x="100.0" y="207.8" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">21.4</text>
+<text x="180.0" y="173.9" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">24.1</text>
+<text x="280.0" y="143.6" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">26.0</text>
+<text x="380.0" y="126.1" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">27.1</text>
+<text x="100.0" y="391.6" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">12.3</text>
+<text x="180.0" y="332.7" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">16.0</text>
+<text x="280.0" y="288.2" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">18.8</text>
+<text x="380.0" y="256.4" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">20.8</text>
+<text x="650.0" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">신경독성 위험인자 있음</text>
+<path d="M500 408.2 H800" stroke="#dddddd" stroke-width="1"/>
+<text x="490" y="413.2" text-anchor="end" font-size="13" font-weight="400" fill="#444444">10</text>
+<path d="M500 328.6 H800" stroke="#dddddd" stroke-width="1"/>
+<text x="490" y="333.6" text-anchor="end" font-size="13" font-weight="400" fill="#444444">15</text>
+<path d="M500 249.1 H800" stroke="#dddddd" stroke-width="1"/>
+<text x="490" y="254.1" text-anchor="end" font-size="13" font-weight="400" fill="#444444">20</text>
+<path d="M500 169.5 H800" stroke="#dddddd" stroke-width="1"/>
+<text x="490" y="174.5" text-anchor="end" font-size="13" font-weight="400" fill="#444444">25</text>
+<path d="M500 90.0 H800" stroke="#dddddd" stroke-width="1"/>
+<text x="490" y="95.0" text-anchor="end" font-size="13" font-weight="400" fill="#444444">30</text>
+<path d="M500 90 V440 H800" stroke="#444444" stroke-width="1.5" fill="none"/>
+<text x="500.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">24</text>
+<text x="600.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">48</text>
+<text x="700.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">72</text>
+<text x="800.0" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">96</text>
+<text x="650.0" y="482" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">생후 시간</text>
+<path d="M500.0 285.7 L600.0 245.9 L700.0 215.7 L800.0 193.4" fill="none" stroke="#b3261e" stroke-width="3" stroke-dasharray=""/>
+<circle cx="500.0" cy="285.7" r="4" fill="#b3261e"/>
+<circle cx="600.0" cy="245.9" r="4" fill="#b3261e"/>
+<circle cx="700.0" cy="215.7" r="4" fill="#b3261e"/>
+<circle cx="800.0" cy="193.4" r="4" fill="#b3261e"/>
+<path d="M500.0 317.5 L600.0 277.7 L700.0 247.5 L800.0 225.2" fill="none" stroke="#8a6d00" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="500.0" cy="317.5" r="4" fill="#8a6d00"/>
+<circle cx="600.0" cy="277.7" r="4" fill="#8a6d00"/>
+<circle cx="700.0" cy="247.5" r="4" fill="#8a6d00"/>
+<circle cx="800.0" cy="225.2" r="4" fill="#8a6d00"/>
+<path d="M500.0 398.6 L600.0 344.5 L700.0 303.2 L800.0 276.1" fill="none" stroke="#1f4e9c" stroke-width="3" stroke-dasharray=""/>
+<circle cx="500.0" cy="398.6" r="4" fill="#1f4e9c"/>
+<circle cx="600.0" cy="344.5" r="4" fill="#1f4e9c"/>
+<circle cx="700.0" cy="303.2" r="4" fill="#1f4e9c"/>
+<circle cx="800.0" cy="276.1" r="4" fill="#1f4e9c"/>
+<text x="520.0" y="266.7" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">17.7</text>
+<text x="600.0" y="235.9" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">20.2</text>
+<text x="700.0" y="205.7" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">22.1</text>
+<text x="800.0" y="183.4" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">23.5</text>
+<text x="520.0" y="418.6" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">10.6</text>
+<text x="600.0" y="364.5" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">14.0</text>
+<text x="700.0" y="323.2" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">16.6</text>
+<text x="800.0" y="296.1" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">18.3</text>
+<path d="M90 512 h44" stroke="#1f4e9c" stroke-width="3" stroke-dasharray=""/>
+<text x="144" y="517" text-anchor="start" font-size="15" font-weight="700" fill="#1f4e9c">광선치료</text>
+<path d="M290 512 h44" stroke="#8a6d00" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="344" y="517" text-anchor="start" font-size="15" font-weight="700" fill="#8a6d00">상향치료(교환수혈 − 2)</text>
+<path d="M570 512 h44" stroke="#b3261e" stroke-width="3" stroke-dasharray=""/>
+<text x="624" y="517" text-anchor="start" font-size="15" font-weight="700" fill="#b3261e">교환수혈</text>
+<text x="20" y="552" text-anchor="start" font-size="14" font-weight="400" fill="#444444">AAP 2022 지침 그림의 선에서 24, 48, 72, 96시간 값을 읽어 직선으로 이은 근사 그림이다.</text>
+<text x="20" y="576" text-anchor="start" font-size="14" font-weight="400" fill="#444444">진료에는 원문의 시간별 표를 쓴다.</text>
+</svg>

@@ -1,0 +1,50 @@
+"""C02 그림: 기도 세대와 총단면적, 폐포벽의 층."""
+from figs import Fig, RED, BLUE, PURPLE, GRAY, TEAL, AMBER, LRED, LBLUE, LPURPLE, LTEAL, LAMBER
+
+f = Fig(860, 560, "기도의 세대와 총단면적")
+f.text(30, 35, "전도 부위: 공기를 나른다 (처음 약 15세대)", 16, BLUE, "start", True)
+f.box(30, 55, 150, 60, ["기관", "연골 있음"], LBLUE, BLUE)
+f.box(235, 55, 150, 60, ["기관지", "연골 있음"], LBLUE, BLUE)
+f.box(440, 55, 150, 60, ["세기관지", "연골 없음"], LBLUE, BLUE)
+f.box(645, 55, 180, 60, ["종말세기관지", "전도 부위의 끝"], LBLUE, BLUE)
+for a, b in ((180, 235), (385, 440), (590, 645)):
+    f.arrow([(a, 85), (b, 85)], BLUE)
+f.text(30, 165, "호흡 부위: 가스교환 (약 15–23세대)", 16, RED, "start", True)
+f.box(645, 185, 180, 60, ["호흡세기관지", "벽에 폐포가 붙는다"], LRED, RED)
+f.box(440, 185, 150, 60, ["폐포관"], LRED, RED)
+f.box(235, 185, 150, 60, ["폐포낭"], LRED, RED)
+f.box(30, 185, 150, 60, ["폐포", "AT1 · AT2"], LRED, RED)
+f.arrow([(735, 115), (735, 185)], RED)
+for a, b in ((645, 590), (440, 385), (235, 180)):
+    f.arrow([(a, 215), (b, 215)], RED)
+f.text(30, 300, "합친 단면적 (막대 길이는 값에 비례)", 16, GRAY, "start", True)
+rows = (("기관", 2.5, "약 2.5 cm²"), ("10세대", 13, "13 cm²"), ("acinus 입구", 300, "약 300 cm²"))
+for i, (n, v, t) in enumerate(rows):
+    y = 325 + i * 50
+    f.text(30, y + 21, n, 15, GRAY, "start")
+    w = v / 300 * 540
+    f.parts.append(f'<rect x="150" y="{y}" width="{w:.1f}" height="30" fill="{TEAL}"/>')
+    f.text(150 + w + 12, y + 21, t, 15, TEAL, "start", True)
+f.text(30, 500, "넓어질수록 공기는 느려진다: 기관 약 1 m/s → 첫 호흡세기관지 1 cm/s 미만", 15, GRAY, "start")
+f.text(30, 535, "단면적과 유속: Hsia 등 2016. 가지 모양은 모식도.", 13, GRAY, "start")
+f.save("C02_airway.svg")
+
+f = Fig(860, 560, "폐포벽의 층: 얇은 쪽과 두꺼운 쪽")
+f.box(30, 30, 800, 60, ["폐포 안 (공기)", "폐포대식세포가 표면에 있다"], LBLUE, BLUE)
+f.text(215, 125, "얇은 쪽 (장벽의 약 절반)", 16, RED, "middle", True)
+f.text(645, 125, "두꺼운 쪽", 16, PURPLE, "middle", True)
+f.box(65, 145, 300, 44, ["액체층 · surfactant"], LBLUE, BLUE)
+f.box(65, 199, 300, 44, ["AT1의 얇은 세포질"], LTEAL, TEAL)
+f.box(65, 253, 300, 44, ["합쳐진 기저막"], LAMBER, AMBER)
+f.box(65, 307, 300, 44, ["모세혈관 내피"], LRED, RED)
+f.box(495, 145, 300, 44, ["액체층 · surfactant"], LBLUE, BLUE)
+f.box(495, 199, 300, 44, ["AT1 · AT2와 그 기저막"], LTEAL, TEAL)
+f.box(495, 253, 300, 44, ["간질: 섬유 · 섬유모세포"], LPURPLE, PURPLE)
+f.box(495, 307, 300, 44, ["내피와 그 기저막"], LRED, RED)
+f.box(30, 375, 800, 60, ["모세혈관 안 (피)", "혈장 → 적혈구"], LRED, RED)
+f.arrow([(430, 95), (430, 370)], RED, 4)
+f.text(442, 235, "O2", 15, RED, "start", True)
+f.text(30, 475, "조직 장벽의 조화평균 두께 약 0.6 µm, 적혈구까지 약 1.1 µm", 15, GRAY, "start")
+f.text(30, 505, "산소는 주로 얇은 쪽을 지난다. 간질에 액체나 섬유가 늘면 두꺼운 쪽이 먼저 두꺼워진다.", 15, GRAY, "start")
+f.text(30, 538, "모식도. 층의 높이는 실제 두께의 비율이 아니다.", 13, GRAY, "start")
+f.save("C02_wall.svg")

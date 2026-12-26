@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>신생아가 열을 잃는 네 가지 길과 막는 방법</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">열을 잃는 네 가지 길과 막는 방법</text>
+<ellipse cx="450" cy="270" rx="100" ry="42" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<circle cx="335" cy="262" r="40" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M318,262 q7,6 14,0" fill="none" stroke="#444444" stroke-width="3"/>
+<text x="450" y="275" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">신생아</text>
+<rect x="270" y="318" width="320" height="16" fill="#dddddd" stroke="#444444" stroke-width="1.5"/>
+<rect x="30" y="60" width="270" height="92" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="165.0" y="92.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">증발</text>
+<text x="165.0" y="111.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">젖은 몸과 얇은 피부에서</text>
+<text x="165.0" y="130.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">가장 미숙한 아기의 큰 길</text>
+<rect x="560" y="60" width="270" height="92" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="695.0" y="92.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대류</text>
+<text x="695.0" y="111.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">움직이는 공기</text>
+<text x="695.0" y="130.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">바람, 열린 문</text>
+<rect x="30" y="372" width="270" height="72" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="165.0" y="403.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">전도</text>
+<text x="165.0" y="422.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">닿은 찬 물체: 매트, 체중계</text>
+<rect x="560" y="372" width="270" height="72" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="695.0" y="403.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">복사</text>
+<text x="695.0" y="422.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">닿지 않은 찬 벽과 창</text>
+<path d="M345 218 L290 158" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M515 232 L580 158" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M345 338 L270 368" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M548 285 L640 368" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<text x="40" y="178" text-anchor="start" font-size="15" font-weight="700" fill="#1f4e9c">막기: 말리기, 비닐, 습도</text>
+<text x="600" y="178" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">막기: 방 온도, 바람 차단</text>
+<text x="40" y="470" text-anchor="start" font-size="15" font-weight="700" fill="#6b3fa0">막기: 데운 천과 매트</text>
+<text x="570" y="470" text-anchor="start" font-size="15" font-weight="700" fill="#b3261e">막기: 이중벽 보육기, 창에서 떼기</text>
+<text x="430" y="515" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">습도가 낮으면 어린 주수는 증발이 크고, 자란 아기는 복사와 대류가 크다.</text>
+<text x="430" y="540" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">모식도. 화살표의 길이는 양을 뜻하지 않는다.</text>
+</svg>

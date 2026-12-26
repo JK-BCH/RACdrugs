@@ -1,0 +1,51 @@
+from figs import Fig, RED, BLUE, PURPLE, GRAY, TEAL, AMBER, LRED, LBLUE, LPURPLE, LTEAL, LAMBER
+
+# 1. 조산의 시작 방식 → 자궁 안 환경 → 신생아 문제
+f = Fig(860, 560, "조산의 시작 방식과 신생아에게 이어지는 문제")
+for x, t in ((30, "산모·태아 요인"), (315, "시작 방식"), (600, "신생아에게 이어지는 문제")):
+    f.text(x, 40, t, size=16, color=GRAY, bold=True)
+f.box(30, 60, 220, 100, ["감염·염증", "융모양막염", "PPROM의 흔한 앞선 원인"], LRED, RED)
+f.box(30, 185, 220, 80, ["자궁의 팽창", "다태아, 양수과다"], LAMBER, AMBER)
+f.box(30, 290, 220, 100, ["태반 기능 부족", "전자간증", "태아 성장제한"], LBLUE, BLUE)
+f.box(30, 415, 220, 100, ["산모 당뇨", "태아 고인슐린혈증"], LPURPLE, PURPLE)
+f.box(315, 95, 200, 130, ["자연 조산", "자연 진통 40–45%", "PPROM 25–30%"], "#FFFFFF", GRAY)
+f.box(315, 290, 200, 100, ["의학적 조산", "30–35%"], "#FFFFFF", GRAY)
+f.box(600, 60, 230, 110, ["염증 쪽", "조기 패혈증, IVH", "BPD(주수 영향 큼)"], LRED, RED)
+f.box(600, 195, 230, 70, ["미숙 자체", "RDS, IVH, NEC, ROP"], LTEAL, TEAL)
+f.box(600, 290, 230, 100, ["태반 쪽", "SGA, 저혈당", "혈소판·호중구 감소"], LBLUE, BLUE)
+f.box(600, 415, 230, 100, ["당뇨 쪽", "저혈당, 거대아, RDS", "심실중격 비대"], LPURPLE, PURPLE)
+f.arrow([(252, 110), (311, 130)], RED)
+f.arrow([(252, 222), (311, 190)], GRAY)
+f.arrow([(252, 340), (311, 340)], BLUE)
+f.arrow([(517, 125), (596, 112)], RED)
+f.arrow([(517, 190), (596, 225)], TEAL)
+f.arrow([(517, 315), (596, 252)], TEAL)
+f.arrow([(517, 350), (596, 345)], BLUE)
+f.arrow([(252, 465), (596, 465)], PURPLE)
+f.text(30, 545, "몫은 Goldenberg 2008의 값. 화살표는 대표적인 길이고 서로 겹칠 수 있다.", size=13, color=GRAY)
+f.save("A02_causes.svg")
+
+# 2. 주수별 ACS·MgSO4
+f = Fig(860, 560, "주수별 산전 스테로이드와 MgSO4 판단")
+f.text(30, 38, "7일 안에 분만할 위험이 있는가?  있다면 주수로 나눈다(미국 기준)", size=17, bold=True)
+x0, k = 60, 49.0
+def X(w): return x0 + (w - 22) * k
+for w in (22, 23, 24, 28, 32, 34, 37):
+    f.parts.append(f'<path d="M{X(w)} 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>')
+    f.text(X(w), 56, f"{w}주", size=13, color=GRAY, anchor="middle")
+f.box(X(23), 75, k, 60, ["고려"], LAMBER, AMBER, size=14)
+f.box(X(24), 75, 10 * k, 60, ["ACS 1회 과정 권고", "양막 파열·다태아 포함"], LTEAL, TEAL)
+f.box(X(34), 75, 3 * k, 60, ["후기 조산", "첫 투여면 고려"], LAMBER, AMBER, size=14)
+f.box(X(24), 155, 10 * k, 60, ["반복은 한 번만 고려", "이전 투여 14일 초과(이르면 7일)"], LBLUE, BLUE)
+f.box(X(24), 235, 10 * k, 60, ["MgSO4: 뇌성마비 예방", "시험 대상은 34주 미만, 상한은 시험마다 다름"], LPURPLE, PURPLE)
+f.box(X(34) + 6, 155, 3 * k + 10, 140, ["후기 조산에서", "신생아 저혈당 ↑", "임신 전 당뇨면", "쓰지 않도록 권고"], LRED, RED, size=14)
+f.text(30, 340, "투여와 분만 사이의 간격", size=16, bold=True)
+f.box(30, 355, 180, 80, ["몇 시간", "못 채워도 시작한다"], LAMBER, AMBER)
+f.box(240, 355, 250, 80, ["1–7일", "이득이 가장 큰 구간"], LTEAL, TEAL)
+f.box(520, 355, 310, 80, ["1주 뒤", "사망 위험이 다시 오른다(관찰연구)"], LRED, RED)
+f.arrow([(212, 395), (236, 395)], GRAY)
+f.arrow([(492, 395), (516, 395)], GRAY)
+f.text(30, 475, "betamethasone 12 mg × 2회(24시간 간격)  또는  dexamethasone 6 mg × 4회(12시간 간격)", size=16, bold=True)
+f.text(30, 505, "근거: ACOG 713, SMFM 58, EPICE 코호트, Cochrane 2026.", size=13, color=GRAY)
+f.text(30, 528, "유럽 2022 지침은 34주 뒤의 자연 진통에 스테로이드를 권하지 않는다.", size=13, color=GRAY)
+f.save("A02_acs.svg")

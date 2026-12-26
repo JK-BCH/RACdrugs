@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>기복증이 보일 때 NEC와 SIP의 구분과 수술 판단</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<rect x="250" y="16" width="360" height="66" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="44.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">미숙아의 기복증</text>
+<text x="430.0" y="63.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">소아외과에 바로 연락한다</text>
+<rect x="30" y="130" width="380" height="130" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="220.0" y="162.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">NEC 쪽 단서</text>
+<text x="220.0" y="181.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">생후 몇 주 지나 발병</text>
+<text x="220.0" y="200.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수유하던 아기</text>
+<text x="220.0" y="219.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">pneumatosis, 문맥가스</text>
+<text x="220.0" y="238.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">복벽 홍반, 혈소판감소</text>
+<rect x="450" y="130" width="380" height="130" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="640.0" y="162.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">SIP 쪽 단서</text>
+<text x="640.0" y="181.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">생후 1–2주</text>
+<text x="640.0" y="200.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수유가 없거나 소량</text>
+<text x="640.0" y="219.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">pneumatosis 없음</text>
+<text x="640.0" y="238.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">생후 1일 indomethacin 노출</text>
+<path d="M340 82 L240 128" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<path d="M520 82 L620 128" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="30" y="310" width="380" height="90" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="220.0" y="341.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">개복술 쪽으로 기우는 자료</text>
+<text x="220.0" y="360.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">NEST 하위군: 사망 또는 장애</text>
+<text x="220.0" y="379.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">개복 69% vs 배액 85%</text>
+<rect x="450" y="310" width="380" height="90" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="640.0" y="341.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">배액 쪽으로 기우는 자료</text>
+<text x="640.0" y="360.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">NEST 하위군: 사망 또는 장애</text>
+<text x="640.0" y="379.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">개복 69% vs 배액 63%</text>
+<path d="M220 260 L220 308" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<path d="M640 260 L640 308" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="30" y="430" width="800" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="460.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">전체 결과는 같다: 개복 69% vs 배액 70%</text>
+<text x="430.0" y="479.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">두 하위군의 신뢰구간은 모두 1을 지난다. 배액군의 절반이 뒤에 개복했다</text>
+<rect x="30" y="520" width="800" height="66" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="430.0" y="548.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">수술 전 진단은 자주 틀린다: 수술 소견과 일치 64%</text>
+<text x="430.0" y="567.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">아기의 상태, 센터의 경험, 전원 가능성을 함께 본다</text>
+</svg>

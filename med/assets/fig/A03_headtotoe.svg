@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>신생아 진찰에서 부위별로 볼 것</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="640" fill="#fff"/>
+<text x="430" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">머리부터 발끝까지: 부위마다 한 가지는 꼭 확인한다</text>
+<circle cx="430" cy="135" r="58" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M385,205 Q430,188 475,205 Q505,300 470,410 Q430,430 390,410 Q355,300 385,205 Z" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M385,215 Q330,230 322,290 Q320,315 338,318 Q352,280 380,262 Z" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M475,215 Q530,230 538,290 Q540,315 522,318 Q508,280 480,262 Z" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M392,412 Q360,450 372,520 Q376,548 400,545 Q402,480 426,424 Z" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M468,412 Q500,450 488,520 Q484,548 460,545 Q458,480 434,424 Z" fill="#fff8e1" stroke="#8a6d00" stroke-width="2.5"/>
+<path d="M430,88 l12,12 l-12,14 l-12,-14 Z" fill="#fbeae8" stroke="#b3261e" stroke-width="2"/>
+<circle cx="410" cy="138" r="6" fill="#444444"/>
+<circle cx="450" cy="138" r="6" fill="#444444"/>
+<path d="M416,164 Q430,174 444,164" fill="none" stroke="#444444" stroke-width="3"/>
+<circle cx="430" cy="355" r="5" fill="#444444"/>
+<rect x="25" y="70" width="215" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="132.5" y="96.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">머리</text>
+<text x="132.5" y="115.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">천문, 봉합, 두피 부종</text>
+<path d="M242 101 L418 100" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="25" y="165" width="215" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="132.5" y="191.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">입</text>
+<text x="132.5" y="210.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">구개열, 침과 거품</text>
+<path d="M242 196 L418 168" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="25" y="260" width="215" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="132.5" y="286.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">팔</text>
+<text x="132.5" y="305.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">양쪽을 고르게 움직이는가</text>
+<path d="M242 291 L330 280" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="25" y="355" width="215" height="62" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="132.5" y="381.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">배</text>
+<text x="132.5" y="400.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">팽만, 덩어리, 녹색 구토</text>
+<path d="M242 386 L412 345" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<rect x="25" y="450" width="215" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="132.5" y="476.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">엉덩이</text>
+<text x="132.5" y="495.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Barlow와 Ortolani</text>
+<path d="M242 481 L385 430" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="25" y="545" width="215" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="132.5" y="571.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">등(뒤집어서)</text>
+<text x="132.5" y="590.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">오목, 털 다발, 혈관종</text>
+<rect x="620" y="70" width="215" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="727.5" y="96.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">눈</text>
+<text x="727.5" y="115.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">red reflex, 좌우 비교</text>
+<path d="M618 101 L460 136" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="620" y="165" width="215" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="727.5" y="191.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">귀</text>
+<text x="727.5" y="210.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">모양, 귀 앞 살점·구멍</text>
+<path d="M618 196 L490 142" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="620" y="260" width="215" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="727.5" y="286.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">가슴</text>
+<text x="727.5" y="305.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">호흡수, 함몰, 신음, 심잡음</text>
+<path d="M618 291 L450 260" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="620" y="355" width="215" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="727.5" y="381.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대퇴동맥</text>
+<text x="727.5" y="400.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">맥이 만져지는가</text>
+<path d="M618 386 L452 405" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="620" y="450" width="215" height="62" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="727.5" y="476.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">생식기와 항문</text>
+<text x="727.5" y="495.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">고환, 모양, 항문의 구멍</text>
+<path d="M618 481 L434 420" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<rect x="620" y="545" width="215" height="62" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="727.5" y="571.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">피부와 색</text>
+<text x="727.5" y="590.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">황달, 청색증, 반점</text>
+<text x="430" y="592" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">모식도</text>
+</svg>

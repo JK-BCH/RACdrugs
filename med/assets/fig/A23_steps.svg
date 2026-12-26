@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>PPHN의 단계적 치료와 산소화지수 경계</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">단계적 치료와 OI (읽은 지침과 시험 기준을 모은 정리)</text>
+<text x="100" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">OI의 대략</text>
+<text x="100" y="130.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f4e9c">모든 아기</text>
+<rect x="190" y="72" width="640" height="106" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="510.0" y="101.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1. 폐와 산소</text>
+<text x="510.0" y="120.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">뒤쪽 갈비뼈 8–9개, 과환기 금지, 최소 자극</text>
+<text x="510.0" y="139.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">전동맥관 SpO2 91–95% 또는 92–97%</text>
+<text x="510.0" y="158.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐실질 질환이면 surfactant (OI 15부터 시험됨)</text>
+<path d="M510 178 L510 198" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="100" y="238.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0f5f5c">함께</text>
+<rect x="190" y="200" width="640" height="66" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="510.0" y="228.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2. 혈압과 심장</text>
+<text x="510.0" y="247.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">정상 혈압과 관류. 정상보다 높게 밀어 올리지 않는다</text>
+<path d="M510 266 L510 286" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="100" y="336.0" text-anchor="middle" font-size="17" font-weight="700" fill="#8a6d00">20–25</text>
+<rect x="190" y="288" width="640" height="86" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="510.0" y="317.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">3. iNO 20 ppm</text>
+<text x="510.0" y="336.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">먼저 심초음파로 동맥관 의존 심장병과 좌심실 부전 배제</text>
+<text x="510.0" y="355.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">반응: P/F 20 mmHg 이상 상승</text>
+<path d="M510 374 L510 394" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="100" y="444.0" text-anchor="middle" font-size="17" font-weight="700" fill="#6b3fa0">반응 부족</text>
+<rect x="190" y="396" width="640" height="86" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="510.0" y="425.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">4. 원인을 다시 찾고 2차 약</text>
+<text x="510.0" y="444.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심실 기능과 혈압이 좋으면 sildenafil</text>
+<text x="510.0" y="463.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">좌심실 부전에 혈압이 유지되면 milrinone</text>
+<path d="M510 482 L510 502" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="100" y="552.0" text-anchor="middle" font-size="17" font-weight="700" fill="#b3261e">≥ 40</text>
+<rect x="190" y="504" width="640" height="86" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="510.0" y="533.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">5. ECMO</text>
+<text x="510.0" y="552.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">OI 40 이상 4시간, 또는 20 초과 24시간(병원 지침)</text>
+<text x="510.0" y="571.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이 값에 닿기 전에 ECMO 병원과 의논</text>
+</svg>

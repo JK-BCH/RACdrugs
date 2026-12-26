@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>미숙아의 망막과 폐에서 시기에 따른 VEGF 신호와 결과 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="32" text-anchor="start" font-size="16" font-weight="700" fill="#444444">같은 VEGF, 다른 시기 (모식도, 측정값이 아니다)</text>
+<path d="M130 56 L130 250 L830 250" fill="none" stroke="#444444" stroke-width="1.6"/>
+<text x="118" y="72" text-anchor="end" font-size="14" font-weight="400" fill="#444444">망막의</text>
+<text x="118" y="92" text-anchor="end" font-size="14" font-weight="400" fill="#444444">VEGF</text>
+<path d="M130 160 L830 160" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="118" y="165" text-anchor="end" font-size="14" font-weight="400" fill="#444444">필요한 양</text>
+<path d="M130 160 C160 160 175 222 230 222 L360 222 C450 222 480 90 580 90 C680 90 720 150 825 158" fill="none" stroke="#b3261e" stroke-width="4"/>
+<path d="M430 56 L430 250" stroke="#444444" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="280" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4e9c">1단계: 모자람</text>
+<text x="630" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#b3261e">2단계: 지나침</text>
+<text x="130" y="272" text-anchor="start" font-size="14" font-weight="400" fill="#444444">출생</text>
+<text x="430" y="272" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">ROP 시작 PMA 약 30주</text>
+<text x="625" y="272" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">ROP 정점 36–38주</text>
+<text x="830" y="272" text-anchor="end" font-size="14" font-weight="400" fill="#444444">시간</text>
+<text x="60" y="336" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">망막</text>
+<rect x="130" y="300" width="285" height="64" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="272.5" y="327.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">혈관 성장 정지, 일부 소실</text>
+<text x="272.5" y="346.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">산소 과다, IGF-1 부족</text>
+<rect x="445" y="300" width="385" height="64" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="637.5" y="327.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">새는 혈관이 증식, 심하면 망막박리</text>
+<text x="637.5" y="346.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">혈관 없는 망막의 저산소</text>
+<text x="60" y="426" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">폐</text>
+<rect x="130" y="390" width="700" height="64" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="480.0" y="417.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">폐포와 모세혈관을 계속 만드는 시기: VEGF가 필요하다</text>
+<text x="480.0" y="436.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">동물에서 막으면 동맥 밀도 ↓, 폐포 ↓, 우심실비대</text>
+<rect x="445" y="484" width="385" height="56" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="637.5" y="507.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">눈의 항VEGF 약은 일부가 혈액으로 샌다</text>
+<text x="637.5" y="526.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐고혈압과의 관계는 아직 불확실</text>
+<path d="M637 484 L637 454" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+</svg>

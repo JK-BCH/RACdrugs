@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>극도 조산아의 나트륨이 첫 주와 둘째 주에 달라지는 모습</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">극도 조산아의 나트륨: 첫 주와 그 뒤</text>
+<rect x="90" y="132.0" width="700" height="84.0" fill="#e6f4f2"/>
+<path d="M90,70 L90,300.0 L810,300.0" fill="none" stroke="#444444" stroke-width="2"/>
+<text x="82" y="305.0" text-anchor="end" font-size="13" font-weight="400" fill="#444444">125</text>
+<text x="82" y="221.0" text-anchor="end" font-size="13" font-weight="400" fill="#444444">135</text>
+<text x="82" y="137.0" text-anchor="end" font-size="13" font-weight="400" fill="#444444">145</text>
+<text x="90" y="320.0" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">0일</text>
+<text x="240" y="320.0" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">3일</text>
+<text x="440" y="320.0" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">7일</text>
+<text x="790" y="320.0" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">14일</text>
+<text x="20" y="62" text-anchor="start" font-size="13" font-weight="400" fill="#444444">나트륨(mmol/L)</text>
+<text x="620.0" y="160.0" text-anchor="start" font-size="14" font-weight="700" fill="#0f5f5c">정상 135–145</text>
+<path d="M90,211.8 C140,190.8 190,140.4 240,137.8799999999999" fill="none" stroke="#b3261e" stroke-width="4"/>
+<path d="M240,137.8799999999999 C390,140.4 440,224.39999999999998 790,241.2" fill="none" stroke="#1f4e9c" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="90" cy="211.8" r="6" fill="#b3261e"/><circle cx="240" cy="137.8799999999999" r="6" fill="#b3261e"/>
+<text x="102" y="233.8" text-anchor="start" font-size="14" font-weight="700" fill="#b3261e">출생 135.5</text>
+<text x="240" y="109.87999999999991" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e">3일 144.3</text>
+<text x="499.99999999999994" y="272.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f4e9c">점선은 모식도(잰 값이 아니다)</text>
+<rect x="30" y="345" width="390" height="96" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="225.0" y="379.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">첫 주: 50%가 145 초과</text>
+<text x="225.0" y="398.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">물이 피부로 나간다</text>
+<text x="225.0" y="417.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">나트륨 공급이 많다</text>
+<rect x="440" y="345" width="390" height="96" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="635.0" y="379.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">둘째 주: 79%가 135 미만</text>
+<text x="635.0" y="398.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">세뇨관이 미숙해 소변으로 잃는다</text>
+<text x="635.0" y="417.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">모유의 나트륨은 모자라기 쉽다</text>
+<rect x="30" y="455" width="390" height="72" rx="8" fill="#ffffff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="225.0" y="486.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대응</text>
+<text x="225.0" y="505.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">습도와 수액을 맞추고 나트륨을 아낀다</text>
+<rect x="440" y="455" width="390" height="72" rx="8" fill="#ffffff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="635.0" y="486.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대응</text>
+<text x="635.0" y="505.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">나트륨을 보충하고 성장을 본다</text>
+<text x="430" y="550" text-anchor="middle" font-size="14" font-weight="700" fill="#444444">첫 주에 낮으면 대개 물이 많은 것이다. 체중을 먼저 본다.</text>
+</svg>

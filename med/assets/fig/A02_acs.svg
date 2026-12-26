@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>주수별 산전 스테로이드와 MgSO4 판단</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="38" text-anchor="start" font-size="17" font-weight="700" fill="#444444">7일 안에 분만할 위험이 있는가?  있다면 주수로 나눈다(미국 기준)</text>
+<path d="M60.0 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+<text x="60.0" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">22주</text>
+<path d="M109.0 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+<text x="109.0" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">23주</text>
+<path d="M158.0 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+<text x="158.0" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">24주</text>
+<path d="M354.0 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+<text x="354.0" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">28주</text>
+<path d="M550.0 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+<text x="550.0" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">32주</text>
+<path d="M648.0 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+<text x="648.0" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">34주</text>
+<path d="M795.0 62 V300" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+<text x="795.0" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">37주</text>
+<rect x="109.0" y="75" width="49.0" height="60" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="133.5" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">고려</text>
+<rect x="158.0" y="75" width="490.0" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="403.0" y="100.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">ACS 1회 과정 권고</text>
+<text x="403.0" y="119.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">양막 파열·다태아 포함</text>
+<rect x="648.0" y="75" width="147.0" height="60" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="721.5" y="101.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">후기 조산</text>
+<text x="721.5" y="119.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">첫 투여면 고려</text>
+<rect x="158.0" y="155" width="490.0" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="403.0" y="180.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">반복은 한 번만 고려</text>
+<text x="403.0" y="199.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이전 투여 14일 초과(이르면 7일)</text>
+<rect x="158.0" y="235" width="490.0" height="60" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="403.0" y="260.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">MgSO4: 뇌성마비 예방</text>
+<text x="403.0" y="279.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">시험 대상은 34주 미만, 상한은 시험마다 다름</text>
+<rect x="654.0" y="155" width="157.0" height="140" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="732.5" y="203.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">후기 조산에서</text>
+<text x="732.5" y="221.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">신생아 저혈당 ↑</text>
+<text x="732.5" y="239.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">임신 전 당뇨면</text>
+<text x="732.5" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">쓰지 않도록 권고</text>
+<text x="30" y="340" text-anchor="start" font-size="16" font-weight="700" fill="#444444">투여와 분만 사이의 간격</text>
+<rect x="30" y="355" width="180" height="80" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="120.0" y="390.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">몇 시간</text>
+<text x="120.0" y="409.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">못 채워도 시작한다</text>
+<rect x="240" y="355" width="250" height="80" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="365.0" y="390.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1–7일</text>
+<text x="365.0" y="409.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이득이 가장 큰 구간</text>
+<rect x="520" y="355" width="310" height="80" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="675.0" y="390.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1주 뒤</text>
+<text x="675.0" y="409.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">사망 위험이 다시 오른다(관찰연구)</text>
+<path d="M212 395 L236 395" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M492 395 L516 395" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="30" y="475" text-anchor="start" font-size="16" font-weight="700" fill="#444444">betamethasone 12 mg × 2회(24시간 간격)  또는  dexamethasone 6 mg × 4회(12시간 간격)</text>
+<text x="30" y="505" text-anchor="start" font-size="13" font-weight="400" fill="#444444">근거: ACOG 713, SMFM 58, EPICE 코호트, Cochrane 2026.</text>
+<text x="30" y="528" text-anchor="start" font-size="13" font-weight="400" fill="#444444">유럽 2022 지침은 34주 뒤의 자연 진통에 스테로이드를 권하지 않는다.</text>
+</svg>

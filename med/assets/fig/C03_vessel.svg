@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>혈관 종류별 벽의 구성과 하는 일</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<circle cx="100" cy="140" r="75" fill="#e6dcc3" stroke="#666" stroke-width="0.8"/>
+<circle cx="100" cy="140" r="65" fill="#e8a0a0" stroke="#666" stroke-width="0.8"/>
+<circle cx="100" cy="140" r="41" fill="#1f77b4" stroke="#666" stroke-width="0.8"/>
+<circle cx="100" cy="140" r="38" fill="#fff" stroke="#666" stroke-width="0.8"/>
+<circle cx="100" cy="140" r="45.0" fill="none" stroke="#7a3fa0" stroke-width="1.6"/>
+<circle cx="100" cy="140" r="49.5" fill="none" stroke="#7a3fa0" stroke-width="1.6"/>
+<circle cx="100" cy="140" r="54.0" fill="none" stroke="#7a3fa0" stroke-width="1.6"/>
+<circle cx="100" cy="140" r="58.5" fill="none" stroke="#7a3fa0" stroke-width="1.6"/>
+<circle cx="100" cy="140" r="63.0" fill="none" stroke="#7a3fa0" stroke-width="1.6"/>
+<circle cx="275" cy="140" r="57" fill="#e6dcc3" stroke="#666" stroke-width="0.8"/>
+<circle cx="275" cy="140" r="47" fill="#e8a0a0" stroke="#666" stroke-width="0.8"/>
+<circle cx="275" cy="140" r="25" fill="#1f77b4" stroke="#666" stroke-width="0.8"/>
+<circle cx="275" cy="140" r="22" fill="#fff" stroke="#666" stroke-width="0.8"/>
+<circle cx="275" cy="140" r="25" fill="none" stroke="#7a3fa0" stroke-width="1.6"/>
+<circle cx="430" cy="140" r="27" fill="#e6dcc3" stroke="#666" stroke-width="0.8"/>
+<circle cx="430" cy="140" r="23" fill="#e8a0a0" stroke="#666" stroke-width="0.8"/>
+<circle cx="430" cy="140" r="12" fill="#1f77b4" stroke="#666" stroke-width="0.8"/>
+<circle cx="430" cy="140" r="9" fill="#fff" stroke="#666" stroke-width="0.8"/>
+<circle cx="570" cy="140" r="12" fill="#1f77b4" stroke="#666" stroke-width="0.8"/>
+<circle cx="570" cy="140" r="9" fill="#fff" stroke="#666" stroke-width="0.8"/>
+<ellipse cx="570" cy="125" rx="9" ry="4" fill="#2a9d8f"/>
+<circle cx="740" cy="140" r="66" fill="#e6dcc3" stroke="#666" stroke-width="0.8"/>
+<circle cx="740" cy="140" r="57" fill="#e8a0a0" stroke="#666" stroke-width="0.8"/>
+<circle cx="740" cy="140" r="51" fill="#1f77b4" stroke="#666" stroke-width="0.8"/>
+<circle cx="740" cy="140" r="48" fill="#fff" stroke="#666" stroke-width="0.8"/>
+<text x="100" y="245" text-anchor="middle" font-size="16" font-weight="700" fill="#222">탄성동맥</text>
+<text x="100" y="268" text-anchor="middle" font-size="13" font-weight="400" fill="#333">대동맥 · 큰 폐동맥</text>
+<text x="100" y="288" text-anchor="middle" font-size="13" font-weight="400" fill="#333">늘었다가 밀어 준다</text>
+<text x="275" y="245" text-anchor="middle" font-size="16" font-weight="700" fill="#222">근육동맥</text>
+<text x="275" y="268" text-anchor="middle" font-size="13" font-weight="400" fill="#333">관상동맥 등</text>
+<text x="275" y="288" text-anchor="middle" font-size="13" font-weight="400" fill="#333">기관으로 나눠 보낸다</text>
+<text x="430" y="245" text-anchor="middle" font-size="16" font-weight="700" fill="#222">세동맥</text>
+<text x="430" y="268" text-anchor="middle" font-size="13" font-weight="400" fill="#333">저항의 주된 자리</text>
+<text x="430" y="288" text-anchor="middle" font-size="13" font-weight="400" fill="#333">흐름을 나눈다</text>
+<text x="570" y="245" text-anchor="middle" font-size="16" font-weight="700" fill="#222">모세혈관</text>
+<text x="570" y="268" text-anchor="middle" font-size="13" font-weight="400" fill="#333">내피 + pericyte</text>
+<text x="570" y="288" text-anchor="middle" font-size="13" font-weight="400" fill="#333">물질 교환</text>
+<text x="740" y="245" text-anchor="middle" font-size="16" font-weight="700" fill="#222">정맥</text>
+<text x="740" y="268" text-anchor="middle" font-size="13" font-weight="400" fill="#333">얇고 잘 늘어난다</text>
+<text x="740" y="288" text-anchor="middle" font-size="13" font-weight="400" fill="#333">피의 약 70%를 담는다</text>
+<text x="30" y="340" text-anchor="start" font-size="16" font-weight="700" fill="#222">층의 색</text>
+<rect x="30" y="360" width="26" height="16" fill="#1f77b4" stroke="#666"/>
+<text x="66" y="374" text-anchor="start" font-size="14" font-weight="400" fill="#222">내막: 내피세포 한 겹</text>
+<rect x="30" y="387" width="26" height="16" fill="#e8a0a0" stroke="#666"/>
+<text x="66" y="401" text-anchor="start" font-size="14" font-weight="400" fill="#222">중막: 평활근 · 탄성 섬유</text>
+<rect x="30" y="414" width="26" height="16" fill="#e6dcc3" stroke="#666"/>
+<text x="66" y="428" text-anchor="start" font-size="14" font-weight="400" fill="#222">외막: 섬유성 결합조직</text>
+<rect x="30" y="441" width="26" height="16" fill="#7a3fa0" stroke="#666"/>
+<text x="66" y="455" text-anchor="start" font-size="14" font-weight="400" fill="#222">보라 선: 탄성판</text>
+<rect x="30" y="468" width="26" height="16" fill="#2a9d8f" stroke="#666"/>
+<text x="66" y="482" text-anchor="start" font-size="14" font-weight="400" fill="#222">초록: pericyte</text>
+<rect x="420" y="335" width="410" height="130" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="625.0" y="376.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">출생 뒤 폐동맥벽 (사람, 1973)</text>
+<text x="625.0" y="395.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">200 µm보다 가는 동맥: 곧바로 얇아진다</text>
+<text x="625.0" y="414.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">더 굵은 동맥: 4개월까지 걸린다</text>
+<text x="625.0" y="433.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">아이의 acinus 안 동맥에는 근육이 거의 없다</text>
+<text x="30" y="535" text-anchor="start" font-size="13" font-weight="400" fill="#444444">모식도. 지름과 벽 두께의 비율은 실제 크기가 아니다. 층의 구분을 보이려고 과장했다.</text>
+</svg>

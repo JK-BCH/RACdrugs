@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>신생아의 흡수·분포·대사·배설 차이와 처방에 미치는 영향</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="135" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">단계</text>
+<text x="400" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">신생아에서 다른 점</text>
+<text x="710" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">처방에 미치는 영향</text>
+<rect x="60" y="50" width="150" height="68" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="135.0" y="90.1" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">흡수</text>
+<rect x="250" y="50" width="300" height="68" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="400.0" y="79.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">위 배출이 느리고 위 pH가 높은 시기</text>
+<text x="400.0" y="98.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">피부가 얇다</text>
+<path d="M550 84 L606 84" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="610" y="50" width="200" height="68" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="710.0" y="79.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">경구 최고 농도가 늦다</text>
+<text x="710.0" y="98.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">바른 약도 전신으로</text>
+<rect x="60" y="142" width="150" height="68" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="135.0" y="182.1" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">분포</text>
+<rect x="250" y="142" width="300" height="68" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="400.0" y="171.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">물이 많고 지방이 적다</text>
+<text x="400.0" y="190.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">albumin 결합이 적다</text>
+<path d="M550 176 L606 176" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<rect x="610" y="142" width="200" height="68" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="710.0" y="171.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">수용성 약의 Vd ↑</text>
+<text x="710.0" y="190.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">1회 용량(mg/kg) ↑</text>
+<rect x="60" y="234" width="150" height="68" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="135.0" y="274.1" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">대사</text>
+<rect x="250" y="234" width="300" height="68" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="400.0" y="263.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">CYP1A2, UGT가 낮다</text>
+<text x="400.0" y="282.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">sulfate 포합은 성숙하다</text>
+<path d="M550 268 L606 268" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<rect x="610" y="234" width="200" height="68" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="710.0" y="263.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">효소마다 다르게 판단</text>
+<text x="710.0" y="282.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">caffeine 반감기 ↑</text>
+<rect x="60" y="326" width="150" height="68" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="135.0" y="366.1" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">배설</text>
+<rect x="250" y="326" width="300" height="68" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="400.0" y="355.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">GFR이 낮고 첫 2주에 빨리 는다</text>
+<text x="400.0" y="374.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">NSAID, 저체온에서 더 낮아진다</text>
+<path d="M550 360 L606 360" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="610" y="326" width="200" height="68" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="710.0" y="355.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">청소율(CL) ↓</text>
+<text x="710.0" y="374.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">투여 간격 ↑</text>
+<rect x="60" y="440" width="750" height="88" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="435.0" y="469.1" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">반감기 = 0.693 × Vd ÷ CL</text>
+<text x="435.0" y="490.1" text-anchor="middle" font-size="16" font-weight="400" fill="#1a1a1a">Vd가 크고 CL이 작으면 반감기가 길어진다</text>
+<text x="435.0" y="511.1" text-anchor="middle" font-size="16" font-weight="400" fill="#1a1a1a">부하용량은 Vd로, 유지용량은 CL로, 간격은 반감기로 정한다</text>
+</svg>

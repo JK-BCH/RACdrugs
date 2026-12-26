@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>내피가 내는 네 신호와 평활근의 표적 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="30" text-anchor="start" font-size="16" font-weight="700" fill="#444444">내피가 내는 신호와 평활근의 표적 (모식도)</text>
+<rect x="95" y="48" width="750" height="44" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="470.0" y="75.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">자극: acetylcholine · bradykinin · 전단응력</text>
+<text x="30" y="152" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">내피</text>
+<text x="30" y="172" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">세포</text>
+<rect x="95" y="124" width="180" height="62" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="185.0" y="150.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">eNOS</text>
+<text x="185.0" y="169.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">L-arginine → NO</text>
+<rect x="285" y="124" width="180" height="62" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="375.0" y="150.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">COX</text>
+<text x="375.0" y="169.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PGI2 합성효소</text>
+<rect x="475" y="124" width="180" height="62" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="565.0" y="150.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">내피의존 과분극</text>
+<text x="565.0" y="169.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">H2O2 등</text>
+<rect x="665" y="124" width="180" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="755.0" y="150.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">전환효소</text>
+<text x="755.0" y="169.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">ET-1</text>
+<path d="M185 92 L185 124" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M375 92 L375 124" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M565 92 L565 124" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M755 92 L755 124" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M30 214 L845 214" stroke="#bbbbbb" stroke-width="1.4" stroke-dasharray="6 6"/>
+<text x="30" y="272" text-anchor="start" font-size="15" font-weight="700" fill="#444444">평활근</text>
+<rect x="95" y="240" width="180" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="185.0" y="266.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">sGC</text>
+<text x="185.0" y="285.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">cGMP → PKG</text>
+<rect x="285" y="240" width="180" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="375.0" y="266.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">IP 수용체</text>
+<text x="375.0" y="285.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">cAMP → PKA</text>
+<rect x="475" y="240" width="180" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="565.0" y="266.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">K 통로 열림</text>
+<text x="565.0" y="285.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">막 과분극</text>
+<rect x="665" y="240" width="180" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="755.0" y="266.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">ETA 수용체</text>
+<text x="755.0" y="285.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Ca ↑ · RhoA</text>
+<path d="M185 186 L185 240" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M375 186 L375 240" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M565 186 L565 240" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M755 186 L755 240" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="155" y="340" width="120" height="42" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="215.0" y="366.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이완</text>
+<rect x="345" y="340" width="120" height="42" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="405.0" y="366.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이완</text>
+<rect x="535" y="340" width="120" height="42" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="595.0" y="366.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이완</text>
+<rect x="725" y="340" width="120" height="42" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="785.0" y="366.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">수축</text>
+<path d="M215 302 L215 340" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M405 302 L405 340" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M595 302 L595 340" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M785 302 L785 340" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="95" y="416" width="750" height="44" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="470.0" y="443.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PDE5가 cGMP를 분해해 신호를 끝낸다 · sildenafil이 PDE5를 막는다</text>
+<path d="M300 416 L300 322 L240 322 L240 304" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="30" y="500" text-anchor="start" font-size="14" font-weight="400" fill="#444444">굵은 전도동맥은 NO가, 작은 저항혈관은 EDH가 주로 맡는다(관상동맥 등 체순환 자료).</text>
+<text x="30" y="522" text-anchor="start" font-size="14" font-weight="400" fill="#444444">내피의 ETB 수용체는 NO와 PGI2를 내게 해 오히려 이완시킨다.</text>
+<text x="30" y="544" text-anchor="start" font-size="13" font-weight="400" fill="#444444">칸의 크기는 신호의 세기가 아니다.</text>
+</svg>

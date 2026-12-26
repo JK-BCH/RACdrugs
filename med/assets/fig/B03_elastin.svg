@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>탄성섬유의 조립 단계와 잠복 TGF-β의 저장과 활성화</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">탄성섬유의 조립(모식도)</text>
+<rect x="20" y="48" width="180" height="90" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="110.0" y="79.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1. Tropoelastin</text>
+<text x="110.0" y="98.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">세포가 내보낸다</text>
+<text x="110.0" y="117.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">아직 녹는다</text>
+<rect x="235" y="48" width="180" height="90" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="325.0" y="79.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2. Fibrillin</text>
+<text x="325.0" y="98.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">미세섬유 틀에</text>
+<text x="325.0" y="117.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">모인다</text>
+<rect x="450" y="48" width="180" height="90" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="540.0" y="79.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">3. Fibulin-4, -5</text>
+<text x="540.0" y="98.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">틀과 세포에</text>
+<text x="540.0" y="117.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이어 준다</text>
+<rect x="665" y="48" width="180" height="90" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="755.0" y="79.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">4. LOX, LOXL1</text>
+<text x="755.0" y="98.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">교차결합</text>
+<text x="755.0" y="117.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">(desmosine)</text>
+<path d="M204 93 L231 93" fill="none" stroke="#444444" stroke-width="2.5" marker-end="url(#m444444)"/>
+<path d="M419 93 L446 93" fill="none" stroke="#444444" stroke-width="2.5" marker-end="url(#m444444)"/>
+<path d="M634 93 L661 93" fill="none" stroke="#444444" stroke-width="2.5" marker-end="url(#m444444)"/>
+<path d="M755 142 L755 178" fill="none" stroke="#6b3fa0" stroke-width="2.5" marker-end="url(#m6b3fa0)"/>
+<rect x="595" y="182" width="250" height="66" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="720.0" y="210.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">5. 녹지 않는 탄성섬유</text>
+<text x="720.0" y="229.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐포 입구를 두르는 고리</text>
+<rect x="235" y="182" width="290" height="66" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="380.0" y="210.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">소변 desmosine</text>
+<text x="380.0" y="229.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">elastin이 부서졌다는 표지</text>
+<path d="M591 215 L530 215" fill="none" stroke="#b3261e" stroke-width="2.5" marker-end="url(#mb3261e)"/>
+<text x="560" y="204" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">elastase</text>
+<path d="M 20 278 H 840" stroke="#444444" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="430" y="308" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">TGF-β: 기질에 저장했다가 켠다(모식도)</text>
+<rect x="20" y="330" width="230" height="90" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="135.0" y="361.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">잠복 TGF-β</text>
+<text x="135.0" y="380.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">LAP에 싸여 있다</text>
+<text x="135.0" y="399.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">LTBP가 기질에 붙인다</text>
+<rect x="315" y="330" width="230" height="90" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="361.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Integrin이 당긴다</text>
+<text x="430.0" y="380.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">상피 αvβ6</text>
+<text x="430.0" y="399.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수축하는 근섬유모세포</text>
+<rect x="610" y="330" width="230" height="90" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="725.0" y="361.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">활성 TGF-β</text>
+<text x="725.0" y="380.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Smad2/3 인산화</text>
+<text x="725.0" y="399.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">콜라겐, α-SMA</text>
+<path d="M254 375 L311 375" fill="none" stroke="#444444" stroke-width="2.5" marker-end="url(#m444444)"/>
+<path d="M549 375 L606 375" fill="none" stroke="#444444" stroke-width="2.5" marker-end="url(#m444444)"/>
+<rect x="90" y="458" width="310" height="66" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="245.0" y="486.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">너무 적으면(Smad3 결손)</text>
+<text x="245.0" y="505.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐포화 지연, 폐기종</text>
+<rect x="460" y="458" width="310" height="66" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="615.0" y="486.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">너무 많으면(활성 TGF-β1 전달)</text>
+<text x="615.0" y="505.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">섬유화, 넓은 공기 공간</text>
+<text x="430" y="446" text-anchor="middle" font-size="14" font-weight="700" fill="#444444">신호의 양과 결과(마우스, 쥐)</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>심장 발생의 다섯 단계와 병변, 대표 유전자</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="880" height="600" fill="#fff"/>
+<text x="440" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#222">발생의 어느 단계가 어긋났나 (모식도)</text>
+<text x="150" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#444">발생 단계</text>
+<text x="440" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#444">병변</text>
+<text x="730" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#444">대표 유전자·증후군</text>
+<rect x="20" y="82" width="260" height="74" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="150.0" y="114.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">좌우 정하기</text>
+<text x="150.0" y="134.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">섬모의 한 방향 흐름</text>
+<path d="M282 119 L308 119" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="310" y="82" width="260" height="74" rx="8" fill="#fff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="440.0" y="114.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">이종증</text>
+<text x="440.0" y="134.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">우측 이성체, 좌측 이성체</text>
+<rect x="600" y="82" width="260" height="74" rx="8" fill="#fff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="730.0" y="114.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">ZIC3, 섬모 유전자</text>
+<text x="730.0" y="134.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">원발성 섬모운동이상증</text>
+<path d="M598 119 L572 119" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="20" y="174" width="260" height="74" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="150.0" y="206.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">뒤쪽 이차심장영역</text>
+<text x="150.0" y="226.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">등쪽 중간엽 돌기(DMP)</text>
+<path d="M282 211 L308 211" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="310" y="174" width="260" height="74" rx="8" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="440.0" y="206.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">원발공 결손, AVSD</text>
+<text x="440.0" y="226.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">융기가 정상이어도 생긴다</text>
+<rect x="600" y="174" width="260" height="74" rx="8" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="730.0" y="206.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">다운 증후군</text>
+<text x="730.0" y="226.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">DYRK1A 용량(마우스)</text>
+<path d="M598 211 L572 211" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="20" y="266" width="260" height="74" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="150.0" y="298.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">신경능선, 인두활</text>
+<text x="150.0" y="318.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">앞쪽 이차심장영역</text>
+<path d="M282 303 L308 303" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="310" y="266" width="260" height="74" rx="8" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="440.0" y="298.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">총동맥간, TOF</text>
+<text x="440.0" y="318.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">대동맥궁단절 B형</text>
+<rect x="600" y="266" width="260" height="74" rx="8" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="730.0" y="298.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">22q11.2 결실(TBX1)</text>
+<text x="730.0" y="318.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">CHARGE(CHD7)</text>
+<path d="M598 303 L572 303" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="20" y="358" width="260" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="150.0" y="390.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">중격이 서는 자리</text>
+<text x="150.0" y="410.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">좌우 심실의 경계</text>
+<path d="M282 395 L308 395" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<rect x="310" y="358" width="260" height="74" rx="8" fill="#fff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="440.0" y="390.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">ASD, VSD</text>
+<text x="440.0" y="410.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">전도차단이 함께 올 수 있다</text>
+<rect x="600" y="358" width="260" height="74" rx="8" fill="#fff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="730.0" y="390.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">TBX5(홀트-오람)</text>
+<text x="730.0" y="410.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">NKX2-5, GATA4</text>
+<path d="M598 395 L572 395" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<rect x="20" y="450" width="260" height="74" rx="8" fill="#f1f3f5" stroke="#444444" stroke-width="1.6"/>
+<text x="150.0" y="482.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">판막 다듬기</text>
+<text x="150.0" y="502.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">융기가 얇은 판막이 된다</text>
+<path d="M282 487 L308 487" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="310" y="450" width="260" height="74" rx="8" fill="#fff" stroke="#444444" stroke-width="1.6"/>
+<text x="440.0" y="482.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">이엽성 대동맥판</text>
+<text x="440.0" y="502.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">폐동맥판협착</text>
+<rect x="600" y="450" width="260" height="74" rx="8" fill="#fff" stroke="#444444" stroke-width="1.6"/>
+<text x="730.0" y="482.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">NOTCH1</text>
+<text x="730.0" y="502.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">누난 증후군(PTPN11)</text>
+<path d="M598 487 L572 487" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<text x="440" y="562" text-anchor="middle" font-size="15" font-weight="400" fill="#555">왼쪽 화살표는 단계의 이상, 오른쪽 화살표는 원인 유전자가 병변으로 이어지는 방향이다.</text>
+<text x="440" y="584" text-anchor="middle" font-size="15" font-weight="400" fill="#555">대표적인 짝만 적었다. 한 유전자가 여러 단계에 작용할 수 있다.</text>
+</svg>

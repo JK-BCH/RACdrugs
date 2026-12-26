@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>부하나 손상에서 벽응력, 신경호르몬, 비대, 섬유화, 염증을 거쳐 확장과 경직으로 가는 고리와 약이 겨냥하는 곳</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">리모델링의 고리와 약이 겨냥하는 곳 (모식도)</text>
+<rect x="290" y="52" width="280" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="78.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">부하 또는 손상</text>
+<text x="430.0" y="97.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">고혈압, 판막병, 심근경색</text>
+<path d="M430 114 L430 144" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="290" y="148" width="280" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="174.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">벽응력 증가, 심박출 감소</text>
+<text x="430.0" y="193.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">신경호르몬이 켜진다</text>
+<rect x="40" y="262" width="240" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="160.0" y="288.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">심근세포</text>
+<text x="160.0" y="307.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">병적 비대, 세포 죽음</text>
+<rect x="310" y="262" width="240" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="430.0" y="288.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">섬유모세포</text>
+<text x="430.0" y="307.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">ECM 축적, 섬유화</text>
+<rect x="580" y="262" width="240" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="700.0" y="288.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대식세포</text>
+<text x="700.0" y="307.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">단핵구가 들어온다</text>
+<path d="M340 210 L190 258" fill="none" stroke="#6b3fa0" stroke-width="2.5" marker-end="url(#m6b3fa0)"/>
+<path d="M430 210 L430 258" fill="none" stroke="#6b3fa0" stroke-width="2.5" marker-end="url(#m6b3fa0)"/>
+<path d="M520 210 L670 258" fill="none" stroke="#6b3fa0" stroke-width="2.5" marker-end="url(#m6b3fa0)"/>
+<path d="M160 324 L320 372" fill="none" stroke="#6b3fa0" stroke-width="2.5" marker-end="url(#m6b3fa0)"/>
+<path d="M430 324 L430 372" fill="none" stroke="#6b3fa0" stroke-width="2.5" marker-end="url(#m6b3fa0)"/>
+<path d="M700 324 L540 372" fill="none" stroke="#6b3fa0" stroke-width="2.5" marker-end="url(#m6b3fa0)"/>
+<rect x="260" y="376" width="340" height="62" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="402.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">심실 확장 또는 경직</text>
+<text x="430.0" y="421.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수축기·이완기 기능 저하 → 심부전</text>
+<path d="M600 407 L836 407 L836 190 L574 190" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<text x="716" y="430" text-anchor="middle" font-size="14" font-weight="400" fill="#b3261e">다시 벽응력을 올린다</text>
+<rect x="20" y="128" width="236" height="104" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="138.0" y="156.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">신경호르몬을 겨냥한 약</text>
+<text x="138.0" y="175.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">ACE 억제제, ARB, ARNI</text>
+<text x="138.0" y="194.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">β차단제</text>
+<text x="138.0" y="213.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">MRA</text>
+<path d="M256 180 L286 180" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="430" y="478" text-anchor="middle" font-size="14" font-weight="400" fill="#0f5f5c">SGLT2 억제제: 임상 이득은 확인됐지만 어디에 작용하는지는 논쟁이 남아 있다.</text>
+<text x="430" y="504" text-anchor="middle" font-size="14" font-weight="400" fill="#6b3fa0">대식세포: 상주 세포는 적응을 돕는다는 마우스 자료가 있다. 모두 해롭지는 않다.</text>
+<text x="430" y="534" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">약의 임상 결과는 10절에 있다. HFrEF와 HFpEF에서 근거의 세기가 다르다.</text>
+</svg>

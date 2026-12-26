@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>오른눈 망막의 zone I, posterior zone II, zone II, zone III와 병기 목록 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="32" text-anchor="start" font-size="16" font-weight="700" fill="#444444">오른눈 망막을 정면에서 본 모식도</text>
+<circle cx="245" cy="290" r="215" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<circle cx="280" cy="290" r="180" fill="#e8eefb" stroke="#1f4e9c" stroke-width="2"/>
+<circle cx="280" cy="290" r="116" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="280" cy="290" r="84" fill="#fbeae8" stroke="#b3261e" stroke-width="2"/>
+<circle cx="280" cy="290" r="8" fill="#ffffff" stroke="#444444" stroke-width="2"/>
+<circle cx="238" cy="290" r="5" fill="#444444"/>
+<text x="294" y="295" text-anchor="start" font-size="13" font-weight="400" fill="#444444">시신경유두</text>
+<text x="238" y="314" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">중심와</text>
+<text x="280" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#b3261e">Zone I</text>
+<text x="280" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#6b3fa0">posterior II</text>
+<text x="280" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4e9c">Zone II</text>
+<text x="66" y="295" text-anchor="middle" font-size="15" font-weight="700" fill="#8a6d00">Zone III</text>
+<text x="28" y="528" text-anchor="start" font-size="15" font-weight="400" fill="#444444">귀쪽</text>
+<text x="460" y="528" text-anchor="end" font-size="15" font-weight="400" fill="#444444">코쪽</text>
+<text x="245" y="540" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">바깥 원 = 거상연(ora serrata)</text>
+<rect x="490" y="50" width="350" height="84" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="665.0" y="78.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Zone I 반지름 = 유두–중심와 거리 × 2</text>
+<text x="665.0" y="97.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">posterior zone II = 그 밖 유두지름 2개</text>
+<text x="665.0" y="116.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Zone II = 코쪽 거상연까지</text>
+<text x="490" y="166" text-anchor="start" font-size="16" font-weight="700" fill="#444444">병기(stage)</text>
+<rect x="490" y="180" width="44" height="40" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="512.0" y="205.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1</text>
+<rect x="540" y="180" width="300" height="40" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="690.0" y="205.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">경계선(demarcation line)</text>
+<rect x="490" y="228" width="44" height="40" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="512.0" y="253.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2</text>
+<rect x="540" y="228" width="300" height="40" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="690.0" y="253.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">융기(ridge)</text>
+<rect x="490" y="276" width="44" height="40" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="512.0" y="301.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">3</text>
+<rect x="540" y="276" width="300" height="40" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="690.0" y="301.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">망막 밖 신생혈관</text>
+<rect x="490" y="324" width="44" height="40" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="512.0" y="349.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">4</text>
+<rect x="540" y="324" width="300" height="40" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="690.0" y="349.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">부분 박리 · A 중심와 보존, B 침범</text>
+<rect x="490" y="372" width="44" height="40" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="512.0" y="397.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">5</text>
+<rect x="540" y="372" width="300" height="40" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="690.0" y="397.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">전체 박리 · 5A, 5B, 5C</text>
+<rect x="490" y="436" width="350" height="62" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="665.0" y="462.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Plus = zone I 안 혈관의 확장과 구불거림</text>
+<text x="665.0" y="481.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">정상 → pre-plus → plus의 연속선</text>
+<text x="490" y="528" text-anchor="start" font-size="13" font-weight="400" fill="#444444">정의: ICROP3 2021. 크기 비율은 실측이 아니다.</text>
+</svg>

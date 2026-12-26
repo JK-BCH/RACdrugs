@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 580" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>폐포벽 단면에서 aCap과 gCap의 자리와 서로 주고받는 신호 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="580" fill="#fff"/>
+<rect x="20" y="20" width="820" height="66" fill="#eef6fb"/>
+<text x="35" y="58" text-anchor="start" font-size="16" font-weight="700" fill="#1f4e9c">폐포 공기</text>
+<rect x="20" y="86" width="820" height="26" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.5"/>
+<text x="430" y="104" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1f4e9c">AT1 (Vegfa를 낸다)</text>
+<rect x="20" y="112" width="820" height="8" fill="#8a8a8a"/>
+<text x="35" y="140" text-anchor="start" font-size="13" font-weight="400" fill="#444444">함께 쓰는 기저막</text>
+<rect x="20" y="300" width="820" height="82" fill="#f7f1e6"/>
+<ellipse cx="430" cy="212" rx="240" ry="88" fill="#fbe9e7"/>
+<path d="M190 212 A240 88 0 0 1 670 212" fill="none" stroke="#b3261e" stroke-width="10"/>
+<path d="M190 212 A240 88 0 0 0 670 212" fill="none" stroke="#0f5f5c" stroke-width="14"/>
+<text x="430" y="160" text-anchor="middle" font-size="17" font-weight="700" fill="#b3261e">aCap</text>
+<text x="430" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">혈액</text>
+<text x="430" y="278" text-anchor="middle" font-size="17" font-weight="700" fill="#0f5f5c">gCap</text>
+<text x="690" y="160" text-anchor="start" font-size="15.5" font-weight="700" fill="#b3261e">얇은 부위</text>
+<text x="690" y="182" text-anchor="start" font-size="14" font-weight="400" fill="#b3261e">가스교환</text>
+<text x="690" y="262" text-anchor="start" font-size="15.5" font-weight="700" fill="#0f5f5c">두꺼운 부위</text>
+<text x="690" y="284" text-anchor="start" font-size="14" font-weight="400" fill="#0f5f5c">간질과 닿는다</text>
+<rect x="300" y="318" width="260" height="46" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="346.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">pericyte · 섬유아세포 · 섬유</text>
+<text x="35" y="346" text-anchor="start" font-size="16" font-weight="700" fill="#8a6d00">간질</text>
+<path d="M20 400 L840 400" stroke="#999" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="30" y="428" text-anchor="start" font-size="15.5" font-weight="700" fill="#444444">주고받는 신호(발현으로 짝지은 것)</text>
+<rect x="60" y="450" width="190" height="76" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="155.0" y="475.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">aCap</text>
+<text x="155.0" y="493.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Apln, Kitl을 낸다</text>
+<text x="155.0" y="511.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Kdr, Ednrb를 가진다</text>
+<rect x="610" y="450" width="190" height="76" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="705.0" y="475.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">gCap</text>
+<text x="705.0" y="493.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Vegfa, Edn1을 낸다</text>
+<text x="705.0" y="511.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Aplnr, Kit를 가진다</text>
+<path d="M250 474 L610 474" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M610 508 L250 508" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="430" y="465" text-anchor="middle" font-size="14" font-weight="400" fill="#b3261e">Apln → Aplnr,  Kitl → Kit</text>
+<text x="430" y="499" text-anchor="middle" font-size="14" font-weight="400" fill="#0f5f5c">Vegfa → Kdr,  Edn1 → Ednrb</text>
+<text x="430" y="562" text-anchor="middle" font-size="12.5" font-weight="400" fill="#444444">마우스 자료(Gillich 2020)로 그린 모식도. 크기와 두께의 비율은 실제와 다르다.</text>
+</svg>

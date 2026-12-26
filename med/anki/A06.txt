@@ -1,0 +1,20 @@
+분포용적(Vd)과 청소율(CL)은 각각 어느 용량을 정하는가?;Vd는 부하용량, CL은 유지용량을 정한다;A06 Recall
+반감기를 Vd와 CL로 나타낸 식은?;t½ = 0.693 × Vd ÷ CL. Vd가 크거나 CL이 작으면 길어진다;A06 Recall
+같은 간격으로 약을 줄 때 정상상태까지 걸리는 시간은?;반감기의 4–5배. 용량을 늘려도 이 시간은 줄지 않는다;A06 Recall
+신생아의 위 pH는 출생 뒤 어떻게 변하는가?;출생 때 중성 → 첫 24시간에 1–3 → 8일쯤 다시 중성. 성인 수준은 2–3세;A06 Recall
+gentamicin 같은 수용성 약의 mg/kg 용량이 신생아에서 큰 이유는?;총체수분과 세포외액이 많아 체중당 Vd가 크기 때문이다;A06 Application
+황달이 있는 신생아에게 ceftriaxone을 피하는 이유는?;albumin에서 bilirubin을 밀어내 유리형 bilirubin을 늘릴 수 있다;A06 Application
+신생아 간의 CYP3A는 출생 뒤 어떻게 바뀌는가?;CYP3A7이 첫 주에 최대였다가 줄고, CYP3A4는 한 달에 성인의 30–40%가 된다;A06 Recall
+미숙아의 paracetamol 대사에서 glucuronide 포합을 대신하는 경로는?;sulfate 포합. 출생 때 이미 성숙하다;A06 Recall
+신생아와 9개월 아기의 caffeine 소변 배설 비율은?;바뀌지 않은 채 나가는 비율이 신생아 86%, 9개월 1%;A06 Recall
+GFR이 성인의 절반과 90%에 이르는 시점은?;PMA 47.7주에 절반, 생후 1년에 90%(923명 모델);A06 Recall
+출생 직후 creatinine으로 신기능을 판단하기 어려운 이유는?;어머니의 creatinine이 섞여 있고 미숙아는 첫 48시간에 오르기 때문이다;A06 Analysis
+NSAID가 신생아의 aminoglycoside 농도를 올리는 기전은?;prostaglandin을 막아 수입세동맥이 수축하고 GFR과 약물 청소율이 떨어진다;A06 Analysis
+caffeine에 부하용량이 필요한 이유는?;반감기가 3–4일이어서 유지용량만 주면 정상상태까지 약 2주가 걸린다;A06 Application
+caffeine citrate 20 mg은 caffeine base 몇 mg인가?;10 mg. citrate 양의 절반이 base다;A06 Recall
+신부전이 있는 아기에게 처음 줄여야 하는 것은 부하용량인가 유지용량인가?;유지용량(또는 간격 연장). 부하용량은 Vd가 정하므로 신기능과 거의 무관하다;A06 Analysis
+gentamicin의 trough가 높고 peak는 적절할 때 무엇을 바꾸는가?;용량은 두고 투여 간격을 늘린다. peak를 지키면서 trough를 낮춘다;A06 Application
+NICE의 신생아 gentamicin 시작 용량과 첫 trough 측정 시점은?;5 mg/kg, 보통 36시간 간격. trough는 두 번째 용량 직전에 잰다;A06 Recall
+NICE의 gentamicin 목표 trough는?;2 mg/L 미만. 3회 넘게 쓰면 1 mg/L 미만;A06 Recall
+저체온 치료 중 gentamicin 청소율은 어떻게 변하는가?;25–35% 감소한다. 재온 뒤에는 다시 오른다;A06 Application
+m.1555A>G 보인자에게 aminoglycoside를 피하는 이유는?;농도가 정상 범위여도 난청 위험이 높다. 미토콘드리아 변이에 의한 감수성 차이다;A06 Analysis

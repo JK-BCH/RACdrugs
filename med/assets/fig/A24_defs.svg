@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>36주의 상태가 다른 같은 아기를 다섯 정의로 분류한 표</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">26주 출생, 산소 35일. 36주의 지원만 바꾸면</text>
+<text x="290" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">1979</text>
+<text x="410" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">1988</text>
+<text x="530" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">2001</text>
+<text x="650" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">2018</text>
+<text x="770" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">2019</text>
+<rect x="20" y="82" width="200" height="58" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="120.0" y="116.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">① 지원 없음</text>
+<rect x="235" y="82" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="290.0" y="116.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="355" y="82" width="110" height="58" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="410.0" y="116.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아님</text>
+<rect x="475" y="82" width="110" height="58" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="530.0" y="116.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">경증</text>
+<rect x="595" y="82" width="110" height="58" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="650.0" y="116.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아님</text>
+<rect x="715" y="82" width="110" height="58" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="770.0" y="116.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아님</text>
+<rect x="20" y="152" width="200" height="58" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="120.0" y="176.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">② NC 0.5 L/min</text>
+<text x="120.0" y="195.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">100%</text>
+<rect x="235" y="152" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="290.0" y="186.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="355" y="152" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="410.0" y="186.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="475" y="152" width="110" height="58" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="530.0" y="186.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">유효 FiO2로</text>
+<rect x="595" y="152" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="650.0" y="186.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">II</text>
+<rect x="715" y="152" width="110" height="58" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="770.0" y="186.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1</text>
+<rect x="20" y="222" width="200" height="58" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="120.0" y="256.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">③ CPAP 21%</text>
+<rect x="235" y="222" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="290.0" y="256.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="355" y="222" width="110" height="58" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="410.0" y="256.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아님</text>
+<rect x="475" y="222" width="110" height="58" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="530.0" y="256.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">중증</text>
+<rect x="595" y="222" width="110" height="58" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="650.0" y="256.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">I</text>
+<rect x="715" y="222" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="770.0" y="256.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2</text>
+<rect x="20" y="292" width="200" height="58" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="120.0" y="316.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">④ HFNC 4 L/min</text>
+<text x="120.0" y="335.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">25%</text>
+<rect x="235" y="292" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="290.0" y="326.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="355" y="292" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="410.0" y="326.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="475" y="292" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="530.0" y="326.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">중등증/중증</text>
+<rect x="595" y="292" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="650.0" y="326.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">II</text>
+<rect x="715" y="292" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="770.0" y="326.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2</text>
+<rect x="20" y="362" width="200" height="58" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="120.0" y="396.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">⑤ 침습 환기 21%</text>
+<rect x="235" y="362" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="290.0" y="396.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="355" y="362" width="110" height="58" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="410.0" y="396.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아님</text>
+<rect x="475" y="362" width="110" height="58" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="530.0" y="396.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">중증</text>
+<rect x="595" y="362" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="650.0" y="396.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">II</text>
+<rect x="715" y="362" width="110" height="58" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="770.0" y="396.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">3</text>
+<rect x="20" y="432" width="200" height="58" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="120.0" y="456.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">⑥ NC 1 L/min</text>
+<text x="120.0" y="475.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">21%</text>
+<rect x="235" y="432" width="110" height="58" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="290.0" y="466.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD</text>
+<rect x="355" y="432" width="110" height="58" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="410.0" y="466.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">아님</text>
+<rect x="475" y="432" width="110" height="58" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="530.0" y="466.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">불분명</text>
+<rect x="595" y="432" width="110" height="58" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="650.0" y="466.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">칸 없음</text>
+<rect x="715" y="432" width="110" height="58" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="770.0" y="466.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1</text>
+<text x="430" y="528" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">1979와 1988은 있다/없다만 정한다. 나머지는 등급이다. 2001의 HFNC는 양압으로 보느냐에 따라 갈린다.</text>
+</svg>

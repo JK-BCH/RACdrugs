@@ -1,0 +1,20 @@
+PH의 혈역학 정의와 전모세혈관성 기준은?;안정 때 mPAP가 20 mmHg를 넘으면 PH다. PAWP 15 mmHg 이하이고 PVR 2 WU를 넘으면 전모세혈관성이다.;B21 Recall
+CpcPH와 IpcPH를 가르는 값은?;둘 다 PAWP가 15 mmHg를 넘는다. PVR이 2 WU를 넘으면 CpcPH, 2 이하면 IpcPH다.;B21 Recall
+PH 임상 1–5군의 원인은?;1군 PAH, 2군 좌심질환, 3군 폐질환·저산소, 4군 CTEPH 등 폐동맥 폐쇄, 5군 여러 기전이다. BPD의 PH는 3군이다.;B21 Recall
+mPAP 22 mmHg인 전모세혈관성 PH에 약을 바로 쓰기 어려운 이유는?;약의 시험은 mPAP 25 이상, PVR 3 초과인 환자에서 했다. mPAP 21–24에 승인된 약은 없다.;B21 Analysis
+PAH에서 BMPR2와 activin 균형은 어떻게 바뀌나?;BMPR-II가 줄고 activin 수용체와 인산화 Smad2/3가 는다. 증식 신호가 우세해져 혈관벽이 두꺼워진다.;B21 Analysis
+총모양 병변(plexiform lesion)이란?;내피가 증식해 여러 통로를 만든 병변으로 PAH의 특징이다. COPD의 PH에는 대개 없다.;B21 Recall
+PH 의심 환자에게 V/Q 스캔을 하는 이유는?;수술로 치료할 수 있는 CTEPH를 놓치지 않기 위해서다. 음성이면 의미 있는 혈전색전 질환을 배제한다.;B21 Application
+TRV 3.0 m/s이고 다른 PH 징후가 있으면 가능성은?;높음이다. 2.9–3.4 m/s는 다른 징후가 없으면 중간, 있으면 높음이다. 3.4를 넘으면 그 자체로 높음이다.;B21 Application
+혈관반응성 검사의 대상과 양성 기준은?;특발성, 유전성, 약물 유발 PAH다. mPAP가 10 mmHg 이상 떨어져 40 미만이 되고 심박출량이 유지되거나 늘면 양성이다.;B21 Recall
+PAH의 위험 평가를 진단 때와 추적 때 어떻게 다르게 하나?;진단 때는 3단계로 고위험을 찾는다. 추적 때는 WHO-FC, 6MWD, NT-proBNP로 4단계를 매긴다.;B21 Application
+Riociguat와 PDE5 억제제를 함께 쓰지 않는 이유는?;둘 다 cGMP 경로를 올린다. PATENT PLUS에서 이득 없이 저혈압 중단과 사망 3명(약과 무관 판정)이 있어 금기가 됐다.;B21 Analysis
+Sildenafil이나 tadalafil에서 riociguat로 바꿀 때 간격은?;sildenafil은 24시간, tadalafil은 48시간 비운 뒤 riociguat를 시작한다.;B21 Application
+ERA의 공통 금기와 bosentan의 추가 감시는?;임신이 금기다. 시작 전에 임신을 배제하고 피임한다. bosentan은 간독성 때문에 간기능을 매달 본다.;B21 Recall
+Sotatercept의 작용과 감시 항목은?;activin을 잡아 증식 신호를 낮춘다. 첫 5회는 투여 전마다 Hb와 혈소판을 본다. 코피와 모세혈관확장도 본다.;B21 Application
+PAH의 첫 치료는 위험에 따라 어떻게 다른가?;고위험이 아니면 ERA와 PDE5 억제제를 함께 쓴다. 고위험이면 정맥·피하 prostacyclin 계열을 더하고 이식도 평가한다.;B21 Application
+2군 PH에 PAH 약을 쓰지 않는 근거는?;시험에서 이득이 없었다. SIOVAC에서는 판막 교정 뒤 sildenafil을 쓴 환자가 더 악화했다. 좌심질환을 치료한다.;B21 Analysis
+3군에서 흡입 treprostinil의 자리는?;간질성 폐질환-PH에는 쓸 수 있다(INCREASE). COPD-PH에는 권하지 않는다(PERFECT가 이상반응으로 중단).;B21 Application
+RISE-IIP가 보여 준 것은?;특발성 간질성 폐렴-PH에서 riociguat군의 사망과 중대 이상반응이 많아 조기 중단됐다. 이 환자에게는 금기다.;B21 Recall
+CTEPH의 치료 순서는?;평생 항응고를 하고 전문 센터 회의에 보낸다. 수술할 수 있으면 PEA다. 할 수 없으면 BPA와 riociguat를 쓴다.;B21 Application
+BPD-PH에 약을 쓰기 전에 할 일은?;저산소, 흡인, 기도 문제를 고친다. 좌심실 이완기 장애와 폐정맥 협착을 배제한다.;B21 Application

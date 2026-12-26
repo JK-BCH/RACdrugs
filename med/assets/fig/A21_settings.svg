@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>환기기 설정이 평균기도압과 분당환기량을 거쳐 PaO2와 PaCO2를 바꾸는 길</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">설정 → 중간 단계 → 혈액가스 (압력 목표 환기)</text>
+<rect x="30" y="56" width="190" height="50" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="125.0" y="86.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">FiO2 ↑</text>
+<rect x="30" y="126" width="190" height="50" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="125.0" y="156.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PEEP ↑</text>
+<rect x="30" y="196" width="190" height="50" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="125.0" y="226.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Ti ↑</text>
+<rect x="30" y="266" width="190" height="50" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="125.0" y="296.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PIP ↑</text>
+<rect x="30" y="336" width="190" height="50" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="125.0" y="366.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">환기수 ↑</text>
+<rect x="370" y="140" width="200" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="470.0" y="175.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">평균기도압(MAP) ↑</text>
+<rect x="370" y="300" width="200" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="470.0" y="325.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">분당환기량 ↑</text>
+<text x="470.0" y="344.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">(Vt × 환기수)</text>
+<rect x="670" y="100" width="160" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="750.0" y="135.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PaO2 ↑</text>
+<rect x="670" y="300" width="160" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="750.0" y="335.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PaCO2 ↓</text>
+<path d="M220 81 L640 81 L640 118 L668 118" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M220 151 L368 160" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M220 215 L368 178" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M220 283 L300 283 L300 192 L368 192" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M220 300 L368 318" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M220 361 L368 342" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M570 165 L620 165 L620 144 L668 144" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M570 330 L668 330" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<rect x="596" y="200" width="250" height="78" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="721.0" y="235.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">예외 1: PIP를 두고 PEEP만 ↑</text>
+<text x="721.0" y="253.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">ΔP가 줄어 Vt ↓, PaCO2 ↑</text>
+<rect x="596" y="380" width="250" height="78" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="721.0" y="415.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">예외 2: 과팽창</text>
+<text x="721.0" y="433.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">사강 ↑, 유순도 ↓, PaCO2 ↑</text>
+<text x="30" y="432" text-anchor="start" font-size="16" font-weight="700" fill="#444444">고빈도진동환기(HFOV)</text>
+<rect x="30" y="446" width="250" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="155.0" y="471.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">CDP ↑, FiO2 ↑</text>
+<text x="155.0" y="490.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">→ PaO2 ↑</text>
+<rect x="300" y="446" width="250" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="425.0" y="471.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">진폭 ↑</text>
+<text x="425.0" y="490.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">→ PaCO2 ↓</text>
+<rect x="30" y="520" width="250" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="155.0" y="545.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">주파수 ↓ (VG 없음)</text>
+<text x="155.0" y="564.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">→ PaCO2 ↓</text>
+<rect x="300" y="520" width="250" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="425.0" y="545.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">주파수 ↑ (VG 있음)</text>
+<text x="425.0" y="564.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">→ PaCO2 ↓</text>
+<text x="596" y="500" text-anchor="start" font-size="16" font-weight="700" fill="#444444">DCO2 = VO² × f</text>
+<text x="596" y="526" text-anchor="start" font-size="14" font-weight="400" fill="#444444">VG가 없으면 f를 내릴 때</text>
+<text x="596" y="548" text-anchor="start" font-size="14" font-weight="400" fill="#444444">VO가 커진다.</text>
+</svg>

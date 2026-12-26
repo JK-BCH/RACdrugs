@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>같은 체중, 다른 주수</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="520" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">크기를 주수에 견준다 (모식도)</text>
+<path d="M80 60 V430 H540" fill="none" stroke="#444444" stroke-width="2"/>
+<text x="80" y="52" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">출생체중</text>
+<text x="310" y="478" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">재태주수</text>
+<text x="80" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">24주</text>
+<text x="188" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">28주</text>
+<text x="296" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">32주</text>
+<text x="404" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">36주</text>
+<text x="512" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">40주</text>
+<path d="M80 385 C98.0 378.3 152.0 364.5 188 345 C224.0 325.5 260.0 296.8 296 268 C332.0 239.2 368.0 200.0 404 172 C440.0 144.0 494.0 112.0 512 100" fill="none" stroke="#0f5f5c" stroke-width="2.5"/>
+<text x="520" y="105" text-anchor="start" font-size="14" font-weight="700" fill="#0f5f5c">90</text>
+<path d="M80 397 C98.0 392.0 152.0 382.5 188 367 C224.0 351.5 260.0 328.5 296 304 C332.0 279.5 368.0 245.7 404 220 C440.0 194.3 494.0 161.7 512 150" fill="none" stroke="#444444" stroke-width="3"/>
+<text x="520" y="155" text-anchor="start" font-size="14" font-weight="700" fill="#444444">50</text>
+<path d="M80 408 C98.0 404.5 152.0 398.7 188 387 C224.0 375.3 260.0 358.2 296 338 C332.0 317.8 368.0 288.7 404 266 C440.0 243.3 494.0 212.7 512 202" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+<text x="520" y="207" text-anchor="start" font-size="14" font-weight="700" fill="#b3261e">10</text>
+<path d="M80 338 H404" stroke="#6b3fa0" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="242" cy="338" r="13" fill="#1f4e9c"/>
+<text x="242" y="343" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">가</text>
+<circle cx="404" cy="338" r="13" fill="#b3261e"/>
+<text x="404" y="343" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">나</text>
+<text x="92" y="330" text-anchor="start" font-size="13" font-weight="400" fill="#6b3fa0">같은 체중</text>
+<text x="96" y="100" text-anchor="start" font-size="13" font-weight="400" fill="#444444">숫자는 백분위수</text>
+<rect x="580" y="62" width="262" height="76" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="711.0" y="87.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">가: 30주</text>
+<text x="711.0" y="105.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">10과 90 사이, AGA</text>
+<text x="711.0" y="123.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">작은 까닭은 일찍 태어나서</text>
+<rect x="580" y="150" width="262" height="76" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="711.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">나: 36주</text>
+<text x="711.0" y="193.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">10 아래, SGA</text>
+<text x="711.0" y="211.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">작은 까닭은 덜 자라서일 수 있다</text>
+<rect x="580" y="246" width="262" height="100" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="711.0" y="274.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">SGA</text>
+<text x="711.0" y="292.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">출생 때 한 번 잰 크기</text>
+<text x="711.0" y="310.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">부모를 닮아 작은 아기도</text>
+<text x="711.0" y="328.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">들어간다</text>
+<rect x="580" y="358" width="262" height="100" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="711.0" y="386.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">FGR(태아성장제한)</text>
+<text x="711.0" y="404.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">뱃속에서 덜 자란 과정</text>
+<text x="711.0" y="422.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">추정체중, 복부둘레, 도플러로</text>
+<text x="711.0" y="440.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">본다</text>
+<text x="430" y="506" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">곡선은 모양만 나타낸다. 실제 값은 Fenton이나 INTERGROWTH-21st 곡선에서 읽는다.</text>
+</svg>

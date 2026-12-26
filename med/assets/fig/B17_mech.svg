@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 610" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>자동능, 이른 후탈분극, 늦은 후탈분극, 재입을 비교한 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="610" fill="#fff"/>
+<text x="30" y="32" text-anchor="start" font-size="16" font-weight="700" fill="#222">부정맥의 세 길 (모식도, 측정값 아님)</text>
+<text x="40" y="68" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">1. 자동능: 스스로 천천히 올라 문턱에 닿는다</text>
+<path d="M50 185 L130 160 C136 158 138 105 146 105 C158 105 160 185 172 185 L252 160 C258 158 260 105 268 105 C280 105 282 185 294 185 L374 160" fill="none" stroke="#0f5f5c" stroke-width="2.5"/>
+<path d="M50 160 L385 160" fill="none" stroke="#444444" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="388" y="152" text-anchor="end" font-size="13" font-weight="400" fill="#444444">문턱</text>
+<text x="210" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">4단계의 기울기가 속도를 정한다</text>
+<text x="460" y="68" text-anchor="start" font-size="15" font-weight="700" fill="#b3261e">2a. 이른 후탈분극: 재분극이 끝나기 전</text>
+<path d="M470 185 L500 185 L503 92 C530 100 560 102 580 120 C590 128 594 134 602 122 C612 104 622 108 632 135 C642 165 655 185 680 185 L800 185" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+<path d="M503 92 C530 100 550 102 566 130 C578 160 585 185 605 185" fill="none" stroke="#444444" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="620" y="98" text-anchor="start" font-size="14" font-weight="700" fill="#b3261e">EAD</text>
+<text x="640" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">점선 = 정상 길이. 느린 맥, QT 연장</text>
+<text x="40" y="262" text-anchor="start" font-size="15" font-weight="700" fill="#6b3fa0">2b. 늦은 후탈분극: 재분극이 끝난 뒤</text>
+<path d="M50 385 L80 385 L83 292 C105 300 125 302 140 330 C150 360 158 385 175 385 L215 385 C230 385 235 360 248 360 C262 360 266 385 282 385 L375 385" fill="none" stroke="#6b3fa0" stroke-width="2.5"/>
+<text x="248" y="350" text-anchor="middle" font-size="14" font-weight="700" fill="#6b3fa0">늦은 후탈분극</text>
+<text x="210" y="412" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">칼슘 과부하, RyR2 누출</text>
+<text x="460" y="262" text-anchor="start" font-size="15" font-weight="700" fill="#1f4e9c">3. 재입: 돌아온 흥분이 회복된 곳을 만난다</text>
+<rect x="585" y="325" width="110" height="46" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="640.0" y="353.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">흉터</text>
+<path d="M520 290 L520 402" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="510" y="348" text-anchor="end" font-size="13" font-weight="400" fill="#444444">한쪽</text>
+<text x="510" y="365" text-anchor="end" font-size="13" font-weight="400" fill="#444444">차단</text>
+<path d="M506 296 L534 308 M534 296 L506 308" fill="none" stroke="#b3261e" stroke-width="3"/>
+<path d="M530 290 L750 290 L750 402" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M750 406 L560 406 L560 312" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<text x="762" y="345" text-anchor="start" font-size="13" font-weight="400" fill="#1f4e9c">느린</text>
+<text x="762" y="362" text-anchor="start" font-size="13" font-weight="400" fill="#1f4e9c">전도</text>
+<rect x="40" y="450" width="780" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="475.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">파장 = 전도 속도 × 유효 불응기</text>
+<text x="430.0" y="494.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">전도가 느리거나 불응기가 짧으면 파장이 줄어 좁은 곳에서도 돈다</text>
+<rect x="40" y="530" width="380" height="56" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="230.0" y="553.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">방아쇠</text>
+<text x="230.0" y="572.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">후탈분극이나 이소성 박동이 낸 이른 박동</text>
+<rect x="440" y="530" width="380" height="56" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="630.0" y="553.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">바탕</text>
+<text x="630.0" y="572.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">흉터, 섬유화, 늘어난 심방, 부회로</text>
+</svg>

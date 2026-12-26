@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>두피 부종 세 가지의 위치: 산류, 모상건막하 출혈, 두혈종</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="520" fill="#fff"/>
+<text x="430" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">두피 부종은 어느 층에 고였는지로 나눈다</text>
+<text x="150" y="72" text-anchor="middle" font-size="17" font-weight="700" fill="#b3261e">산류</text>
+<text x="150" y="93" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">caput succedaneum</text>
+<path d="M40,237 L40,205 Q150.0,115 260,205 L260,237 Z" fill="#fbeae8" stroke="#b3261e" stroke-width="1"/>
+<path d="M20,205 L40,205 Q150.0,115 260,205 L280,205" fill="none" stroke="#8a6d00" stroke-width="7"/>
+<path d="M20,240 L280,240" fill="none" stroke="#0f5f5c" stroke-width="4"/>
+<path d="M20,262 L280,262" fill="none" stroke="#6b3fa0" stroke-width="4"/>
+<rect x="20" y="279" width="122" height="24" fill="#444444"/><rect x="158" y="279" width="122" height="24" fill="#444444"/>
+<text x="150" y="322" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">봉합</text>
+<rect x="40" y="340" width="220" height="92" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="150.0" y="372.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">피부 밑, 건막 위</text>
+<text x="150.0" y="391.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">봉합을 넘는다</text>
+<text x="150.0" y="410.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">출생 때 가장 크다</text>
+<text x="430" y="72" text-anchor="middle" font-size="17" font-weight="700" fill="#b3261e">모상건막하 출혈</text>
+<text x="430" y="93" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">subgaleal hemorrhage</text>
+<path d="M320,259 L320,240 Q430.0,150 540,240 L540,259 Z" fill="#fbeae8" stroke="#b3261e" stroke-width="1"/>
+<path d="M300,205 L320,205 Q430.0,115 540,205 L560,205" fill="none" stroke="#8a6d00" stroke-width="7"/>
+<path d="M300,240 L320,240 Q430.0,150 540,240 L560,240" fill="none" stroke="#0f5f5c" stroke-width="4"/>
+<path d="M300,262 L560,262" fill="none" stroke="#6b3fa0" stroke-width="4"/>
+<rect x="300" y="279" width="122" height="24" fill="#444444"/><rect x="438" y="279" width="122" height="24" fill="#444444"/>
+<text x="430" y="322" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">봉합</text>
+<rect x="320" y="340" width="220" height="92" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="372.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">건막과 골막 사이</text>
+<text x="430.0" y="391.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">봉합을 넘는다</text>
+<text x="430.0" y="410.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">커지면 쇼크</text>
+<text x="710" y="72" text-anchor="middle" font-size="17" font-weight="700" fill="#b3261e">두혈종</text>
+<text x="710" y="93" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">cephalohematoma</text>
+<path d="M602,275 L602,262 Q650.0,172 698,262 L698,275 Z" fill="#fbeae8" stroke="#b3261e" stroke-width="1"/>
+<path d="M580,205 L602,205 Q650.0,115 698,205 L840,205" fill="none" stroke="#8a6d00" stroke-width="7"/>
+<path d="M580,240 L602,240 Q650.0,150 698,240 L840,240" fill="none" stroke="#0f5f5c" stroke-width="4"/>
+<path d="M580,262 L602,262 Q650.0,172 698,262 L840,262" fill="none" stroke="#6b3fa0" stroke-width="4"/>
+<rect x="580" y="279" width="122" height="24" fill="#444444"/><rect x="718" y="279" width="122" height="24" fill="#444444"/>
+<text x="710" y="322" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">봉합</text>
+<rect x="600" y="340" width="220" height="92" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="710.0" y="372.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">골막과 뼈 사이</text>
+<text x="710.0" y="391.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">봉합을 넘지 않는다</text>
+<text x="710.0" y="410.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">몇 주에 걸쳐 준다</text>
+<rect x="90" y="456" width="26" height="10" fill="#8a6d00"/>
+<text x="124" y="467" text-anchor="start" font-size="14" font-weight="400" fill="#444444">피부</text>
+<rect x="235" y="456" width="26" height="10" fill="#0f5f5c"/>
+<text x="269" y="467" text-anchor="start" font-size="14" font-weight="400" fill="#444444">건막(galea)</text>
+<rect x="380" y="456" width="26" height="10" fill="#6b3fa0"/>
+<text x="414" y="467" text-anchor="start" font-size="14" font-weight="400" fill="#444444">골막</text>
+<rect x="525" y="456" width="26" height="10" fill="#444444"/>
+<text x="559" y="467" text-anchor="start" font-size="14" font-weight="400" fill="#444444">머리뼈</text>
+<rect x="670" y="456" width="26" height="10" fill="#b3261e"/>
+<text x="704" y="467" text-anchor="start" font-size="14" font-weight="400" fill="#444444">고인 액체·피</text>
+<text x="430" y="500" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">모식도. 두께와 크기는 실제 비율이 아니다</text>
+</svg>

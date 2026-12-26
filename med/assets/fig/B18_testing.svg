@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>CHD에서 유전자 검사를 고르는 순서</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="880" height="600" fill="#fff"/>
+<text x="440" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#222">CHD에서 유전자 검사 고르기 (학습용 정리)</text>
+<rect x="240" y="50" width="400" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="440.0" y="76.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">CHD를 확인했다</text>
+<text x="440.0" y="96.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">심장 밖 기형, 가족력, 성장, 발달을 살핀다</text>
+<path d="M440 112 L440 130 L150 130 L150 150" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<path d="M440 112 L440 150" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<path d="M440 112 L440 130 L730 130 L730 150" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="20" y="152" width="260" height="74" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="150.0" y="184.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">이수성이 뚜렷하다</text>
+<text x="150.0" y="204.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">다운, 터너, 13, 18번</text>
+<path d="M150 226 L150 252" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="20" y="254" width="260" height="74" rx="8" fill="#fff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="150.0" y="286.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">핵형</text>
+<text x="150.0" y="306.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">전좌인지 함께 본다</text>
+<rect x="310" y="152" width="260" height="74" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="440.0" y="184.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">원추동맥간·궁 병변</text>
+<text x="440.0" y="204.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">이종증, 심장 밖 기형</text>
+<path d="M440 226 L440 252" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="310" y="254" width="260" height="74" rx="8" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="440.0" y="286.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">염색체 마이크로어레이</text>
+<text x="440.0" y="306.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">22q11.2와 다른 CNV</text>
+<rect x="600" y="152" width="260" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="730.0" y="184.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">한 유전자 병이 뚜렷하다</text>
+<text x="730.0" y="204.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">누난, 홀트-오람 등</text>
+<path d="M730 226 L730 252" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<rect x="600" y="254" width="260" height="74" rx="8" fill="#fff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="730.0" y="286.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">해당 유전자 검사</text>
+<text x="730.0" y="306.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">또는 유전자 패널</text>
+<path d="M440 328 L440 370" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<text x="452" y="354" text-anchor="start" font-size="15" font-weight="400" fill="#444">정상인데 여전히 의심된다</text>
+<path d="M730 328 L730 406 L642 406" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<text x="742" y="372" text-anchor="start" font-size="15" font-weight="400" fill="#444">정상이면</text>
+<rect x="240" y="372" width="400" height="74" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="440.0" y="404.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">엑솜 (부모와 함께)</text>
+<text x="440.0" y="424.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">추가 진단: 단독 9.3%, 심장 밖 기형 35.9% (태아)</text>
+<path d="M440 446 L440 462 L150 462 L150 478" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<path d="M440 446 L440 478" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<path d="M440 446 L440 462 L730 462 L730 478" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="20" y="480" width="260" height="74" rx="8" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="150.0" y="512.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">병적 변이</text>
+<text x="150.0" y="532.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">부모 검사, 장기 추적</text>
+<rect x="310" y="480" width="260" height="74" rx="8" fill="#fff" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="440.0" y="512.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">의미불명 변이(VUS)</text>
+<text x="440.0" y="532.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">진단으로 쓰지 않는다</text>
+<rect x="600" y="480" width="260" height="74" rx="8" fill="#fff" stroke="#444444" stroke-width="1.6"/>
+<text x="730.0" y="512.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">찾지 못함</text>
+<text x="730.0" y="532.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">유전 원인 배제가 아니다</text>
+<text x="440" y="582" text-anchor="middle" font-size="15" font-weight="400" fill="#555">cfDNA는 산전 선별이다. 양성이면 핵형이나 마이크로어레이로 확진한다.</text>
+</svg>

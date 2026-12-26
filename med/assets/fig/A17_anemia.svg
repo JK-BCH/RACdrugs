@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>미숙아 빈혈의 네 원인과 줄이는 방법</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="140" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">원인</text>
+<text x="430" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">결과</text>
+<text x="720" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">줄이는 방법</text>
+<rect x="20" y="55" width="240" height="70" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="140.0" y="85.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">EPO 반응이 약하다</text>
+<text x="140.0" y="104.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">간이 만들고 빈혈에 둔감</text>
+<rect x="590" y="55" width="255" height="70" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="717.5" y="85.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">ESA</text>
+<text x="717.5" y="104.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수혈은 준다. 신경 이득은 엇갈림</text>
+<path d="M260 90 L330 190" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="20" y="160" width="240" height="70" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="140.0" y="190.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">채혈 손실</text>
+<text x="140.0" y="209.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">4주에 24.2 mL/kg</text>
+<rect x="590" y="160" width="255" height="70" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="717.5" y="190.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">검사 줄이기, 덜 뽑기</text>
+<text x="717.5" y="209.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">필요한 양만</text>
+<path d="M260 195 L330 245" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="20" y="265" width="240" height="70" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="140.0" y="295.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">빠른 성장</text>
+<text x="140.0" y="314.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">혈액량이 함께 늘어야 한다</text>
+<rect x="590" y="265" width="255" height="70" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="717.5" y="295.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">제대 결찰 지연</text>
+<text x="717.5" y="314.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">시작할 때의 적혈구를 늘린다</text>
+<path d="M260 300 L330 245" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="20" y="370" width="240" height="70" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="140.0" y="400.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">철 부족</text>
+<text x="140.0" y="419.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">임신 3분기를 놓쳤다</text>
+<rect x="590" y="370" width="255" height="70" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="717.5" y="400.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">철분 2–3 mg/kg/일</text>
+<text x="717.5" y="419.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수혈이 많으면 철 과잉 주의</text>
+<path d="M260 405 L330 300" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="335" y="165" width="200" height="160" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="435.0" y="202.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">미숙아 빈혈</text>
+<text x="435.0" y="221.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">최저점 4–6주</text>
+<text x="435.0" y="240.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Hb 약 7–8 g/dL</text>
+<text x="435.0" y="259.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a"></text>
+<text x="435.0" y="278.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">만삭아: 10–12주,</text>
+<text x="435.0" y="297.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">10 아래는 드물다</text>
+<path d="M435 325 L435 470" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<rect x="150" y="475" width="570" height="65" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="435.0" y="503.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">문턱 아래로 내려가면 적혈구 수혈</text>
+<text x="435.0" y="522.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">문턱은 생후 주수와 호흡 보조로 정한다</text>
+</svg>

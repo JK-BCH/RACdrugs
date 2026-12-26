@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>조산의 시작 방식과 신생아에게 이어지는 문제</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="40" text-anchor="start" font-size="16" font-weight="700" fill="#444444">산모·태아 요인</text>
+<text x="315" y="40" text-anchor="start" font-size="16" font-weight="700" fill="#444444">시작 방식</text>
+<text x="600" y="40" text-anchor="start" font-size="16" font-weight="700" fill="#444444">신생아에게 이어지는 문제</text>
+<rect x="30" y="60" width="220" height="100" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="140.0" y="96.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">감염·염증</text>
+<text x="140.0" y="115.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">융모양막염</text>
+<text x="140.0" y="134.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PPROM의 흔한 앞선 원인</text>
+<rect x="30" y="185" width="220" height="80" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="140.0" y="220.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">자궁의 팽창</text>
+<text x="140.0" y="239.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">다태아, 양수과다</text>
+<rect x="30" y="290" width="220" height="100" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="140.0" y="326.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">태반 기능 부족</text>
+<text x="140.0" y="345.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">전자간증</text>
+<text x="140.0" y="364.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">태아 성장제한</text>
+<rect x="30" y="415" width="220" height="100" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="140.0" y="460.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">산모 당뇨</text>
+<text x="140.0" y="479.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">태아 고인슐린혈증</text>
+<rect x="315" y="95" width="200" height="130" rx="8" fill="#FFFFFF" stroke="#444444" stroke-width="1.6"/>
+<text x="415.0" y="146.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">자연 조산</text>
+<text x="415.0" y="165.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">자연 진통 40–45%</text>
+<text x="415.0" y="184.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PPROM 25–30%</text>
+<rect x="315" y="290" width="200" height="100" rx="8" fill="#FFFFFF" stroke="#444444" stroke-width="1.6"/>
+<text x="415.0" y="335.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">의학적 조산</text>
+<text x="415.0" y="354.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">30–35%</text>
+<rect x="600" y="60" width="230" height="110" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="715.0" y="101.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">염증 쪽</text>
+<text x="715.0" y="120.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">조기 패혈증, IVH</text>
+<text x="715.0" y="139.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">BPD(주수 영향 큼)</text>
+<rect x="600" y="195" width="230" height="70" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="715.0" y="225.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">미숙 자체</text>
+<text x="715.0" y="244.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">RDS, IVH, NEC, ROP</text>
+<rect x="600" y="290" width="230" height="100" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="715.0" y="326.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">태반 쪽</text>
+<text x="715.0" y="345.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SGA, 저혈당</text>
+<text x="715.0" y="364.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">혈소판·호중구 감소</text>
+<rect x="600" y="415" width="230" height="100" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="715.0" y="451.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">당뇨 쪽</text>
+<text x="715.0" y="470.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">저혈당, 거대아, RDS</text>
+<text x="715.0" y="489.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심실중격 비대</text>
+<path d="M252 110 L311 130" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M252 222 L311 190" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M252 340 L311 340" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M517 125 L596 112" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M517 190 L596 225" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M517 315 L596 252" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M517 350 L596 345" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M252 465 L596 465" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<text x="30" y="545" text-anchor="start" font-size="13" font-weight="400" fill="#444444">몫은 Goldenberg 2008의 값. 화살표는 대표적인 길이고 서로 겹칠 수 있다.</text>
+</svg>

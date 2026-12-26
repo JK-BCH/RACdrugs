@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>수축기와 이완기 혈압, 심초음파로 병태를 추정하고 약을 고르는 그림</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">병태에 따라 먼저 떠올릴 약 (단위 µg/kg/min, 2024년 종설을 정리)</text>
+<rect x="14" y="48" width="260" height="86" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="144.0" y="77.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">수축기가 낮다</text>
+<text x="144.0" y="96.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">좌심실 박출 저하</text>
+<text x="144.0" y="115.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심장성, PPHN, 패혈증</text>
+<path d="M144 134 L144 168" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="300" y="48" width="260" height="86" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="77.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이완기가 낮다</text>
+<text x="430.0" y="96.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">낮은 저항 또는 용적 부족</text>
+<text x="430.0" y="115.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">패혈증, PDA, 저혈량</text>
+<path d="M430 134 L430 168" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="586" y="48" width="260" height="86" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="716.0" y="77.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">둘 다 낮다</text>
+<text x="716.0" y="96.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">섞였거나 진행한 상태</text>
+<text x="716.0" y="115.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심초음파로 우세한 쪽 확인</text>
+<path d="M716 134 L716 168" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="14" y="170" width="260" height="128" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="144.0" y="201.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">수축력을 올린다</text>
+<text x="144.0" y="220.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">dobutamine 5–20</text>
+<text x="144.0" y="239.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">저용량 epinephrine 0.02–0.1</text>
+<text x="144.0" y="258.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">후부하가 높으면 milrinone</text>
+<text x="144.0" y="277.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">수액은 조심</text>
+<rect x="300" y="170" width="260" height="128" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="201.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">원인 교정 + 혈관수축</text>
+<text x="430.0" y="220.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">용적 부족이면 10–20 mL/kg</text>
+<text x="430.0" y="239.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">norepinephrine 0.01–0.3</text>
+<text x="430.0" y="258.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">vasopressin (U 단위)</text>
+<text x="430.0" y="277.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PDA는 심초음파로 확인</text>
+<rect x="586" y="170" width="260" height="128" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="716.0" y="201.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">약을 겹쳐 쓰는 일이 많다</text>
+<text x="716.0" y="220.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">epinephrine 0.05–1.0</text>
+<text x="716.0" y="239.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">dopamine 2–20</text>
+<text x="716.0" y="258.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">불응: hydrocortisone</text>
+<text x="716.0" y="277.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">원인을 다시 찾는다</text>
+<text x="430" y="334" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">약의 작용 방향 (모식도: 측정값이 아니다)</text>
+<text x="150" y="364" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">약</text>
+<text x="330" y="364" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">수축력</text>
+<text x="470" y="364" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">SVR</text>
+<text x="610" y="364" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">심박수</text>
+<text x="750" y="364" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">PVR</text>
+<text x="150" y="392" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">dobutamine</text>
+<text x="330" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑↑</text>
+<text x="470" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↓</text>
+<text x="610" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑</text>
+<text x="750" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↓ 또는 변화 적음</text>
+<text x="150" y="418" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">dopamine</text>
+<text x="330" y="418" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑</text>
+<text x="470" y="418" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑ (고용량)</text>
+<text x="610" y="418" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑</text>
+<text x="750" y="418" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑ 가능</text>
+<text x="150" y="444" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">epinephrine</text>
+<text x="330" y="444" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑↑</text>
+<text x="470" y="444" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">저 ↓, 고 ↑</text>
+<text x="610" y="444" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑↑</text>
+<text x="750" y="444" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">용량에 따라</text>
+<text x="150" y="470" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">norepinephrine</text>
+<text x="330" y="470" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑ (약함)</text>
+<text x="470" y="470" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑↑</text>
+<text x="610" y="470" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">변함</text>
+<text x="750" y="470" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">다양</text>
+<text x="150" y="496" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">milrinone</text>
+<text x="330" y="496" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑</text>
+<text x="470" y="496" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↓</text>
+<text x="610" y="496" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑ 가능</text>
+<text x="750" y="496" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↓</text>
+<text x="150" y="522" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">vasopressin</text>
+<text x="330" y="522" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0</text>
+<text x="470" y="522" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">↑↑</text>
+<text x="610" y="522" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">0</text>
+<text x="750" y="522" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">사람 자료 부족</text>
+<rect x="100" y="536" width="660" height="48" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="565.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">용량은 자료마다 다르다. 처방은 기관의 지침과 약사 확인을 따른다</text>
+</svg>

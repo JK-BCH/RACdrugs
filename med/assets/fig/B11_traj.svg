@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>나이에 따른 FEV1의 세 궤적: 정상, 정점이 낮은 길, 빨리 떨어지는 길</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">FEV1의 일생 궤적 (모식도, 실측 곡선이 아니다)</text>
+<path d="M90 480 L90 60" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<path d="M90 480 L790 480" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<text x="100" y="72" text-anchor="start" font-size="15" font-weight="700" fill="#444444">FEV1</text>
+<text x="435" y="526" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">나이(세)</text>
+<text x="90" y="502" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">0</text>
+<path d="M90 480 V486" stroke="#444444" stroke-width="1.5"/>
+<text x="290" y="502" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">25</text>
+<path d="M290 480 V486" stroke="#444444" stroke-width="1.5"/>
+<text x="410" y="502" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">40</text>
+<path d="M410 480 V486" stroke="#444444" stroke-width="1.5"/>
+<text x="570" y="502" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">60</text>
+<path d="M570 480 V486" stroke="#444444" stroke-width="1.5"/>
+<text x="730" y="502" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">80</text>
+<path d="M730 480 V486" stroke="#444444" stroke-width="1.5"/>
+<path d="M90 455 C160 400 220 130 290 120 C380 122 560 180 730 235" fill="none" stroke="#0f5f5c" stroke-width="3.5"/>
+<path d="M90 455 C160 420 220 235 290 225 C380 227 560 290 730 365" fill="none" stroke="#1f4e9c" stroke-width="3.5"/>
+<path d="M290 120 C370 124 520 260 730 430" fill="none" stroke="#b3261e" stroke-width="3.5"/>
+<text x="742" y="240" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">정상</text>
+<text x="290" y="104" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">20대 정점</text>
+<rect x="560" y="60" width="280" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="700.0" y="86.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">빨리 떨어지는 길 (빨강)</text>
+<text x="700.0" y="105.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">정상 정점, 1년에 53 mL 감소</text>
+<rect x="270" y="392" width="280" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="410.0" y="418.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">정점이 낮은 길 (파랑)</text>
+<text x="410.0" y="437.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">낮은 정점, 1년에 27 mL 감소</text>
+<text x="430" y="550" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">감소량은 COPD가 된 두 집단의 평균이다(Lange 2015).</text>
+</svg>

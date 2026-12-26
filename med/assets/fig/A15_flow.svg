@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>생후 6시간 안의 냉각 결정 (NICHD 계열 기준)</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<rect x="270" y="60" width="320" height="56" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="93.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">36주 이상, 생후 6시간 이내인가?</text>
+<rect x="270" y="160" width="320" height="104" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="190.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">저산소-허혈의 증거가 있나?</text>
+<text x="430.0" y="208.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">pH ≤7.00 또는 염기결핍 ≥16</text>
+<text x="430.0" y="226.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">경계값이면 급성 사건 + 10분</text>
+<text x="430.0" y="244.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Apgar ≤5 또는 10분 이상 환기</text>
+<rect x="270" y="310" width="320" height="82" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="338.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">뇌병증이 중등도 이상인가?</text>
+<text x="430.0" y="356.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">6개 영역 중 3개 이상</text>
+<text x="430.0" y="374.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">또는 6시간 안의 경련</text>
+<rect x="270" y="440" width="320" height="130" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="430.0" y="474.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">전신 냉각</text>
+<text x="430.0" y="492.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">33.5°C × 72시간</text>
+<text x="430.0" y="510.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">재가온 시간당 0.5°C</text>
+<text x="430.0" y="528.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">EEG 감시, 장기 관리, 4–7일 MRI</text>
+<text x="430.0" y="546.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">할 수 없는 병원은 바로 이송</text>
+<path d="M430 116 L430 156" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M430 264 L430 306" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M430 392 L430 436" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="442" y="141" text-anchor="start" font-size="14" font-weight="700" fill="#0f5f5c">예</text>
+<text x="442" y="290" text-anchor="start" font-size="14" font-weight="700" fill="#0f5f5c">예</text>
+<text x="442" y="419" text-anchor="start" font-size="14" font-weight="700" fill="#0f5f5c">예</text>
+<rect x="630" y="52" width="210" height="72" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="735.0" y="75.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">35주 이하·6시간 이후</text>
+<text x="735.0" y="93.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">근거가 약하거나 없다</text>
+<text x="735.0" y="111.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">센터와 상의</text>
+<path d="M590 88 L626 88" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="630" y="176" width="210" height="72" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="735.0" y="199.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">다른 원인을 찾는다</text>
+<text x="735.0" y="217.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">저혈당, 감염, 대사질환</text>
+<text x="735.0" y="235.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">뇌경색, 출혈</text>
+<path d="M590 212 L626 212" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<rect x="630" y="315" width="210" height="72" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="735.0" y="338.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">경증이거나 정상</text>
+<text x="735.0" y="356.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">6시간까지 자주 재진찰</text>
+<text x="735.0" y="374.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">나빠지면 다시 판단</text>
+<path d="M590 351 L626 351" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M735 387 L735 415 L610 415 L610 372 L594 372" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<text x="608" y="80" text-anchor="middle" font-size="11" font-weight="400" fill="#444444">아니오</text>
+<text x="608" y="204" text-anchor="middle" font-size="11" font-weight="400" fill="#444444">아니오</text>
+<text x="608" y="343" text-anchor="middle" font-size="11" font-weight="400" fill="#444444">아니오</text>
+<rect x="20" y="160" width="220" height="104" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="130.0" y="190.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">진찰과 함께 바로</text>
+<text x="130.0" y="208.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">혈당, 전해질, 감염 검사</text>
+<text x="130.0" y="226.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">혈액가스</text>
+<text x="130.0" y="244.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">aEEG 또는 EEG 부착</text>
+</svg>

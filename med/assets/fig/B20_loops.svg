@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>우심실 압력-용적 고리 모식도: 정상, 적응, 결합이 풀린 상태</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">빨간 선 = Ees, 파란 선 = Ea (모식도, 실측 아님)</text>
+<rect x="52" y="48" width="235" height="34" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="169.5" y="70.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">정상</text>
+<path d="M62 100.0 V400 H284" fill="none" stroke="#444444" stroke-width="2"/>
+<text x="56" y="330.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">25</text>
+<text x="56" y="255.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">50</text>
+<text x="56" y="180.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">75</text>
+<text x="56" y="105.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">100</text>
+<text x="148.0" y="418" text-anchor="middle" font-size="12" font-weight="400" fill="#444444">100</text>
+<text x="234.0" y="418" text-anchor="middle" font-size="12" font-weight="400" fill="#444444">200</text>
+<path d="M79.2 400 L143.9 259.0" stroke="#b3261e" stroke-width="2.5" fill="none"/>
+<path d="M182.4 400 L113.6 325.0" stroke="#1f4e9c" stroke-width="2.5" fill="none" stroke-dasharray="7 4"/>
+<path d="M113.6 394.0 C148.0 394.0 175.5 392.8 182.4 388.0 V346.0 C161.8 316.0 134.2 317.5 113.6 325.0 Z" fill="#e6f4f2" fill-opacity="0.6" stroke="#444444" stroke-width="2.5"/>
+<circle cx="113.6" cy="325.0" r="5" fill="#6b3fa0"/>
+<rect x="52" y="450" width="235" height="88" rx="8" fill="#ffffff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="169.5" y="470.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Ees/Ea = 2.0</text>
+<text x="169.5" y="489.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Ees 0.62, Ea 0.31 mmHg/mL</text>
+<text x="169.5" y="508.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SV 80 mL, EDV 140 mL</text>
+<text x="169.5" y="527.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">여유가 크다</text>
+<rect x="330" y="48" width="235" height="34" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="447.5" y="70.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">적응: 비후</text>
+<path d="M340 100.0 V400 H562" fill="none" stroke="#444444" stroke-width="2"/>
+<text x="334" y="330.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">25</text>
+<text x="334" y="255.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">50</text>
+<text x="334" y="180.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">75</text>
+<text x="334" y="105.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">100</text>
+<text x="426.0" y="418" text-anchor="middle" font-size="12" font-weight="400" fill="#444444">100</text>
+<text x="512.0" y="418" text-anchor="middle" font-size="12" font-weight="400" fill="#444444">200</text>
+<path d="M350.8 400 L420.3 109.0" stroke="#b3261e" stroke-width="2.5" fill="none"/>
+<path d="M469.0 400 L404.5 175.0" stroke="#1f4e9c" stroke-width="2.5" fill="none" stroke-dasharray="7 4"/>
+<path d="M404.5 394.0 C436.8 394.0 462.1 385.6 469.0 376.0 V238.0 C449.6 148.0 423.9 152.5 404.5 175.0 Z" fill="#fff8e1" fill-opacity="0.6" stroke="#444444" stroke-width="2.5"/>
+<circle cx="404.5" cy="175.0" r="5" fill="#6b3fa0"/>
+<rect x="330" y="450" width="235" height="88" rx="8" fill="#ffffff" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="447.5" y="470.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Ees/Ea = 1.2</text>
+<text x="447.5" y="489.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Ees 1.2, Ea 1.0 mmHg/mL</text>
+<text x="447.5" y="508.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SV 75 mL, EDV 150 mL</text>
+<text x="447.5" y="527.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">용적은 거의 그대로</text>
+<rect x="608" y="48" width="235" height="34" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="725.5" y="70.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">풀림: 확장</text>
+<path d="M618 100.0 V400 H840" fill="none" stroke="#444444" stroke-width="2"/>
+<text x="612" y="330.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">25</text>
+<text x="612" y="255.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">50</text>
+<text x="612" y="180.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">75</text>
+<text x="612" y="105.0" text-anchor="end" font-size="12" font-weight="400" fill="#444444">100</text>
+<text x="704.0" y="418" text-anchor="middle" font-size="12" font-weight="400" fill="#444444">100</text>
+<text x="790.0" y="418" text-anchor="middle" font-size="12" font-weight="400" fill="#444444">200</text>
+<path d="M683.7 400 L804.1 106.0" stroke="#b3261e" stroke-width="2.5" fill="none"/>
+<path d="M815.8 400 L777.1 172.0" stroke="#1f4e9c" stroke-width="2.5" fill="none" stroke-dasharray="7 4"/>
+<path d="M777.1 394.0 C796.5 394.0 808.9 371.2 815.8 352.0 V235.8 C804.2 144.6 788.7 149.2 777.1 172.0 Z" fill="#fbeae8" fill-opacity="0.6" stroke="#444444" stroke-width="2.5"/>
+<circle cx="777.1" cy="172.0" r="5" fill="#6b3fa0"/>
+<rect x="608" y="450" width="235" height="88" rx="8" fill="#ffffff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="725.5" y="470.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Ees/Ea = 0.41</text>
+<text x="725.5" y="489.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Ees 0.70, Ea 1.69 mmHg/mL</text>
+<text x="725.5" y="508.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SV 45 mL, EDV 230 mL</text>
+<text x="725.5" y="527.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">늘어나고 SV가 준다</text>
+<text x="430" y="438" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">가로축: 용적(mL)   세로축: 압력(mmHg)   보라 점: 수축기말점</text>
+</svg>

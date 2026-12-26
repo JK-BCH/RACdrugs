@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>반복되는 상피 손상에서 근섬유모세포 활성과 기질 경직으로 이어지는 고리</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">섬유화가 이어지는 고리 (모식도)</text>
+<rect x="30" y="60" width="230" height="74" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="145.0" y="92.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">소인</text>
+<text x="145.0" y="111.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">나이, MUC5B, 텔로미어</text>
+<rect x="315" y="60" width="230" height="74" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="92.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">반복되는 상피 손상</text>
+<text x="430.0" y="111.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">AT2가 회복하지 못함</text>
+<rect x="600" y="60" width="230" height="74" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="715.0" y="92.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">모집된 대식세포</text>
+<text x="715.0" y="111.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">단핵구 유래, SPP1 높음</text>
+<path d="M260 97 L311 97" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<path d="M545 97 L596 97" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="315" y="180" width="230" height="74" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="212.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">이행 상태와 노화</text>
+<text x="430.0" y="231.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">KRT8, KRT17, p53</text>
+<path d="M430 134 L430 176" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="315" y="300" width="230" height="74" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="332.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">TGF-β 활성화</text>
+<text x="430.0" y="351.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">αvβ6가 LAP에 결합</text>
+<path d="M430 254 L430 296" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="315" y="440" width="230" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="430.0" y="472.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">근섬유모세포</text>
+<text x="430.0" y="491.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">CTHRC1, 콜라겐</text>
+<path d="M430 374 L430 436" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<path d="M715 134 L715 477 L549 477" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<text x="727" y="300" text-anchor="start" font-size="14" font-weight="400" fill="#6b3fa0">성장인자,</text>
+<text x="727" y="320" text-anchor="start" font-size="14" font-weight="400" fill="#6b3fa0">기질 신호</text>
+<rect x="30" y="440" width="200" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="130.0" y="472.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">기질 침착과 경직</text>
+<text x="130.0" y="491.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">구조가 바뀐다</text>
+<path d="M315 492 L234 492" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<rect x="30" y="300" width="200" height="74" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="130.0" y="332.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">YAP/TAZ 핵 이동</text>
+<text x="130.0" y="351.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">단단한 기질에서</text>
+<path d="M130 440 L130 378" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<path d="M230 350 L272 350 L272 460 L311 460" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<text x="130" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c">손상이 끝나도 도는 부분</text>
+<text x="430" y="543" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">각 단계의 인과 근거는 대부분 마우스와 배양 세포에서 나왔다</text>
+</svg>

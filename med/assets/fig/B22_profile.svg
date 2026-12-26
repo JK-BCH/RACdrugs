@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>급성 심부전의 첫 평가: 울혈과 관류로 나눈 네 칸과 첫 치료</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">울혈(젖음)과 관류(차가움)로 나눈 첫 치료</text>
+<text x="290" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">마름: 울혈 없음</text>
+<text x="650" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">젖음: 울혈 있음</text>
+<text x="20" y="135" text-anchor="start" font-size="15" font-weight="700" fill="#444444">따뜻함</text>
+<text x="20" y="157" text-anchor="start" font-size="13" font-weight="400" fill="#444444">관류 유지</text>
+<text x="20" y="285" text-anchor="start" font-size="15" font-weight="700" fill="#444444">차가움</text>
+<text x="20" y="307" text-anchor="start" font-size="13" font-weight="400" fill="#444444">저관류</text>
+<rect x="120" y="74" width="340" height="132" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="290.0" y="126.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">따뜻하고 마름 (123명)</text>
+<text x="290.0" y="145.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">유발 원인을 고침</text>
+<text x="290.0" y="164.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">먹는 약을 조절</text>
+<rect x="480" y="74" width="340" height="132" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="650.0" y="116.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">따뜻하고 젖음 (222명)</text>
+<text x="650.0" y="135.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이뇨제</text>
+<text x="650.0" y="154.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">혈압이 높으면 혈관확장제</text>
+<text x="650.0" y="173.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">저산소증이면 산소, 비침습 환기</text>
+<rect x="120" y="226" width="340" height="132" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="290.0" y="278.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">차갑고 마름 (16명)</text>
+<text x="290.0" y="297.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">저혈량을 확인하고 조심스럽게 수액</text>
+<text x="290.0" y="316.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">남은 저관류는 강심제를 검토</text>
+<rect x="480" y="226" width="340" height="132" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="650.0" y="268.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">차갑고 젖음 (91명)</text>
+<text x="650.0" y="287.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">쇼크 단계를 매김</text>
+<text x="650.0" y="306.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">승압제·강심제로 관류를 회복</text>
+<text x="650.0" y="325.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이뇨제, 원인 치료</text>
+<text x="430" y="392" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">이뇨제를 준 뒤</text>
+<rect x="20" y="408" width="240" height="82" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="140.0" y="444.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2시간</text>
+<text x="140.0" y="463.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">소변 Na 50–70 mmol/L 이상?</text>
+<path d="M260 449 L306 449" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="310" y="408" width="240" height="82" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="444.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">6시간</text>
+<text x="430.0" y="463.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">소변 100–150 mL/h 이상?</text>
+<path d="M550 449 L596 449" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="600" y="408" width="240" height="82" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="720.0" y="435.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">모자라면</text>
+<text x="720.0" y="454.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">용량 두 배,</text>
+<text x="720.0" y="473.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">그다음 다른 이뇨제 추가</text>
+<text x="430" y="522" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">괄호의 수는 Nohria 2003의 452명이다. 칸별 치료는 교과서 수준의 정리다.</text>
+</svg>

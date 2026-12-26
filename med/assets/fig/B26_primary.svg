@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 580" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>여섯 시험의 1차 결과와 자주 인용되는 2차, 하위군, 사후 결과의 비교</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="580" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">1차 결과와 자주 인용되는 결과</text>
+<text x="95" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#444444">시험</text>
+<text x="345" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#8a6d00">1차 결과: 모두 유의하지 않음</text>
+<text x="680" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#6b3fa0">2차·하위군·사후 결과: 가설</text>
+<rect x="20" y="74" width="150" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="95.0" y="104.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD 2상</text>
+<text x="95.0" y="123.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">MSC</text>
+<rect x="186" y="74" width="318" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="345.0" y="104.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">사망 또는 중등도·중증 BPD</text>
+<text x="345.0" y="123.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">대조 55%, MSC 52%(표 49%), P=.62</text>
+<rect x="520" y="74" width="320" height="70" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="104.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">23–24주의 중증 BPD</text>
+<text x="680.0" y="123.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">53% → 19%, P=.04</text>
+<rect x="20" y="154" width="150" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="95.0" y="184.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">BPD 5년</text>
+<text x="95.0" y="203.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">MSC</text>
+<rect x="186" y="154" width="318" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="345.0" y="184.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">호흡기 이환의 복합</text>
+<text x="345.0" y="203.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">대조 83.9%, MSC 60.7%</text>
+<rect x="520" y="154" width="320" height="70" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="184.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">응급실 방문</text>
+<text x="680.0" y="203.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">67.7% → 35.7%</text>
+<rect x="20" y="234" width="150" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="95.0" y="264.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">ExoFlo 2상</text>
+<text x="95.0" y="283.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">ARDS, EV</text>
+<rect x="186" y="234" width="318" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="345.0" y="264.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">60일 사망(각 34명)</text>
+<text x="345.0" y="283.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">위약 16명, 15 mL 10명, P=0.13</text>
+<rect x="520" y="234" width="320" height="70" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="264.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">사후 하위군(50명)의 사망</text>
+<text x="680.0" y="283.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">RR 0.385(0.159–0.931)</text>
+<rect x="20" y="314" width="150" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="95.0" y="344.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">DREAM-HF</text>
+<text x="95.0" y="363.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심부전</text>
+<rect x="186" y="314" width="318" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="345.0" y="344.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">반복 심부전 사건</text>
+<text x="345.0" y="363.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">HR 1.17(0.81–1.69), P=0.41</text>
+<rect x="520" y="314" width="320" height="70" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="344.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">심근경색 또는 뇌졸중</text>
+<text x="680.0" y="363.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">HR 0.42(0.23–0.76)</text>
+<rect x="20" y="394" width="150" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="95.0" y="424.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">CHART-1</text>
+<text x="95.0" y="443.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심부전</text>
+<rect x="186" y="394" width="318" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="345.0" y="424.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">복합 결과의 확률</text>
+<text x="345.0" y="443.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">0.54(0.47–0.61), P=0.27</text>
+<rect x="520" y="394" width="320" height="70" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="424.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">LVEDV 200–370 mL 하위군</text>
+<text x="680.0" y="443.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">P=0.015</text>
+<rect x="20" y="474" width="150" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="95.0" y="504.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">SAPPHIRE</text>
+<text x="95.0" y="523.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PAH</text>
+<rect x="186" y="474" width="318" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="345.0" y="504.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">6분 보행거리의 차이(12명)</text>
+<text x="345.0" y="523.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">13.7 m(−20.1–47.5), P=0.42</text>
+<rect x="520" y="474" width="320" height="70" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680.0" y="504.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">33 m 이상 늘어난 비율</text>
+<text x="680.0" y="523.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">세포 71.4%, 위약 40%</text>
+<text x="430" y="570" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">대조, MSC, 위약의 순서는 칸마다 적은 대로 읽는다. 시험끼리 비교하는 표가 아니다.</text>
+</svg>

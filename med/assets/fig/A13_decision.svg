@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>미숙아 PDA를 확인하고 치료를 정하는 순서</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#222">미숙아 PDA 판단 순서</text>
+<rect x="250" y="54" width="360" height="62" rx="8" fill="#fff" stroke="#444444" stroke-width="1.6"/>
+<text x="430.0" y="80.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">의심: 임상 악화 또는 선별</text>
+<text x="430.0" y="99.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">진찰 소견만으로 확정하지 않는다</text>
+<path d="M430 116 L430 140" fill="none" stroke="#444444" stroke-width="2" marker-end="url(#m444444)"/>
+<rect x="190" y="142" width="480" height="82" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="430.0" y="169.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">심초음파</text>
+<text x="430.0" y="188.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">동맥관 의존성 심질환이 아닌지 확인한다</text>
+<text x="430.0" y="207.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">동맥관 지름·흐름 / LA/Ao / 이완기 역류</text>
+<path d="M300 224 L300 252 L170 252 L170 284" fill="none" stroke="#0f5f5c" stroke-width="2" marker-end="url(#m0f5f5c)"/>
+<path d="M560 224 L560 252 L690 252 L690 284" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<text x="290" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#0f5f5c">작거나 좁아지는 중</text>
+<text x="560" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e">크고 의미 있음</text>
+<rect x="40" y="286" width="260" height="82" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="170.0" y="313.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">지켜본다</text>
+<text x="170.0" y="332.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">임상 변화가 있으면</text>
+<text x="170.0" y="351.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">초음파를 다시 본다</text>
+<rect x="520" y="286" width="300" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="670.0" y="312.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">생후 일수를 본다</text>
+<text x="670.0" y="331.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">호흡 지지 정도와 함께</text>
+<path d="M600 348 L600 372 L430 372 L430 398" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<path d="M740 348 L740 398" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<text x="480" y="392" text-anchor="start" font-size="14" font-weight="700" fill="#1f4e9c">2주 전</text>
+<text x="752" y="380" text-anchor="start" font-size="14" font-weight="700" fill="#b3261e">2주 뒤</text>
+<rect x="290" y="400" width="280" height="102" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="427.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">기대 치료가 기본</text>
+<text x="430.0" y="446.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">조기 약물 폐쇄는 권하지 않음</text>
+<text x="430.0" y="465.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">약은 선택지로 남는다</text>
+<text x="430.0" y="484.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">(AAP 2025)</text>
+<rect x="590" y="400" width="250" height="102" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="715.0" y="427.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">자료가 부족하다</text>
+<text x="715.0" y="446.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">흔한 순서: 약 → 시술</text>
+<text x="715.0" y="465.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">경피 폐쇄술 또는 결찰</text>
+<text x="715.0" y="484.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">(AAP 2025)</text>
+<text x="430" y="542" text-anchor="middle" font-size="14" font-weight="400" fill="#333">시술 지침 2024: 28주 미만, 침습 호흡기 10일 초과, 큰 hsPDA에서 고려(조건부 권고)</text>
+<text x="430" y="568" text-anchor="middle" font-size="13" font-weight="400" fill="#666">공부용 요약이다. 기관의 지침과 아기의 상태가 먼저다.</text>
+</svg>

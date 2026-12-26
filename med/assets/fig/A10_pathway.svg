@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>bilirubin 대사 경로와 병마다 막히는 곳</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="170" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">정상 경로</text>
+<text x="600" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">문제가 생기는 곳</text>
+<rect x="50" y="50" width="240" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="170.0" y="76.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">적혈구의 heme</text>
+<text x="170.0" y="95.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">HO → biliverdin → bilirubin</text>
+<rect x="430" y="50" width="370" height="62" rx="8" fill="#ffffff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="615.0" y="76.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">생산이 는다 (간접형 ↑)</text>
+<text x="615.0" y="95.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">동종면역 용혈, G6PD 결핍, 두피혈종·멍</text>
+<path d="M430 81 L300 81" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M170 112 L170 155" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="50" y="155" width="240" height="62" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="170.0" y="181.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">혈액: 간접형 bilirubin</text>
+<text x="170.0" y="200.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">albumin에 결합</text>
+<rect x="430" y="155" width="370" height="62" rx="8" fill="#ffffff" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="615.0" y="181.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">유리 bilirubin이 뇌로 간다</text>
+<text x="615.0" y="200.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">albumin &lt;3.0, 패혈증, 임상 불안정</text>
+<path d="M430 186 L300 186" stroke="#8a6d00" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M170 217 L170 260" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="50" y="260" width="240" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="170.0" y="286.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">간세포: 섭취와 포합</text>
+<text x="170.0" y="305.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">UGT1A1</text>
+<rect x="430" y="260" width="370" height="62" rx="8" fill="#ffffff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="615.0" y="286.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">포합이 준다 (간접형 ↑)</text>
+<text x="615.0" y="305.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">신생아의 미숙, Gilbert, Crigler-Najjar</text>
+<path d="M430 291 L300 291" stroke="#1f4e9c" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M170 322 L170 365" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="50" y="365" width="240" height="62" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="170.0" y="391.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">담즙으로 배설</text>
+<text x="170.0" y="410.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">MRP2, 담관</text>
+<rect x="430" y="365" width="370" height="62" rx="8" fill="#ffffff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="615.0" y="391.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">배설이 막힌다 (직접형 ↑)</text>
+<text x="615.0" y="410.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">담도폐쇄, Dubin-Johnson, 패혈증</text>
+<path d="M430 396 L300 396" stroke="#0f5f5c" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M170 427 L170 470" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="50" y="470" width="240" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="170.0" y="496.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">장</text>
+<text x="170.0" y="515.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">대변으로 나간다</text>
+<rect x="430" y="470" width="370" height="62" rx="8" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="615.0" y="496.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">장간순환이 는다 (간접형 ↑)</text>
+<text x="615.0" y="515.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">섭취 부족, 늦은 대변</text>
+<path d="M430 501 L300 501" stroke="#6b3fa0" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M50 501 L22 501 L22 186 L50 186" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<text x="50" y="562" text-anchor="start" font-size="14" font-weight="400" fill="#6b3fa0">왼쪽 보라색 화살표: 장간순환. β-glucuronidase가 glucuronide를 떼면 다시 흡수된다.</text>
+<text x="50" y="585" text-anchor="start" font-size="14" font-weight="400" fill="#444444">광선치료는 간의 포합을 거치지 않고 나갈 수 있는 이성질체를 만든다.</text>
+</svg>

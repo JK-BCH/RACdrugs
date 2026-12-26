@@ -1,0 +1,20 @@
+내피가 평활근에 보내는 이완 신호 셋은?;NO, prostacyclin(PGI2), 내피의존 과분극(EDH);B06 Recall
+내피가 내는 가장 강한 수축 물질과 평활근 쪽 수용체는?;Endothelin-1(ET-1), ETA 수용체;B06 Recall
+굵은 혈관과 작은 저항혈관에서 주된 이완 신호가 어떻게 다른가?;굵은 전도동맥은 NO, 작은 저항혈관은 EDH가 주로 맡는다. 관상동맥 등 체순환 자료라 신생아 폐의 작은 동맥에 그대로 옮기지 않는다.;B06 Analysis
+eNOS가 NO를 만들 때 쓰는 기질과 꼭 필요한 조효소는?;L-arginine과 산소를 쓰고 tetrahydrobiopterin(BH4)이 필요하다.;B06 Recall
+eNOS를 켜는 인산화 자리와 끄는 인산화 자리는?;Ser1177이 켜고 Thr495가 끈다.;B06 Recall
+BH4가 모자랄 때 eNOS가 내는 것과 그 상태의 이름은?;NO 대신 superoxide를 낸다. eNOS 비결합(uncoupling)이다.;B06 Analysis
+eNOS 단백이 늘었는데도 NO가 모자랄 수 있는 이유는?;비결합된 eNOS는 superoxide를 낸다. Western blot의 띠는 기능을 보장하지 않는다.;B06 Application
+NO가 평활근 안에서 거치는 순서는?;sGC에 붙어 cGMP를 만들고 cGMP가 PKG를 켠다.;B06 Recall
+Sildenafil이 막는 효소와 이 약이 들으려면 필요한 조건은?;PDE5를 막는다. cGMP를 만들지는 못하므로 NO가 나와야 듣는다.;B06 Recall
+NO가 만들어진 자리 근처에서만 일하는 이유는?;수명이 짧다. 혈액에서 약 2 ms, 조직 반감기는 0.09초에서 2초 이상으로 추정된다.;B06 Analysis
+평활근에서 Ca을 받아 MLCK를 켜는 단백은?;calmodulin. 심근의 트로포닌에 해당하는 자리다.;B06 Recall
+Ca이 그대로인데 수축이 세지는 현상의 이름과 주된 길은?;칼슘 감작. RhoA-ROCK이 MYPT1을 인산화해 MLCP를 막는다.;B06 Analysis
+근원성 긴장에서 탈분극을 멈추는 통로는?;BKCa와 KV 통로다. 열려서 K이 나가면 탈분극이 멈춘다.;B06 Application
+ETA 차단과 ETB 차단의 효과가 같지 않은 이유는?;ETA는 평활근에서 수축과 증식을 일으키지만 내피의 ETB는 NO와 PGI2를 내게 해 이완시킨다.;B06 Analysis
+한 방향으로 고른 전단응력이 내피에 하는 일은?;Piezo1으로 Ca이 들어오고 PI3K/Akt가 eNOS를 켠다. 염증이 준다.;B06 Recall
+FMD는 떨어졌는데 nitroglycerin 반응은 그대로다. 어디를 먼저 생각하나?;내피 쪽 문제를 먼저 생각한다. 둘 다 떨어지면 평활근 쪽을 생각한다.;B06 Application
+태아 양에 L-NA를 주고 분만시킨 실험의 폐혈류 결과와 해석은?;분만 1시간 뒤 대조군 331, L-NA 군 185 ml/min이었다. NO는 출생 때 이완의 큰 부분이지만 전부는 아니다.;B06 Analysis
+PPHN 새끼 양을 100% 산소로 환기할 때 iNO가 아니라 rhSOD만 되살린 것은?;eNOS 기능과 BH4, GTP cyclohydrolase I이다.;B06 Application
+iNO를 갑자기 끊으면 생기는 일과 그 매개 물질은?;반동 폐고혈압이 온다. 양에서 PVR이 77.8% 올랐고 ETA 차단제가 막았으므로 ET-1이 매개한다.;B06 Recall
+고산소로 PDE5가 오른 폐혈관에 맞는 약과 NO가 아주 적을 때 이론상 나은 약은?;PDE5 억제제가 맞고, NO가 아주 적으면 sGC 활성제나 자극제가 이론상 낫다.;B06 Application

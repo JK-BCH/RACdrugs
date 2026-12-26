@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>세포·EV 임상시험을 읽는 순서: 제품, 설계, 1차 결과, 2차와 하위군, 안전성, 적용</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="600" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">세포·EV 임상시험을 읽는 순서</text>
+<rect x="20" y="48" width="210" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="125.0" y="88.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1. 무엇을 주었나</text>
+<rect x="262" y="48" width="262" height="70" rx="8" fill="#ffffff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="393.0" y="78.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">조직 출처, 생존율, EV 확인</text>
+<text x="393.0" y="97.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">용량의 단위와 경로</text>
+<path d="M524 83 L562 83" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="564" y="48" width="276" height="70" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="702.0" y="78.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">출처나 단위가 없으면</text>
+<text x="702.0" y="97.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">다른 시험과 비교하지 않는다</text>
+<path d="M125 118 L125 138" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="140" width="210" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="125.0" y="180.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2. 누구와 비교했나</text>
+<rect x="262" y="140" width="262" height="70" rx="8" fill="#ffffff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="393.0" y="170.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">무작위배정, 눈가림</text>
+<text x="393.0" y="189.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">과거 대조인가, 대조가 없나</text>
+<path d="M524 175 L562 175" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="564" y="140" width="276" height="70" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="702.0" y="170.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대조군이 없으면</text>
+<text x="702.0" y="189.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">효과를 말하지 못한다</text>
+<path d="M125 210 L125 230" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="232" width="210" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="125.0" y="272.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">3. 1차 결과</text>
+<rect x="262" y="232" width="262" height="70" rx="8" fill="#ffffff" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="393.0" y="262.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">등록 자료와 논문을 맞춰 본다</text>
+<text x="393.0" y="281.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">신뢰구간의 양쪽 끝을 읽는다</text>
+<path d="M524 267 L562 267" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="564" y="232" width="276" height="70" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="702.0" y="262.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">유의하지 않으면</text>
+<text x="702.0" y="281.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">효과를 보이지 못한 시험이다</text>
+<path d="M125 302 L125 322" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="324" width="210" height="70" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="125.0" y="364.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">4. 2차 결과와 하위군</text>
+<rect x="262" y="324" width="262" height="70" rx="8" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="393.0" y="354.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">미리 정했나, 상호작용 검정</text>
+<text x="393.0" y="373.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">비교 횟수, 사망과의 경쟁</text>
+<path d="M524 359 L562 359" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="564" y="324" width="276" height="70" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="702.0" y="354.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1차가 음성이면</text>
+<text x="702.0" y="373.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">다음 시험의 가설로만 쓴다</text>
+<path d="M125 394 L125 414" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="416" width="210" height="70" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="125.0" y="456.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">5. 안전성</text>
+<rect x="262" y="416" width="262" height="70" rx="8" fill="#ffffff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="393.0" y="446.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">몇 명을 얼마 동안 보았나</text>
+<text x="393.0" y="465.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">발열, 혈전, 감염, 늦은 해</text>
+<path d="M524 451 L562 451" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="564" y="416" width="276" height="70" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="702.0" y="446.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">0건이어도 작은 시험이면</text>
+<text x="702.0" y="465.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">위험을 배제하지 못한다</text>
+<path d="M125 486 L125 506" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="20" y="508" width="210" height="70" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="125.0" y="548.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">6. 내 환자</text>
+<rect x="262" y="508" width="262" height="70" rx="8" fill="#ffffff" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="393.0" y="538.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">나이, 병의 시기, 표준 치료</text>
+<text x="393.0" y="557.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">승인 상태와 시험 참여</text>
+<path d="M524 543 L562 543" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="564" y="508" width="276" height="70" rx="8" fill="#ffffff" stroke="#444444" stroke-width="1.6"/>
+<text x="702.0" y="538.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">동물이나 다른 병의 결과를</text>
+<text x="702.0" y="557.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">그대로 옮기지 않는다</text>
+</svg>

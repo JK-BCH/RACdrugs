@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>모세혈관 세포의 발생과 손상 뒤 재생 경로 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="36" text-anchor="start" font-size="17" font-weight="700" fill="#444444">발생</text>
+<rect x="40" y="80" width="190" height="60" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="135.0" y="106.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">배아 모세혈관 그물</text>
+<text x="135.0" y="124.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">두 쪽으로 가는 전구세포</text>
+<rect x="335" y="80" width="190" height="60" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="106.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">중간 상태(CapINT)</text>
+<text x="430.0" y="124.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">두 세포의 표지를 함께</text>
+<rect x="630" y="80" width="190" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="725.0" y="106.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">aCap</text>
+<text x="725.0" y="124.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">얇은 부위, 가스교환</text>
+<rect x="335" y="185" width="190" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="430.0" y="211.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">gCap</text>
+<text x="430.0" y="229.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">두꺼운 부위, 새 세포 공급</text>
+<path d="M230 110 L335 110" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M525 110 L630 110" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M135 140 L135 215 L335 215" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M430 185 L430 140" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="442" y="168" text-anchor="start" font-size="13" font-weight="400" fill="#0f5f5c">Zhang 2025의 경로</text>
+<text x="577" y="48" text-anchor="middle" font-size="14.5" font-weight="700" fill="#b3261e">AT1의 VEGF, VEGFR2</text>
+<text x="577" y="70" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">(막으면 여기서 멈춘다)</text>
+<path d="M30 275 L830 275" stroke="#999" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="30" y="304" text-anchor="start" font-size="17" font-weight="700" fill="#444444">출생 후 · 손상 뒤</text>
+<rect x="40" y="350" width="190" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="135.0" y="376.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">정맥 EC</text>
+<text x="135.0" y="394.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">인플루엔자, 고산소 뒤</text>
+<rect x="335" y="350" width="190" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="430.0" y="376.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">gCap</text>
+<text x="430.0" y="394.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">스스로 늘어난다</text>
+<rect x="630" y="350" width="190" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="725.0" y="376.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">새 aCap</text>
+<text x="725.0" y="394.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">빈자리를 채운다</text>
+<path d="M230 380 L335 380" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M525 380 L630 380" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M135 350 L135 325 L725 325 L725 350" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<text x="577" y="402" text-anchor="middle" font-size="13.5" font-weight="400" fill="#0f5f5c">일부가 전환</text>
+<rect x="630" y="450" width="190" height="56" rx="8" fill="#f2f2f2" stroke="#444444" stroke-width="1.6"/>
+<text x="725.0" y="474.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">원래 있던 aCap</text>
+<text x="725.0" y="492.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">고산소에서 죽는다</text>
+<text x="35" y="464" text-anchor="start" font-size="14.5" font-weight="400" fill="#1a1a1a">정상에서 aCap은 거의 분열하지 않는다.</text>
+<text x="35" y="490" text-anchor="start" font-size="14.5" font-weight="400" fill="#1a1a1a">비율만 세면 새 aCap과 원래 aCap을 구분할 수 없다.</text>
+<text x="430" y="540" text-anchor="middle" font-size="12.5" font-weight="400" fill="#444444">마우스 자료를 모은 모식도. CapINT와 VEGFR2 부분은 프리프린트(Zhang 2025)다. 화살표 굵기는 양을 뜻하지 않는다.</text>
+</svg>

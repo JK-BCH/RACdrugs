@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 690" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>비침습 보조 중 악화할 때의 판단: 기구, 기흉, surfactant, 단계 올리기, 삽관</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="690" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">비침습 보조에서 나빠질 때 (문턱은 유럽 지침과 시험 기준)</text>
+<rect x="230" y="48" width="400" height="66" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="76.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">CPAP 6–8 cmH2O 또는 NIPPV로 시작</text>
+<text x="430.0" y="95.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SpO2 90–94%</text>
+<path d="M430 114 L430 140" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="230" y="142" width="400" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="170.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">FiO2가 오르거나 호흡이 힘들다</text>
+<text x="430.0" y="189.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">프롱, 입, 분비물, 위 팽창을 먼저 본다</text>
+<path d="M630 175 L672 175" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<rect x="674" y="132" width="172" height="86" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="760.0" y="161.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">갑자기 나빠짐</text>
+<text x="760.0" y="180.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">기흉을 찾는다</text>
+<text x="760.0" y="199.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">투과조명, 초음파</text>
+<path d="M430 208 L430 234" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="230" y="236" width="400" height="66" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="264.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">RDS이고 CPAP 6 이상에서</text>
+<text x="430.0" y="283.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">FiO2 &gt; 0.30인가?</text>
+<path d="M230 269 L188 269" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="209" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#0f5f5c">예</text>
+<rect x="14" y="226" width="172" height="86" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="100.0" y="255.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">surfactant</text>
+<text x="100.0" y="274.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">자발호흡이 있으면</text>
+<text x="100.0" y="293.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">LISA</text>
+<path d="M430 302 L430 328" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="230" y="330" width="400" height="66" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="358.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">단계 올리기</text>
+<text x="430.0" y="377.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">압력을 올리거나 NIPPV로. HFNC면 CPAP으로</text>
+<path d="M100 312 L100 363 L228 363" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M430 396 L430 422" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="150" y="424" width="560" height="128" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="455.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">허용한 최대 보조에서도 하나라도 해당하는가?</text>
+<text x="430.0" y="474.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">산소: FiO2 0.40 이상이 이어짐</text>
+<text x="430.0" y="493.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">산증: pH 7.20 이하 + CO2 60 mmHg 초과</text>
+<text x="430.0" y="512.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">무호흡: 자극 6시간에 6회, 양압환기 24시간에 2회</text>
+<text x="430.0" y="531.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">호흡이 지치거나 순환이 무너짐</text>
+<path d="M300 552 L220 590" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="222" y="580" text-anchor="end" font-size="15" font-weight="700" fill="#0f5f5c">아니오</text>
+<path d="M560 552 L640 590" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<text x="644" y="580" text-anchor="start" font-size="15" font-weight="700" fill="#b3261e">예</text>
+<rect x="40" y="592" width="340" height="66" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="210.0" y="620.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">비침습 보조를 이어 간다</text>
+<text x="210.0" y="639.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">원인을 치료하고 자주 다시 본다</text>
+<rect x="480" y="592" width="340" height="66" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="650.0" y="620.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">삽관</text>
+<text x="650.0" y="639.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">환기 설정은 A21</text>
+</svg>

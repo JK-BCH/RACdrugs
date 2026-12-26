@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>죽상경화 병변이 자라는 순서와 파열·침식의 두 갈래</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="620" fill="#fff"/>
+<text x="430" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">지질 침착에서 혈전까지</text>
+<text x="430" y="54" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">모식도. 시간 눈금은 없다</text>
+<rect x="20" y="80" width="200" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="120.0" y="101.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">① 내피 기능 이상</text>
+<text x="120.0" y="120.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">흐트러진 흐름 · NF-kB</text>
+<text x="120.0" y="139.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">접착분자 발현</text>
+<rect x="240" y="80" width="200" height="70" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="340.0" y="101.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">② LDL 통과와 잔류</text>
+<text x="340.0" y="120.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">caveolae 수송(SR-B1 등)</text>
+<text x="340.0" y="139.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">proteoglycan에 붙잡힘</text>
+<rect x="460" y="80" width="200" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="560.0" y="101.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">③ 산화·변형 LDL</text>
+<text x="560.0" y="120.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">단핵구 불러들임</text>
+<text x="560.0" y="139.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">scavenger 수용체로 삼킴</text>
+<rect x="680" y="80" width="160" height="70" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="760.0" y="101.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">④ 거품세포</text>
+<text x="760.0" y="120.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">지방선조</text>
+<text x="760.0" y="139.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">대식세포 + SMC</text>
+<path d="M220 115 L240 115" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M440 115 L460 115" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M660 115 L680 115" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<rect x="560" y="190" width="280" height="80" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="700.0" y="206.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">⑤ 섬유죽종</text>
+<text x="700.0" y="225.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">대식세포 국소 증식 · 세포자멸</text>
+<text x="700.0" y="244.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">efferocytosis 실패 → 괴사핵</text>
+<text x="700.0" y="263.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SMC가 교원질로 섬유피막을 만든다</text>
+<path d="M760 150 L760 190" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<rect x="560" y="310" width="280" height="56" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="700.0" y="333.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">⑥ 피막이 얇아진다</text>
+<text x="700.0" y="352.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">교원질 합성 ↓ · 분해 ↑ (MMP)</text>
+<path d="M700 270 L700 310" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="460" y="410" width="380" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="650.0" y="435.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">파열 (plaque rupture)</text>
+<text x="650.0" y="454.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">피막이 찢어져 괴사핵의 조직인자가 피에 닿는다</text>
+<path d="M650 366 L650 410" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<rect x="20" y="310" width="400" height="80" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="220.0" y="336.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">다른 길: 얕은 침식 (superficial erosion)</text>
+<text x="220.0" y="355.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">피막은 두껍고 지질은 적다</text>
+<text x="220.0" y="374.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">내피만 벗겨진다 · hyaluronan–TLR2 · 호중구와 NET</text>
+<path d="M560 230 L470 230 L470 310" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<text x="480" y="292" text-anchor="start" font-size="13" font-weight="400" fill="#0f5f5c">SMC 많고 대식세포 적은 내막</text>
+<rect x="20" y="410" width="400" height="60" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="220.0" y="435.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">침식 (plaque erosion)</text>
+<text x="220.0" y="454.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">온전한 내피 위가 아니라 벗겨진 자리에 혈소판 혈전</text>
+<path d="M220 390 L220 410" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<rect x="240" y="510" width="380" height="60" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="430.0" y="535.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">⑦ 혈전</text>
+<text x="430.0" y="554.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">막히면 경색 · 아물면 병변이 한 단계 커진다</text>
+<path d="M220 470 L220 540 L240 540" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M650 470 L650 540 L620 540" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<text x="430" y="596" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">LDL 수송은 Chooi 2025 종설, efferocytosis 실패와 괴사핵은 Yurdagul 2017, 침식 기전은 Libby 2019를 따랐다.</text>
+</svg>

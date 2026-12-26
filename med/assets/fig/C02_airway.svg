@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>기도의 세대와 총단면적</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="30" y="35" text-anchor="start" font-size="16" font-weight="700" fill="#1f4e9c">전도 부위: 공기를 나른다 (처음 약 15세대)</text>
+<rect x="30" y="55" width="150" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="105.0" y="80.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">기관</text>
+<text x="105.0" y="99.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">연골 있음</text>
+<rect x="235" y="55" width="150" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="310.0" y="80.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">기관지</text>
+<text x="310.0" y="99.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">연골 있음</text>
+<rect x="440" y="55" width="150" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="515.0" y="80.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">세기관지</text>
+<text x="515.0" y="99.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">연골 없음</text>
+<rect x="645" y="55" width="180" height="60" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="735.0" y="80.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">종말세기관지</text>
+<text x="735.0" y="99.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">전도 부위의 끝</text>
+<path d="M180 85 L235 85" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M385 85 L440 85" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<path d="M590 85 L645 85" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+<text x="30" y="165" text-anchor="start" font-size="16" font-weight="700" fill="#b3261e">호흡 부위: 가스교환 (약 15–23세대)</text>
+<rect x="645" y="185" width="180" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="735.0" y="210.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">호흡세기관지</text>
+<text x="735.0" y="229.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">벽에 폐포가 붙는다</text>
+<rect x="440" y="185" width="150" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="515.0" y="220.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">폐포관</text>
+<rect x="235" y="185" width="150" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="310.0" y="220.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">폐포낭</text>
+<rect x="30" y="185" width="150" height="60" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="105.0" y="210.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">폐포</text>
+<text x="105.0" y="229.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">AT1 · AT2</text>
+<path d="M735 115 L735 185" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M645 215 L590 215" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M440 215 L385 215" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M235 215 L180 215" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<text x="30" y="300" text-anchor="start" font-size="16" font-weight="700" fill="#444444">합친 단면적 (막대 길이는 값에 비례)</text>
+<text x="30" y="346" text-anchor="start" font-size="15" font-weight="400" fill="#444444">기관</text>
+<rect x="150" y="325" width="4.5" height="30" fill="#0f5f5c"/>
+<text x="166.5" y="346" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">약 2.5 cm²</text>
+<text x="30" y="396" text-anchor="start" font-size="15" font-weight="400" fill="#444444">10세대</text>
+<rect x="150" y="375" width="23.4" height="30" fill="#0f5f5c"/>
+<text x="185.4" y="396" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">13 cm²</text>
+<text x="30" y="446" text-anchor="start" font-size="15" font-weight="400" fill="#444444">acinus 입구</text>
+<rect x="150" y="425" width="540.0" height="30" fill="#0f5f5c"/>
+<text x="702.0" y="446" text-anchor="start" font-size="15" font-weight="700" fill="#0f5f5c">약 300 cm²</text>
+<text x="30" y="500" text-anchor="start" font-size="15" font-weight="400" fill="#444444">넓어질수록 공기는 느려진다: 기관 약 1 m/s → 첫 호흡세기관지 1 cm/s 미만</text>
+<text x="30" y="535" text-anchor="start" font-size="13" font-weight="400" fill="#444444">단면적과 유속: Hsia 등 2016. 가지 모양은 모식도.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>폐용적과 폐혈관저항의 U자 관계 모식도: FRC 부근에서 가장 낮고 허탈과 과팽창에서 높다</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">폐용적과 PVR (모식도, 실제 측정값이 아님)</text>
+<path d="M110 390 L110 60" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M110 390 L800 390" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="66" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">PVR</text>
+<text x="760" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#444444">폐용적</text>
+<path d="M150,110 C230,290 320,330 420,330 C540,330 650,270 750,90" fill="none" stroke="#6b3fa0" stroke-width="4"/>
+<path d="M420,336 L420,390" fill="none" stroke="#444444" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="420" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5f5c">FRC 부근</text>
+<text x="190" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4e9c">허탈</text>
+<text x="640" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#b3261e">과팽창</text>
+<rect x="215" y="80" width="200" height="86" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="315.0" y="109.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">너무 작은 폐</text>
+<text x="315.0" y="128.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐포 바깥 혈관이 좁음</text>
+<text x="315.0" y="147.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">저산소 혈관수축</text>
+<rect x="450" y="80" width="200" height="86" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="550.0" y="109.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">너무 큰 폐</text>
+<text x="550.0" y="128.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐포벽 모세혈관이</text>
+<text x="550.0" y="147.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">늘어나고 눌림</text>
+<rect x="320" y="220" width="200" height="66" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="420.0" y="248.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PVR이 가장 낮음</text>
+<text x="420.0" y="267.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">우심실 부담이 작음</text>
+<rect x="40" y="444" width="380" height="92" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="230.0" y="476.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PEEP을 올려 허탈된 폐가 열리면</text>
+<text x="230.0" y="495.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PVR이 내려갈 수 있다</text>
+<text x="230.0" y="514.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">(왼쪽에서 가운데로)</text>
+<rect x="440" y="444" width="380" height="92" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="630.0" y="476.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">열릴 폐가 없는데 PEEP을 올리면</text>
+<text x="630.0" y="495.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">과팽창으로 PVR이 오른다</text>
+<text x="630.0" y="514.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">(가운데에서 오른쪽으로)</text>
+</svg>

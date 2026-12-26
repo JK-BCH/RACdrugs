@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>동맥관 의존성 병변의 세 묶음과 첫 처치</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="900" height="600" fill="#fff"/>
+<text x="450" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#222">동맥관이 닫히면 무엇이 끊기나</text>
+<rect x="20" y="56" width="270" height="62" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="155.0" y="82.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">폐순환 의존</text>
+<text x="155.0" y="102.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">대동맥 → 폐동맥</text>
+<path d="M155 118 L155 138" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="20" y="140" width="270" height="84" rx="8" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="155.0" y="168.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대표 병변</text>
+<text x="155.0" y="187.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐동맥폐쇄</text>
+<text x="155.0" y="206.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심한 TOF</text>
+<path d="M155 224 L155 244" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="20" y="246" width="270" height="84" rx="8" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="155.0" y="274.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">닫히면</text>
+<text x="155.0" y="293.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">폐혈류가 끊긴다</text>
+<text x="155.0" y="312.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심한 청색증</text>
+<path d="M155 330 L155 392" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#m1f4e9c)"/>
+<rect x="20" y="454" width="270" height="62" rx="8" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="155.0" y="480.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PGE1의 효과 판정</text>
+<text x="155.0" y="499.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SpO2, PaO2</text>
+<rect x="20" y="528" width="270" height="58" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="155.0" y="552.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">다음</text>
+<text x="155.0" y="571.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">단락술, 스텐트, 교정술</text>
+<rect x="315" y="56" width="270" height="62" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="450.0" y="82.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">전신순환 의존</text>
+<text x="450.0" y="102.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">폐동맥 → 대동맥</text>
+<path d="M450 118 L450 138" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="315" y="140" width="270" height="84" rx="8" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="450.0" y="168.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대표 병변</text>
+<text x="450.0" y="187.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">HLHS</text>
+<text x="450.0" y="206.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심한 CoA, IAA</text>
+<path d="M450 224 L450 244" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="315" y="246" width="270" height="84" rx="8" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="450.0" y="274.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">닫히면</text>
+<text x="450.0" y="293.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">전신 혈류가 끊긴다</text>
+<text x="450.0" y="312.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">쇼크, 산증, 무뇨</text>
+<path d="M450 330 L450 392" fill="none" stroke="#b3261e" stroke-width="2" marker-end="url(#mb3261e)"/>
+<rect x="315" y="454" width="270" height="62" rx="8" fill="#fff" stroke="#b3261e" stroke-width="1.6"/>
+<text x="450.0" y="480.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PGE1의 효과 판정</text>
+<text x="450.0" y="499.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">혈압, 소변, pH, lactate</text>
+<rect x="315" y="528" width="270" height="58" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="450.0" y="552.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">함께</text>
+<text x="450.0" y="571.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">과도한 산소·과환기 피함</text>
+<rect x="610" y="56" width="270" height="62" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="745.0" y="82.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">혼합 부족</text>
+<text x="745.0" y="102.8" text-anchor="middle" font-size="15" font-weight="400" fill="#1a1a1a">나란한 두 순환</text>
+<path d="M745 118 L745 138" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="610" y="140" width="270" height="84" rx="8" fill="#fff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="745.0" y="168.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">대표 병변</text>
+<text x="745.0" y="187.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">D-TGA</text>
+<text x="745.0" y="206.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">(심실중격이 온전)</text>
+<path d="M745 224 L745 244" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="610" y="246" width="270" height="84" rx="8" fill="#fff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="745.0" y="274.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">닫히면</text>
+<text x="745.0" y="293.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">두 피가 섞이지 않는다</text>
+<text x="745.0" y="312.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">심한 청색증</text>
+<path d="M745 330 L745 392" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#m6b3fa0)"/>
+<rect x="610" y="454" width="270" height="62" rx="8" fill="#fff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="745.0" y="480.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">PGE1의 효과 판정</text>
+<text x="745.0" y="499.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">SpO2, PaO2</text>
+<rect x="610" y="528" width="270" height="58" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="745.0" y="552.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">부족하면</text>
+<text x="745.0" y="571.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">풍선 심방중격절개술</text>
+<rect x="20" y="394" width="860" height="46" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="450.0" y="422.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">의심되면 확진을 기다리지 않고 PGE1을 시작한다 (무호흡 대비)</text>
+</svg>

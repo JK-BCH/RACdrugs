@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>재태주수에 따른 분류</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="480" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#444444">재태주수에 따른 분류</text>
+<rect x="40.0" y="60" width="531.8181818181818" height="38" fill="#ffffff" stroke="#b3261e" stroke-width="2"/>
+<text x="305.9090909090909" y="84.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b3261e">미숙아 (37주 미만)</text>
+<rect x="571.8181818181818" y="60" width="248.18181818181824" height="38" fill="#ffffff" stroke="#0f5f5c" stroke-width="2"/>
+<text x="695.9090909090909" y="84.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5f5c">만삭과 과숙</text>
+<rect x="40.0" y="110" width="212.72727272727272" height="60" fill="#fbeae8" stroke="#b3261e" stroke-width="2"/>
+<text x="146.36363636363637" y="135.0" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e">극미숙</text>
+<text x="146.36363636363637" y="155.0" text-anchor="middle" font-size="13" font-weight="400" fill="#b3261e">28주 미만</text>
+<rect x="252.72727272727272" y="110" width="141.81818181818178" height="60" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<text x="323.6363636363636" y="135.0" text-anchor="middle" font-size="14" font-weight="700" fill="#8a6d00">매우 이른 미숙</text>
+<text x="323.6363636363636" y="155.0" text-anchor="middle" font-size="13" font-weight="400" fill="#8a6d00">28–31주</text>
+<rect x="394.5454545454545" y="110" width="177.27272727272725" height="60" fill="#e8eefb" stroke="#1f4e9c" stroke-width="2"/>
+<text x="483.18181818181813" y="135.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c">중등도·후기 미숙</text>
+<text x="483.18181818181813" y="155.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1f4e9c">32–36주</text>
+<rect x="571.8181818181818" y="110" width="70.90909090909099" height="60" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="2"/>
+<text x="607.2727272727273" y="135.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f5f5c">조기</text>
+<text x="607.2727272727273" y="155.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0f5f5c">37–38</text>
+<rect x="642.7272727272727" y="110" width="70.90909090909088" height="60" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="2"/>
+<text x="678.1818181818182" y="135.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f5f5c">완전</text>
+<text x="678.1818181818182" y="155.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0f5f5c">39–40</text>
+<rect x="713.6363636363636" y="110" width="35.45454545454538" height="60" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="2"/>
+<text x="731.3636363636363" y="135.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f5f5c">후기</text>
+<text x="731.3636363636363" y="155.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0f5f5c">41</text>
+<rect x="749.090909090909" y="110" width="70.90909090909099" height="60" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="2"/>
+<text x="784.5454545454545" y="135.0" text-anchor="middle" font-size="14" font-weight="700" fill="#6b3fa0">과숙</text>
+<text x="784.5454545454545" y="155.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6b3fa0">42–</text>
+<path d="M40.0 184 H820.0" stroke="#444444" stroke-width="2"/>
+<path d="M40.0 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="40.0" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">22</text>
+<path d="M110.9090909090909 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="110.9090909090909" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">24</text>
+<path d="M181.8181818181818 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="181.8181818181818" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">26</text>
+<path d="M252.72727272727272 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="252.72727272727272" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">28</text>
+<path d="M323.6363636363636 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="323.6363636363636" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">30</text>
+<path d="M394.5454545454545 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="394.5454545454545" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">32</text>
+<path d="M465.45454545454544 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="465.45454545454544" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">34</text>
+<path d="M571.8181818181818 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="571.8181818181818" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">37</text>
+<path d="M642.7272727272727 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="642.7272727272727" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">39</text>
+<path d="M713.6363636363636 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="713.6363636363636" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">41</text>
+<path d="M749.090909090909 184 v7" stroke="#444444" stroke-width="2"/>
+<text x="749.090909090909" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#444444">42</text>
+<text x="820.0" y="208" text-anchor="end" font-size="13" font-weight="400" fill="#444444">주</text>
+<path d="M465.45454545454544 222 H571.8181818181818" stroke="#1f4e9c" stroke-width="5"/>
+<text x="518.6363636363636" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c">후기 미숙아 34–36주</text>
+<text x="40" y="284" text-anchor="start" font-size="16" font-weight="700" fill="#444444">한 아기의 나이: 재태 26주 0일에 태어나 10주가 지났다</text>
+<rect x="40.0" y="300" width="141.8181818181818" height="34" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="2"/>
+<rect x="181.8181818181818" y="300" width="354.54545454545456" height="34" fill="#e8eefb" stroke="#1f4e9c" stroke-width="2"/>
+<rect x="536.3636363636364" y="300" width="141.81818181818176" height="34" fill="#ffffff" stroke="#444444" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="110.9090909090909" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#6b3fa0">재태주수 26주</text>
+<text x="359.09090909090907" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4e9c">출생 후 나이 10주</text>
+<text x="607.2727272727273" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">예정일까지 4주</text>
+<text x="181.8181818181818" y="354" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">출생</text>
+<text x="536.3636363636364" y="354" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">오늘</text>
+<text x="678.1818181818181" y="354" text-anchor="middle" font-size="14" font-weight="400" fill="#444444">예정일 40주</text>
+<rect x="40" y="376" width="380" height="76" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="230.0" y="401.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">월경후 주수(PMA) = 26 + 10 = 36주</text>
+<text x="230.0" y="419.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">입원 중에 쓴다</text>
+<text x="230.0" y="437.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">BPD를 판정하는 시점이다</text>
+<rect x="440" y="376" width="380" height="76" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="630.0" y="401.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">교정연령 = 출생 후 나이 − (40 − 재태주수)</text>
+<text x="630.0" y="419.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">예정일이 지난 뒤 발달과 성장에 쓴다</text>
+<text x="630.0" y="437.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">예방접종은 출생 후 나이를 따른다</text>
+</svg>

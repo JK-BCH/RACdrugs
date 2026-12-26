@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>무호흡이 있는 미숙아에게 접근하는 순서</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="640" fill="#fff"/>
+<rect x="300" y="15" width="260" height="54" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="37.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">무호흡</text>
+<text x="430.0" y="56.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">자세 교정·자극, 필요하면 양압환기</text>
+<rect x="300" y="105" width="260" height="54" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="430.0" y="127.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">미숙 탓으로 돌리기 전에</text>
+<text x="430.0" y="146.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">이차 원인을 찾는다</text>
+<rect x="20" y="90" width="220" height="84" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="130.0" y="118.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">의심 단서</text>
+<text x="130.0" y="137.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">첫날 또는 14일 이후 시작</text>
+<text x="130.0" y="156.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">갑자기 늘었다, 아파 보인다</text>
+<rect x="620" y="90" width="220" height="84" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="730.0" y="118.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">찾을 것</text>
+<text x="730.0" y="137.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">감염·NEC, IVH·경련, 혈당</text>
+<text x="730.0" y="156.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">빈혈, PDA, 체온, 약물</text>
+<rect x="620" y="215" width="220" height="54" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="730.0" y="237.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">원인이 있으면</text>
+<text x="730.0" y="256.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">그 원인을 치료한다</text>
+<rect x="300" y="205" width="260" height="74" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="228.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">미숙아 무호흡(AOP)</text>
+<text x="430.0" y="247.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">반복되거나</text>
+<text x="430.0" y="266.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">서맥·저산소가 함께 오면 치료</text>
+<rect x="90" y="325" width="320" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="250.0" y="348.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">caffeine citrate</text>
+<text x="250.0" y="367.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">부하 20 mg/kg</text>
+<text x="250.0" y="386.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">유지 5–10 mg/kg/일</text>
+<rect x="450" y="325" width="320" height="74" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="610.0" y="348.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">CPAP 등 비침습 보조</text>
+<text x="610.0" y="367.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">상기도를 열고 FRC를 높인다</text>
+<text x="610.0" y="386.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">장치와 설정은 A20</text>
+<rect x="130" y="445" width="600" height="54" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="430.0" y="467.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">중단 시도 (AAP 2016)</text>
+<text x="430.0" y="486.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">양압 없이 5–7일 무호흡 없음, 또는 교정 33–34주 가운데 먼저 오는 때</text>
+<rect x="130" y="545" width="600" height="74" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="568.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">퇴원 전 관찰</text>
+<text x="430.0" y="587.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">흔히 5–7일. 재태 30주 이하이거나 늦게까지 무호흡이 있으면 더 길게</text>
+<text x="430.0" y="606.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">caffeine은 끊은 뒤에도 5–10일 남는다</text>
+<path d="M430 69 L430 105" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M240 132 L300 132" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M560 132 L620 132" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M730 174 L730 215" fill="none" stroke="#b3261e" stroke-width="3" marker-end="url(#mb3261e)"/>
+<path d="M430 159 L430 205" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M380 279 L270 325" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M480 279 L590 325" fill="none" stroke="#0f5f5c" stroke-width="3" marker-end="url(#m0f5f5c)"/>
+<path d="M270 399 L270 445" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M590 399 L590 445" fill="none" stroke="#6b3fa0" stroke-width="3" marker-end="url(#m6b3fa0)"/>
+<path d="M430 499 L430 545" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#m1f4e9c)"/>
+</svg>

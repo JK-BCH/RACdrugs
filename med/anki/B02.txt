@@ -1,0 +1,20 @@
+폐포 모세혈관을 이루는 두 내피세포와 주된 일은?;aCap(aerocyte)은 가스교환 면을 만든다. gCap은 혈관긴장을 조절하고 새 내피를 공급한다.;B02 Recall
+폐포벽의 얇은 부위와 두꺼운 부위에는 각각 어떤 모세혈관 세포가 있나?;얇은 부위는 모두 aCap이다. gCap은 간질세포와 닿는 두꺼운 부위에 있다(마우스).;B02 Recall
+aCap과 gCap의 수와 면적은 어떻게 다른가?;aCap은 수가 gCap의 4분의 1쯤이지만 하나의 면적이 4–5배다. 모세혈관 면적은 절반쯤씩 맡는다.;B02 Recall
+Cap1과 Cap2는 각각 어느 세포인가?;Cap1은 gCap, Cap2는 aCap(aerocyte)이다.;B02 Recall
+사람 폐 조직에서 CA4 양성 내피를 aerocyte라고 불러도 되나?;안 된다. 사람에서는 CA4가 두 모세혈관 세포에 모두 나온다. EDNRB를 함께 본다. Car4가 aCap을 가리키는 것은 마우스다.;B02 Application
+aCap과 gCap이 주고받는 신호 두 쌍씩을 말하라.;aCap의 Apln·Kitl이 gCap의 Aplnr·Kit로, gCap의 Vegfa·Edn1이 aCap의 Kdr·Ednrb로 짝지어진다.;B02 Recall
+사람 폐에서 vWF 염색으로 센 혈관 수는 무엇을 놓치나?;aCap을 놓친다. 사람 aCap은 vWF를 내지 않는다. 전체는 PECAM-1이나 ERG로 본다.;B02 Application
+사람 폐 정맥 내피에서 COL15A1은 무엇을 가르나?;음성은 폐 실질의 폐정맥, 양성은 기관지 혈관과 장측흉막의 전신 정맥이다. 둘 다 ACKR1을 낸다.;B02 Recall
+마우스 상피에서 Vegfa를 없애면 모세혈관은 어떻게 되나?;Car4+ EC(aCap)만 완전히 사라지고 gCap과 큰 혈관은 남는다. 폐포 공간이 넓어진다.;B02 Recall
+마우스 AT1이 출생 직전에 늘려 aCap을 정하는 VEGF 형태는?;VEGFA188이다. 배아 폐 조각에서 188은 aCap을 늘렸고 164는 그러지 못했다.;B02 Recall
+ACDMPV와 관련된 내피 전사인자와 유전 변화는?;FOXF1이다. 한쪽 유전자의 변이나 앞쪽 enhancer 결실이 원인이다.;B02 Recall
+elastase 손상 뒤 마우스 폐 모세혈관을 다시 만드는 주된 세포와 근거는?;gCap이다. 3일째 EdU 양성이 gCap 17%, aCap 0.2%였고 일부 gCap이 aCap이 되었다.;B02 Recall
+새 모세혈관 세포가 gCap 표지로 추적되지 않았다. 다른 근원 후보는?;정맥 내피다. 인플루엔자와 고산소 손상 뒤 정맥 EC가 분열해 gCap과 aCap이 되었다(성체 마우스).;B02 Application
+고친 Starling 원리에서 단백을 거르는 층은 어디인가?;내피 안쪽의 glycocalyx다. 대부분의 조직에서 정상상태에는 조금씩 여과되고 림프가 되돌린다.;B02 Recall
+VEGF가 내피 사이를 여는 순서는?;VEGFR2, Src, Vav2, Rac, PAK을 거쳐 VE-cadherin이 인산화되고 세포 안으로 들어간다.;B02 Recall
+폐포 부종은 없고 폐 간질 두꺼운 부위에만 물이 찼다. 가스교환이 아직 유지되는 까닭은?;얇은 부위에서는 aCap과 AT1이 기저막 하나만 사이에 두고 붙어 있고, 초기에는 이곳에 물이 차지 않기 때문이다.;B02 Application
+신생 고산소 치료에 VEGF만 줄 때의 문제와 보완책은?;혈관이 샌다. 신생쥐에서 Ang-1을 함께 넣으면 누출이 줄었다.;B02 Application
+새 중격이 솟는 데 모세혈관 두 겹이 필요하다고 보는 까닭은?;한 겹이 접혀 올라가 새 중격의 모세혈관이 되기 때문이다. 신생쥐에서 dexamethasone으로 일찍 합쳐지게 하면 폐포화가 나빠졌다.;B02 Analysis
+고산소 마우스에서 Car4-high EC 비율이 늘었다. aCap이 보호되었다고 결론 내릴 수 있나?;없다. 원래 aCap이 죽고 gCap에서 온 새 aCap이 채웠을 수 있다. 계통추적과 절대 수가 필요하다.;B02 Analysis
+전신 p53 결손과 내피 특이 p53 결손의 결과가 반대였다. 무엇을 뜻하나?;p53의 역할이 세포에 따라 다르다는 뜻이다. 고산소에서 전신 결손은 혈관을 더 나쁘게, 내피 결손은 좋게 했다.;B02 Analysis

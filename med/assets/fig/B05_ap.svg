@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>심실근 활동전위의 다섯 단계와 주된 이온 전류 모식도</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="520" fill="#fff"/>
+<text x="30" y="34" text-anchor="start" font-size="16" font-weight="700" fill="#444444">심실근 활동전위 (모식도, 시간축은 실제 비율이 아니다)</text>
+<path d="M90 60 L90 400 L820 400" fill="none" stroke="#444444" stroke-width="1.6"/>
+<text x="80" y="354" text-anchor="end" font-size="14" font-weight="400" fill="#444444">−85</text>
+<text x="80" y="164" text-anchor="end" font-size="14" font-weight="400" fill="#444444">0</text>
+<text x="24" y="60" text-anchor="start" font-size="14" font-weight="400" fill="#444444">막전위</text>
+<text x="24" y="78" text-anchor="start" font-size="13" font-weight="400" fill="#444444">(mV)</text>
+<text x="815" y="422" text-anchor="end" font-size="14" font-weight="400" fill="#444444">시간</text>
+<path d="M90 160 L810 160" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="5 5"/>
+<path d="M100 350 L200 350 L212 90 C218 118 224 132 236 136 C300 122 400 134 450 168 C500 205 520 330 580 350 L800 350" fill="none" stroke="#6b3fa0" stroke-width="4"/>
+<text x="190" y="230" text-anchor="middle" font-size="20" font-weight="700" fill="#6b3fa0">0</text>
+<text x="232" y="108" text-anchor="middle" font-size="20" font-weight="700" fill="#6b3fa0">1</text>
+<text x="440" y="124" text-anchor="middle" font-size="20" font-weight="700" fill="#6b3fa0">2</text>
+<text x="530" y="240" text-anchor="middle" font-size="20" font-weight="700" fill="#6b3fa0">3</text>
+<text x="690" y="340" text-anchor="middle" font-size="20" font-weight="700" fill="#6b3fa0">4</text>
+<text x="145" y="340" text-anchor="middle" font-size="20" font-weight="700" fill="#6b3fa0">4</text>
+<rect x="236" y="190" width="170" height="50" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="321.0" y="210.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">0: Na⁺ 유입</text>
+<text x="321.0" y="229.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Nav1.5</text>
+<rect x="320" y="48" width="230" height="50" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="435.0" y="68.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">2: Ca²⁺ 유입 ↔ K⁺ 유출</text>
+<text x="435.0" y="87.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Cav1.2</text>
+<rect x="100" y="48" width="100" height="50" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="150.0" y="68.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1: K⁺ 유출</text>
+<text x="150.0" y="87.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">Ito</text>
+<rect x="570" y="200" width="180" height="50" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="660.0" y="220.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">3: K⁺ 유출</text>
+<text x="660.0" y="239.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">IKr, IKs, IK1</text>
+<rect x="610" y="270" width="180" height="50" rx="8" fill="#f4f6f8" stroke="#444444" stroke-width="1.6"/>
+<text x="700.0" y="290.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">4: 안정기</text>
+<text x="700.0" y="309.9" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">IK1이 유지</text>
+<rect x="205" y="440" width="290" height="16" fill="#fbeae8" stroke="#b3261e"/>
+<text x="350" y="476" text-anchor="middle" font-size="14" font-weight="400" fill="#b3261e">불응기: 새 자극에 반응하지 않는다</text>
+</svg>

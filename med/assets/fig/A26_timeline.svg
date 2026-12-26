@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img"><title>재태 23주 5일에 태어난 가상의 아기의 분만 전부터 2세까지의 시간표와 할 일</title><defs><marker id="mb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker><marker id="m6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker><marker id="m444444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444444"/></marker><marker id="m0f5f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5f5c"/></marker></defs><rect width="860" height="560" fill="#fff"/>
+<text x="430" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#444444">재태 23주 5일에 태어난 가상의 아기: 때와 할 일</text>
+<rect x="20" y="50" width="260" height="200" rx="8" fill="#f1ebf8" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="150.0" y="117.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">분만 전</text>
+<text x="150.0" y="136.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">상담: 분모를 밝힌 숫자</text>
+<text x="150.0" y="155.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">산전 스테로이드</text>
+<text x="150.0" y="174.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">상급 병원으로 이송</text>
+<text x="150.0" y="193.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">2.0 mm 기관내관 준비</text>
+<rect x="300" y="50" width="260" height="200" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="430.0" y="117.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">첫 1시간</text>
+<text x="430.0" y="136.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">탯줄 60초 이상 지연</text>
+<text x="430.0" y="155.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">36.5–37.5 °C</text>
+<text x="430.0" y="174.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">CPAP, 필요하면 surfactant</text>
+<text x="430.0" y="193.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">카테터, 포도당, 배양</text>
+<rect x="580" y="50" width="260" height="200" rx="8" fill="#fbeae8" stroke="#b3261e" stroke-width="1.6"/>
+<text x="710.0" y="117.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">첫 72시간</text>
+<text x="710.0" y="136.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">습도, 나트륨, 혈당</text>
+<text x="710.0" y="155.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PaCO2와 혈압의 급변 피하기</text>
+<text x="710.0" y="174.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">머리 정중앙, 30도 올리기</text>
+<text x="710.0" y="193.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">두부 초음파 예약</text>
+<rect x="580" y="310" width="260" height="200" rx="8" fill="#fff8e1" stroke="#8a6d00" stroke-width="1.6"/>
+<text x="710.0" y="377.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">1–4주 (PMA 24–27주)</text>
+<text x="710.0" y="396.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PDA, 늦은 감염, NEC</text>
+<text x="710.0" y="415.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">무호흡, 빈혈, 수유 늘리기</text>
+<text x="710.0" y="434.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">발관 시도</text>
+<text x="710.0" y="453.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">뼈 검사 시작</text>
+<rect x="300" y="310" width="260" height="200" rx="8" fill="#e8eefb" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="430.0" y="377.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">4주–PMA 36주</text>
+<text x="430.0" y="396.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">생후 8주: 첫 ROP 검사</text>
+<text x="430.0" y="415.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">4–6주: 두 번째 초음파</text>
+<text x="430.0" y="434.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">생후 2개월: 예방접종</text>
+<text x="430.0" y="453.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">PMA 36주: BPD 등급</text>
+<rect x="20" y="310" width="260" height="200" rx="8" fill="#e6f4f2" stroke="#0f5f5c" stroke-width="1.6"/>
+<text x="150.0" y="377.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">퇴원과 그 뒤</text>
+<text x="150.0" y="396.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">caffeine 중단 뒤 5–7일</text>
+<text x="150.0" y="415.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">RSV 항체, 안전한 잠</text>
+<text x="150.0" y="434.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">안과, 청력, 발달 추적</text>
+<text x="150.0" y="453.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1a1a1a">교정 2세: 발달 평가</text>
+<path d="M280 150 L298 150" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M560 150 L578 150" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M710 250 L710 308" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M580 410 L562 410" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<path d="M300 410 L282 410" fill="none" stroke="#444444" stroke-width="3" marker-end="url(#m444444)"/>
+<text x="430" y="540" text-anchor="middle" font-size="15" font-weight="400" fill="#444444">PMA: 월경후주수. 생후 12주 무렵이 PMA 36주다.</text>
+</svg>
