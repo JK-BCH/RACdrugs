@@ -1,0 +1,20 @@
+vasculogenesis와 angiogenesis의 차이는?;앞은 endothelial progenitor cell(내피 전구세포)가 그 자리에서 모여 새 혈관을 만든다. 뒤는 있던 혈관에서 가지가 난다.;B07 Recall
+lung peripheral blood vessel(폐 말초 혈관)의 기원에 대해 deMello와 Parera의 결론은 어떻게 다른가?;deMello는 말초를 vasculogenesis로 보았다. Parera는 처음부터 이어진 혈관에서 늘어나는 distal angiogenesis를 제안했다.;B07 Analysis
+VEGFR1과 VEGFR2 중 affinity(친화도)가 높은 것과 주된 신호를 내는 것은?;친화도는 VEGFR1이 높고 주된 신호는 VEGFR2가 낸다.;B07 Recall
+VEGF-A 121, 165, 189 아형은 기질에 붙는 정도가 어떻게 다른가?;121은 멀리 퍼진다. 165는 일부만 붙고 가장 흔하다. 189는 단단히 붙어 가까이에 남는다.;B07 Recall
+VEGF 유전자 한 벌만 없어도 mouse embryo(마우스 배아)가 죽는다. 무엇을 뜻하나?;VEGF는 양이 정확해야 한다. 절반으로는 혈관 발생이 버티지 못한다.;B07 Analysis
+sFlt-1은 무엇이고 어떤 임신에서 오르나?;분비되는 VEGFR1이다. VEGF를 붙잡아 막는다. preeclampsia(전자간증)에서 높다.;B07 Recall
+tip 세포와 stalk 세포는 VEGF의 무엇에 각각 반응하나?;tip은 기울기를 따라 이동하고 stalk은 농도에 따라 증식한다. 둘 다 VEGFR2를 거친다.;B07 Recall
+Dll4-Notch 신호를 막으면 tip 세포 수는?;지나치게 는다. Notch는 가지를 제한하는 신호다.;B07 Application
+jagged1 peptide(펩타이드)는 tip 세포를 줄였는데 endothelium(내피)의 Jagged1은 가지를 늘렸다. 어떻게 읽나?;펩타이드는 Notch를 켰고 cell membrane(세포막)의 Jagged1은 Dll4의 작용을 방해했다. 둘을 같은 것으로 읽지 않는다.;B07 Analysis
+Ang1과 Ang2는 Tie2에 각각 무엇을 하나?;Ang1은 켜서 endothelium(내피)를 안정시킨다. Ang2는 대개 막아 불안정하게 하며 상황에 따라 켜기도 한다.;B07 Recall
+endothelium(내피)가 pericyte(주피세포)를 부를 때 쓰는 신호와 그 수용체는?;PDGF-B와 PDGFRβ. PDGF-B가 없으면 미세동맥류가 생기고 터진다.;B07 Recall
+BMP9/10의 수용체 묶음과 세포 안 신호는?;ALK1, BMPR-II 또는 ActRIIA, endoglin. Smad1/5/8이 인산화된다.;B07 Recall
+Alk1 신호를 막은 neonatal mouse retina(신생 마우스 망막)에서 보이는 것은?;혈관이 지나치게 늘고 동정맥기형이 생긴다. HEY1과 HEY2가 덜 켜지기 때문이다.;B07 Application
+HHT의 clinical diagnosis(임상 진단) 네 항목과 필요한 개수는?;반복되는 코피, capillary dilation(모세혈관확장), 내장 AVM, 1촌 family history(가족력). 셋 이상이다.;B07 Recall
+pulmonary hypertension animal(폐고혈압 동물)에서 BMP9 자료가 갈리는 점은?;주었더니 좋아진 연구(Long 2015)와 막았더니 덜 나빠진 연구가 모두 있다.;B07 Analysis
+neonatal(신생) 쥐에게 SU5416을 한 번 준 뒤 3주에 본 변화는?;arterial density(동맥 밀도)가 82%, 폐포 수가 45% 줄고 우심실이 커졌다.;B07 Application
+hyperoxic neonatal(고산소 신생) 쥐에 VEGF만 넣었을 때의 문제와 해결은?;새 혈관이 샜다. Ang1을 함께 넣으면 덜 샜다.;B07 Application
+ROP 1단계와 2단계에서 VEGF는?;1단계에서는 줄어 성장이 멈춘다. 2단계에서는 hypoxia(저산소)로 올라 새는 혈관이 증식한다.;B07 Recall
+항VEGF 치료 뒤 pulmonary hypertension(폐고혈압) 약 사용의 adjustment(보정) OR 1.62(0.90–2.89)를 어떻게 읽나?;위험이 있다고도 없다고도 할 수 없다. retrospective data(후향 자료)이고 confidence interval(신뢰구간)이 1을 포함하며 넓다.;B07 Analysis
+rhIGF-1/IGFBP-3 2상에서 중증 BPD가 적었던 결과를 조심해서 읽는 이유는?;2차 결과이고 사망한 아기를 뺀 분석이다. primary outcome(1차 결과)인 ROP는 줄지 않았다.;B07 Analysis

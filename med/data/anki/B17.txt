@@ -1,0 +1,20 @@
+arrhythmia(부정맥)의 세 기전은?;automaticity(자동능) 이상, triggered activity(촉발활동), reentry(재입)이다.;B17 Recall
+이른 afterdepolarization(후탈분극)과 늦은 후탈분극은 언제 생기나?;이른 쪽은 repolarization(재분극)이 끝나기 전(QT 연장), 늦은 쪽은 재분극이 끝난 뒤(칼슘 과부하)에 생긴다.;B17 Recall
+reentry(재입)에서 파장(λ)을 구하는 식은?;conduction velocity(전도 속도) × 유효 refractory period(불응기)다. 파장이 짧을수록 좁은 곳에서도 회로가 돈다.;B17 Recall
+conduction velocity(전도 속도)가 50 cm/s에서 25 cm/s로 떨어지고 refractory period(불응기)는 0.2초 그대로다. 파장은?;10 cm에서 5 cm로 준다. conduction(전도)가 느려지면 reentry(재입)이 쉬워진다.;B17 Application
+맥이 있는 tachycardia(빈맥)에서 환자 상태를 본 다음 electrocardiogram(심전도)에 던지는 두 질문은?;QRS가 좁은가, 규칙적인가. shock(쇼크)나 decline in consciousness(의식 저하)가 있으면 이름보다 동기화 cardioversion(심율동전환)이 먼저다.;B17 Recall
+myocardial infarction(심근경색)을 앓은 성인의 규칙적인 넓은 QRS tachycardia(빈맥)은 무엇으로 보고 대처하나?;ventricular tachycardia(심실빈맥)으로 본다. SVT로 잘못 보고 verapamil을 주면 혈압이 무너질 수 있다.;B17 Application
+AVNRT와 AVRT의 회로는 어떻게 다른가?;AVNRT는 atrioventricular node(방실결절) 안팎의 빠른길과 느린길이, AVRT는 방실결절과 부회로가 회로를 만든다.;B17 Recall
+변형 Valsalva는 어떻게 하고 결과는?;40 mmHg로 15초 힘을 준 뒤 바로 눕혀 다리를 든다. 1분 뒤 sinus rhythm(동리듬)이 43%로 보통 방법 17%보다 높았다.;B17 Recall
+WPW에서 atrial fibrillation(심방세동)이 겹치면 왜 위험한가?;부회로에는 atrioventricular node(방실결절) 같은 지연이 없어 심실이 지나치게 빨리 뛰고 ventricular fibrillation(심실세동)이 될 수 있다. 부회로의 refractory period(불응기)가 짧을수록 위험하다.;B17 Analysis
+SVT가 온 infant(영아)에게 정맥 verapamil을 피하는 이유는?;신생아 5명 모두 심한 hypotension(저혈압)이 왔고 2명이 숨졌다. infant myocardium(영아 심근)은 바깥에서 들어오는 칼슘에 더 기댄다.;B17 Application
+paroxysmal(발작성) AF의 trigger(방아쇠)는 어디에 많은가?;pulmonary vein(폐정맥)이다. 45명에서 찾은 focus(병소) 69개 중 65개(94%)가 폐정맥 안에 있었다.;B17 Recall
+발작이 드문 AF 환자의 anticoagulation(항응고)는 무엇으로 정하나?;paroxysmal(발작성)인지 지속성인지가 아니라 risk of thrombus(혈전 위험)으로 정한다. 미국 2023은 남 2점, 여 3점 이상, 유럽 2024는 성별을 뺀 점수로 2점 이상에서 권한다.;B17 Application
+AFFIRM과 EAST-AFNET 4의 결과가 달라 보이는 까닭은?;물음이 다르다. EAST는 진단 1년 안의 이른 환자에게 리듬 조절을 했고 ablation(절제술)도 썼다. AFFIRM은 5년 사망에 유의한 차이가 없었다.;B17 Analysis
+오래된 infarct scar(경색 흉터)는 어떤 ventricular tachycardia(심실빈맥)을 어떻게 만드나?;단형 심실빈맥이다. 살아남은 myocardium(심근) 가닥이 느린 길을 만들어 reentry(재입)이 돈다.;B17 Recall
+CAST가 가르쳐 준 것은?;premature beat(조기박동)을 잘 눌러도 arrhythmia death(부정맥 사망)·cardiac arrest(심정지)는 약군 4.5%, placebo group(위약군) 1.2%로 늘었다. surrogate endpoint(대리지표)가 좋아져도 환자는 나빠질 수 있다.;B17 Analysis
+LQT1, LQT2, LQT3의 대표 trigger(방아쇠)는?;LQT1은 운동과 수영, LQT2는 갑작스러운 소리와 휴식, LQT3은 휴식과 수면이다.;B17 Recall
+LQTS에서 고르는 beta blocker(베타차단제)와 피하는 베타차단제는?;Propranolol이나 nadolol을 고른다. Metoprolol은 쓰지 말라고 한다.;B17 Recall
+구조가 정상인 태아의 complete atrioventricular block(완전방실차단)에서 산모에게 확인할 antibody(항체)는?;Anti-Ro/SSA와 anti-La/SSB다. 산모는 증상이 없을 수도 있다. registry data(등록 자료)에서 발견 시기의 가운데값은 임신 23주였다.;B17 Application
+Vaughan Williams 네 부류의 target(표적)은?;I은 sodium channel(나트륨 통로), II는 베타 수용체, III은 potassium channel(칼륨 통로), IV는 L형 calcium channel(칼슘 통로)다.;B17 Recall
+AF에서 SPP1 양성 macrophage(대식세포)가 원인 쪽에 있다고 볼 근거와 한계는?;마우스에서 bone marrow cell(골수세포)의 Spp1을 없애면 AF 유발이 줄었다. 이미 생긴 병에 CCR2 antagonist(길항제)를 쓴 실험의 감소는 유의하지 않았다.;B17 Analysis

@@ -1,0 +1,20 @@
+mouse lung mesenchymal cell(마우스 폐 중간엽 세포)를 나누는 세 축은?;혈관 축(혈관평활근세포, 주피세포), epithelium(상피) 축(기도평활근세포, 관 근섬유모세포, 폐포 근섬유모세포), interstitium(간질) 축(다발 섬유모세포, 폐포 섬유모세포);B03 Recall
+관 myofibroblast, DMF(근섬유모세포)와 alveolar myofibroblast, AMF(폐포 근섬유모세포)를 구별하는 표지와 운명은?;DMF는 HHIP와 CDH4를 켜고 계속 남는다. AMF는 PDGFRA가 높고 alveolarization(폐포화) 뒤 apoptosis(세포자멸사)로 사라진다;B03 Recall
+α-SMA staining(염색) 하나로 myofibroblast(근섬유모세포)를 셌다. 무엇이 문제인가?;smooth muscle(평활근)과 일부 pericyte(주피세포)도 α-SMA 양성이다. 정상 성인의 alveolar interstitial contractile cell(폐포 간질 수축성 세포)는 음성이었다. 위치와 PDGFRA 같은 표지를 함께 본다;B03 Application
+PDGF-A가 없는 마우스의 폐에서 빠지는 것은?;PDGFRα 양성 progenitor cell(전구세포)가 폐포 쪽에 없고 myofibroblast(근섬유모세포)와 elastin이 빠져 septum(중격)이 생기지 않는다;B03 Recall
+MLCK 억제와 IGF-1 receptor deficient experiment(수용체 결손 실험)이 함께 말하는 것은?;myofibroblast(근섬유모세포)는 수축해야 septum(중격)을 만든다. 두 실험 모두 YAP이 줄었고, IGF-1 receptor defect(수용체 결손)은 세포 수가 줄지 않아도 폐포가 단순해졌다;B03 Analysis
+mouse alveolar myofibroblast(마우스 폐포 근섬유모세포)의 시간표는?;P7 무렵 가장 많고 P10–15에 apoptosis(세포자멸사)가 늘며 P30에는 거의 없다;B03 Recall
+apoptosis(세포자멸사)를 막아 AMF가 남으면 곧 fibrosis(섬유화)가 되는가?;아니다. Snitow 2026에서 남은 세포는 Acta2를 잃었고 septum(중격)이 두꺼워지지 않았다. Gacha-Garay 2026에서는 asthma(천식) 자극 뒤 contractile protein(수축 단백)을 다시 켰다;B03 Analysis
+elastic fiber(탄성섬유) 조립의 순서는?;Tropoelastin 분비, fibrillin microfilament(미세섬유) 틀, fibulin-4와 fibulin-5의 연결, LOX와 LOXL1의 cross-linking(교차결합), 녹지 않는 fiber(섬유);B03 Recall
+Tropoelastin은 많은데 elastic fiber(탄성섬유)가 적다. 어느 단계를 의심하는가?;조립과 cross-linking(교차결합) 단계다. LOXL1 deficient mouse(결손 마우스)는 tropoelastin이 쌓이고 공기 공간이 넓어졌다;B03 Application
+cross-section(단면)에서 septum(중격) 끝에 보이는 elastin 점의 3차원 모습은?;폐포 입구를 두르는 고리의 단면이다;B03 Recall
+성인에서 부서진 폐 elastin이 잘 회복되지 않는 까닭은?;만드는 때가 발달기에 몰려 있고 교체가 매우 느리다. 사람 폐 elastin의 평균 체류 시간은 74년으로 계산되었다;B03 Application
+TGF-β가 기질에 저장되고 켜지는 순서는?;LAP에 싸여 나와 LTBP가 기질에 붙이고, integrin이 LAP를 당기면 활성형이 나온다;B03 Recall
+TGF-β 신호가 너무 적을 때와 너무 많을 때 neonatal lung(신생 폐)는?;Smad3 defect(결손)은 alveolarization(폐포화)가 늦고 뒤에 emphysema(폐기종)이 생긴다. 활성 TGF-β1 overexpression(과발현)은 fibrosis(섬유화)와 넓은 공간을 만든다;B03 Analysis
+Bleomycin mouse lung(마우스 폐)의 단단함은 얼마나 변했고 fibroblast(섬유모세포)는 어떻게 반응했는가?;median(중앙값)이 정상의 6배였다. 단단한 기질에서 섬유모세포는 더 증식하고 기질을 더 만들었다;B03 Recall
+lung pericyte(폐 주피세포)가 내는 신호 세 가지와 받는 세포는?;HGF는 epithelium(상피)의 c-Met, angiopoietin-1은 endothelium(내피)의 Tie2, BDNF는 내피의 TrkB가 받는다;B03 Recall
+pericyte(주피세포)의 수는 정상인데 폐포가 단순하다. 가능한 설명은?;신호가 줄었을 수 있다. 주피세포 YAP/TAZ defect(결손)에서 수는 정상이었지만 HGF와 angiopoietin-1이 줄었다;B03 Application
+pericyte(주피세포)가 pulmonary fibrosis(폐섬유화)의 myofibroblast(근섬유모세포)가 되는지에 대한 자료는?;갈린다. Rock 2011은 α-SMA가 높은 세포가 되지 않는다고 했고 Hung 2013은 중요한 progenitor cell(전구세포)라고 했다. 표지한 계통이 다르다;B03 Analysis
+85% O2 neonatal mouse lung(신생 마우스 폐)에서 collagen(콜라겐)과 불용성 elastin의 변화는?;콜라겐은 63% 늘고 불용성 elastin은 35% 줄어 콜라겐/elastin 비가 3배가 되었다(Mižíková 2015);B03 Recall
+preterm birth(조산) 양을 3–4주 인공호흡하면 elastin은? 마우스 85% O2와 비교하면?;양에서는 elastin 축적이 늘었고 마우스에서는 줄었다. 종과 손상 방법과 시점이 다르므로 조건을 함께 적는다;B03 Application
+hyperoxic lung(고산소 폐)에서 TGF-β가 높다. 막으면 낫는다고 말할 수 있는가?;없다. 85% O2 연구는 antibody(항체)로 좋아졌고 75% O2 연구(Khan 2024)는 모든 용량에서 나빠졌다. 높다는 관찰은 원인을 증명하지 않는다;B03 Analysis

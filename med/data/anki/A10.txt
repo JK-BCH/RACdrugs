@@ -1,0 +1,20 @@
+heme에서 bilirubin이 만들어지는 두 효소 단계와 함께 나오는 기체는?;heme oxygenase가 heme을 biliverdin, CO, 철로 나누고 biliverdin reductase가 bilirubin을 만든다. 기체는 CO다.;A10 Recall
+hepatocyte(간세포)에서 bilirubin에 glucuronide를 붙이는 효소와 bile(담즙)으로 내보내는 운반체는?;UGT1A1, MRP2(ABCC2);A10 Recall
+신생아에게 indirect(간접형) bilirubin이 잘 오르는 이유 세 가지는?;생산이 많고(높은 혈색소, 짧은 적혈구 수명), UGT1A1 활성이 성인의 1% 미만이며, enterohepatic circulation(장간순환)이 많다.;A10 Recall
+생후 10시간 아기가 노랗다. 먼저 의심할 것과 할 일은?;hemolysis(용혈)을 의심하고 곧바로 TSB나 TcB를 잰다. 24시간 안의 jaundice(황달)은 physiologic jaundice(생리적 황달)로 넘기지 않는다.;A10 Application
+bilirubin 상승 속도로 hemolysis(용혈)을 의심하는 기준은?;첫 24시간에는 시간당 0.3 mg/dL 초과, 그 뒤에는 시간당 0.2 mg/dL 초과;A10 Recall
+hemolysis(용혈) 직후 잰 G6PD 활성이 정상이다. deficiency(결핍)을 배제할 수 있나?;없다. 용혈 중·직후나 exchange transfusion(교환수혈) 뒤에는 거짓 정상이 나온다. 강하게 의심되면 적어도 3개월 뒤에 다시 잰다.;A10 Application
+intake(섭취) 부족형 jaundice(황달)과 breast milk jaundice(모유황달)을 가르는 두 단서는?;시기와 체중이다. 섭취 부족형은 3–5일에 정점이고 체중이 빠진다. 모유황달은 그 뒤로 이어지고 체중이 잘 는다.;A10 Analysis
+acute bilirubin encephalopathy(급성 빌리루빈 뇌증)이 진행했음을 알리는 sign(징후)는?;과긴장, 몸을 뒤로 젖힘(retrocollis, opisthotonos), 고음 울음, 반복 apnea(무호흡);A10 Recall
+kernicterus 범주 질환의 네 가지 특징과 MRI에서 볼 곳은?;dystonia(근긴장이상)·무도무정위, 청각신경병증, 위쪽 주시 장애, 치아 법랑질 형성 이상. MRI에서는 globus pallidus(담창구)를 본다.;A10 Recall
+direct(직접형) bilirubin의 비정상 기준은?;직접형 1.0 mg/dL 초과(포합형 검사는 0.3 mg/dL 이상). 총 bilirubin의 20%를 넘어야 한다는 조건은 이제 쓰지 않는다.;A10 Recall
+생후 4주 breast milk(모유) 수유아가 잘 크는데 노랗다. breast milk jaundice(모유황달)이라고 말하기 전에 할 일은?;총·직접 bilirubin을 재고 stool(대변) 색을 본다. direct(직접형)이 높으면 biliary atresia(담도폐쇄)를 의심해 서둘러 의뢰한다.;A10 Application
+AAP 2022의 neurotoxicity risk factor(신경독성 위험인자)는?;38주 미만, albumin 3.0 g/dL 미만, alloimmune hemolysis(동종면역 용혈)·G6PD deficiency(결핍) 등 hemolysis(용혈), sepsis(패혈증), 지난 24시간의 뚜렷한 임상 불안정;A10 Recall
+cephalohematoma(두피혈종)은 AAP 2022에서 phototherapy threshold(광선치료 문턱)을 낮추나?;낮추지 않는다. hyperbilirubinemia(고빌리루빈혈증)이 생길 위험인자이지 neurotoxicity risk factor(신경독성 위험인자)가 아니다. 더 자주 잰다.;A10 Analysis
+phototherapy(광선치료) 여부를 정할 때 총 bilirubin에서 direct(직접형)을 빼나?;빼지 않는다. 총 bilirubin을 그대로 쓴다.;A10 Recall
+phototherapy(광선치료)를 멈출 수 있는 수치와 되오름 위험이 큰 아기는?;시작 때의 시간별 문턱보다 2 mg/dL 이상 낮아졌을 때. 38주 미만, 생후 48시간 전 시작, hemolysis(용혈)이면 되오름 위험이 크다.;A10 Application
+step-up therapy threshold(상향치료 문턱)은 어떻게 정하고 닿으면 무엇을 하나?;exchange transfusion threshold(교환수혈 문턱)에서 2 mg/dL을 뺀 값. neonatal intensive care unit(신생아중환자실)에서 강한 phototherapy(광선치료)와 intravenous fluid(정맥수액), emergency test(응급 검사)와 crossover trial(교차시험), 2시간 이내 간격의 TSB;A10 Application
+TSB가 exchange transfusion threshold(교환수혈 문턱)보다 낮은데 아기가 몸을 뒤로 젖히고 고음으로 운다. 할 일은?;긴급 exchange transfusion(교환수혈). 중간·진행 단계의 encephalopathy sign(뇌증 징후)가 있으면 수치와 관계없이 한다.;A10 Application
+NICHD phototherapy trial(광선치료 시험)(2008)의 primary outcome(1차 결과)는?;사망 또는 neurodevelopmental impairment(신경발달장애)가 적극적 군 52%, 보존적 군 55%로 유의한 차이가 없었다(RR 0.94, 0.87–1.02).;A10 Recall
+NICHD 시험에서 neurodevelopmental impairment(신경발달장애)가 줄었는데도 501–750 g 아기에게 조심스러운 이유는?;이 층의 사망이 39% 대 34%였다(RR 1.13, 0.96–1.34). 유의하지 않지만 해를 배제하지 못한다.;A10 Analysis
+NICHD 시험의 BPD 결과는 몇 차 결과이고 스웨덴 cohort(코호트)와 어떻게 다른가?;2차 결과다. 41% 대 48%로 적극적 군이 낮았다. 스웨덴 코호트에서는 26–31주 아기가 오래 쬘수록 심한 BPD가 많았다. observational study(관찰연구)라 혼란이 크다.;A10 Analysis

@@ -1,0 +1,20 @@
+태아의 주된 gas exchange(가스교환) 장소는? 언제부터?;placenta(태반). 임신 10주면 주된 가스교환 장소가 된다.;C08 Recall
+태아의 세 shunt(단락)과 각각 우회하는 장기는?;ductus venosus(정맥관)(간 우회), foramen ovale(난원공)(우심방 → 좌심방, 폐 우회), ductus arteriosus(동맥관)(폐동맥 → 하행대동맥, 폐 우회);C08 Recall
+태아의 두 심실은 직렬인가 병렬인가? 그래서 cardiac output(심박출량)을 어떻게 말하나?;병렬. 두 심실이 함께 aorta(대동맥)으로 보내므로 합산 심박출량으로 말한다(만삭 근처 평균 465 mL/min/kg).;C08 Recall
+태아에서 PVR은 높고 SVR은 낮다. SVR이 낮은 이유는?;저항이 낮은 placenta(태반)이 systemic circulation(체순환)에 나란히 붙어 있기 때문이다.;C08 Application
+placenta(태반)에서 온 산소 많은 피가 뇌에 닿는 길을 순서대로 말하면?;umbilical vein(제대정맥) → ductus venosus(정맥관) → inferior vena cava(하대정맥) → right atrium(우심방) → foramen ovale(난원공) → left atrium(좌심방) → 좌심실 → ascending aorta(상행대동맥) → 뇌;C08 Application
+umbilical vein(제대정맥) 피 중 ductus venosus(정맥관)으로 가는 비율은 사람에서 얼마인가?;18–20주 28–32%, 31주 18%. "절반 이상"은 animal experiment(동물 실험)에서 온 값이다.;C08 Recall
+태아에서 SaO2가 가장 높은 혈관과 그 값은?;umbilical vein(제대정맥), SaO2 70–80%(PO2 32–35 torr);C08 Recall
+좌심실(65%) 피가 우심실(55%) 피보다 산소가 많은 이유는?;ductus venosus(정맥관)을 지난 산소 많은 피가 foramen ovale(난원공)을 통해 left heart(좌심)으로 넘어가기 때문이다.;C08 Analysis
+만삭 근처 사람 태아의 pulmonary blood flow(폐혈류)는 합산 cardiac output(심박출량)의 몇 %인가?;실측 약 15–25%(MRI 16%, 도플러 30주 이후 25%). 개인차가 크다.;C08 Recall
+출생 때 첫 숨과 cord clamping(제대 결찰)은 각각 어느 저항을 바꾸나?;첫 숨은 PVR을 내리고, 제대 결찰은 placenta(태반)을 빼서 SVR을 올린다.;C08 Recall
+양 실험에서 산소를 올리지 않고 ventilation(환기)만 했을 때 PVR은? 산소를 더하면?;환기만으로 34%, 산소를 더하면 10%까지 떨어졌다. cord clamping(제대 결찰)은 더 보탠 것이 없었다.;C08 Analysis
+폐에 공기가 차기 전에 umbilical cord(제대)를 묶으면 좌심실에 무슨 일이 생기나?;umbilical vein(제대정맥) 환류가 끊기는데 pulmonary venous return(폐정맥 환류)는 아직 적다. preload(전부하)가 줄어 ventilation(환기)가 시작될 때까지 cardiac output(심박출량)이 떨어진다.;C08 Analysis
+fetal lung fluid absorption(폐액 흡수)에 쓰이는 epithelial channel(상피 통로)와 이 전환을 돕는 hormone(호르몬)은?;ENaC(나트륨 통로). cortisol(코르티솔), thyroid hormone(갑상선호르몬), β agonist(작용제)가 돕는다.;C08 Recall
+foramen ovale(난원공)이 기능적으로 닫히는 직접 원인은?;pulmonary venous return(폐정맥 환류)가 늘어 left atrial pressure(좌심방압)이 right atrial pressure(우심방압)보다 높아지고, valve(판막)이 눌린다.;C08 Recall
+산소가 오를 때 ductus arteriosus(동맥관)과 pulmonary artery(폐동맥)의 반응은?;동맥관은 수축하고 폐동맥은 이완한다.;C08 Recall
+건강한 term infant(만삭아)에서 ductus arteriosus(동맥관)과 ductus venosus(정맥관) 중 어느 쪽이 먼저 닫히나?;동맥관. 94%가 3일 전에 닫혔고, 정맥관은 76%가 7일 전에, 전원이 18일 전에 닫혔다.;C08 Recall
+ductus arteriosus(동맥관)을 열어 두는 약과 닫는 약은?;PGE1은 열어 두고, indomethacin은 prostaglandin 합성을 막아 닫는다.;C08 Application
+생후 5분과 10분의 목표 SpO2는(AHA/AAP 2025)?;5분 80–85%, 10분 85–95%. 오른손(preductal)에서 잰다.;C08 Recall
+출생 직후 SpO2를 오른손에서 재는 이유는?;오른팔 동맥은 ductus arteriosus(동맥관)보다 앞에서 갈라져 ductal right-to-left shunt(동맥관 우좌단락)의 영향을 받지 않는다. 다리는 첫 15분 동안 평균 8% 낮다.;C08 Application
+오른손 SpO2 95%, 발 82%다. 무엇을 의심하나?;ductus arteriosus(동맥관)을 통한 right-to-left shunt(우좌단락), 곧 pulmonary artery pressure(폐동맥압)이 aortic pressure(대동맥압)보다 높은 상태(PPHN 등)를 의심한다.;C08 Analysis

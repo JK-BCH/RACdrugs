@@ -1,0 +1,20 @@
+수정 후 주수와 gestational age(재태주수)의 차이는?;재태주수(월경후 주수)가 약 2주 크다. 발생학 책은 수정 후, nursery(신생아실)은 재태주수를 쓴다.;C07 Recall
+lung development(폐 발생)의 다섯 단계를 순서대로?;embryonic stage(배아기), pseudoglandular stage(거짓샘기), canalicular stage(세관기), saccular stage(낭포기), alveolar stage(폐포기). 서로 겹친다.;C07 Recall
+pseudoglandular stage(거짓샘기)에 만들어지는 것과 시기는?;기관지나무의 첫 약 20세대. 사람 5–17주. 아직 숨을 쉴 수 없다.;C07 Recall
+FGF10이 없는 마우스의 폐는?;기관은 생기지만 lung bud(폐싹)이 뻗지 못한다. mesenchyme(간엽)의 신호가 epithelium(상피)의 branching morphogenesis(가지치기)에 필요하다는 뜻이다.;C07 Analysis
+canalicular stage(세관기)에 일어나는 세 가지는?;첫 air-blood barrier(공기-혈액 장벽), AT1과 AT2의 differentiation(분화)(surfactant 시작), acinus(세엽)을 알아볼 수 있게 됨. 사람 16–26주.;C07 Recall
+saccular lung(낭포기 폐)의 벽이 gas exchange(가스교환)에 불리한 까닭은?;primary septum(일차 중격)이 두껍고 가운데 connective tissue(결합조직)을 사이에 두고 capillary network(모세혈관망)이 두 겹이다.;C07 Application
+alveolarization(폐포화)란?;이미 있는 공간의 벽에서 secondary septum(이차 중격)이 솟아 공간을 폐포로 나누는 과정. gas exchange surface(가스교환 표면)의 약 90%를 만든다.;C07 Recall
+secondary septum(이차 중격)이 솟는 자리에 먼저 깔리는 것과 이를 맡는 세포는?;elastic fiber(탄성섬유)와 collagen(콜라겐). smooth muscle progenitor cell(평활근 전구세포)(근섬유모세포)가 깐다.;C07 Recall
+microvascular maturation(미세혈관 성숙)이란?;septum(중격)이 얇아지고 두 겹의 capillary network(모세혈관망)이 한 겹으로 합쳐지는 과정. alveolarization(폐포화)와 거의 나란히 간다.;C07 Recall
+rat pup(새끼 쥐)의 angiogenesis(혈관신생)을 막았을 때 폐포는?;pulmonary artery density(폐동맥 밀도)와 함께 alveolarization(폐포화)도 줄었다(22%). 혈관이 자라야 폐포가 생긴다는 제안의 근거다.;C07 Analysis
+마우스와 쥐가 태어날 때의 폐 단계는?;saccular stage(낭포기). 사람은 만삭에 alveolar stage(폐포기) 초기다.;C07 Recall
+마우스에 P0–P4와 P4 뒤에 주는 hyperoxia(고산소)는 각각 어느 단계에 닿는가?;saccular stage(낭포기)와 alveolar stage(폐포기). 시작한 단계와 기간에 따라 해치는 과정이 다르다.;C07 Application
+fetal lung(태아 폐)를 늘려 자라게 하는 두 힘은? 부족하면?;fetal lung fluid(폐액)과 fetal breathing movements(태아 호흡운동). 부족하면 pulmonary hypoplasia(폐형성저하)가 온다. 예는 oligohydramnios(양수과소증)이다.;C07 Application
+cardiac development(심장 발생)의 큰 순서와 시기(수정 후)는?;곧은 heart tube(심장관) 4주 끝, 고리화 5주, 방 형성 6주, septum(중격)이 다 나누는 것은 7–8주.;C07 Recall
+첫째와 둘째 heart field(심장영역)은 각각 무엇이 되는가?;첫째는 주로 좌심실, 둘째는 우심실의 대부분과 outflow tract(유출로)의 거의 모두.;C07 Recall
+atrioventricular endocardial cushion(방실 심내막융기)가 붙지 않으면?;atrioventricular septal defect(방실중격결손). 융기는 방실관을 둘로 나누고 막성중격에도 재료를 준다.;C07 Application
+foramen ovale(난원공)은 출생 뒤 어떻게 닫히는가?;left atrial pressure(좌심방압)이 오르면 septum primum(일차중격)이 위쪽 주름(받침)에 눌려 닫힌다.;C07 Application
+outflow tract(유출로)를 나누는 데 필요한 바깥 세포와 나뉨이 없을 때의 병은?;neural crest cell(신경능선세포). 나뉨이 없으면 truncus arteriosus(총동맥간), 고르지 않으면 tetralogy of Fallot(활로 사징) 등.;C07 Analysis
+interventricular septum(심실중격)이 닫히는 때는?;수정 후 약 7주. 융기 조직이 마지막 틈을 막아 막성중격이 된다.;C07 Recall
+마우스에서 alveolar macrophage(폐포대식세포)가 자리 잡는 때와 hyperoxic study(고산소 연구)에서의 뜻은?;fetal monocyte(태아 단핵구)가 E16.5 무렵 들어와 출생 3일이면 폐포를 채운다. P0부터의 hyperoxia(고산소)와 겹치므로 손상과 발달 지연을 나눠 보아야 한다.;C07 Analysis

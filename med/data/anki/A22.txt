@@ -1,0 +1,20 @@
+neonatal hypotension(신생아 저혈압)을 정하는 세 기준은?;같은 주수의 평균 또는 5백분위수 미만, MBP 30 mmHg 미만, MBP가 gestational age(재태주수)보다 낮음. 표준 정의는 없다.;A22 Recall
+"MBP는 gestational age(재태주수) 이상" 규칙의 출처와 한계는?;BAPM 공동작업반의 consensus(합의)다. 첫날의 흔한 값과 비슷할 뿐, 그 위로 올리면 결과가 좋아진다는 증거는 없다.;A22 Recall
+생후 10일, 27주 아기의 MBP가 28이다. 주수 규칙만 보면 놓치는 것은?;23–26주 아기도 3일 뒤에는 90% 이상이 MBP 30을 넘는다. 규칙은 통과해도 그 나이에는 낮은 값이다.;A22 Analysis
+팔에 견주어 작은 cuff(커프)는 혈압을 어떻게 재나?;실제보다 높게 잰다. 커프 폭은 팔 둘레의 약 0.5배로 고른다.;A22 Recall
+첫날 MBP 30 미만은 낮은 SVC blood flow(혈류)를 얼마나 찾아내나?;sensitivity(민감도) 59%, specificity(특이도) 77%다. 혈압이 괜찮아도 혈류가 낮을 수 있다.;A22 Recall
+생후 8시간 아기의 소변이 적다. 이것만으로 shock(쇼크)라고 하나?;하지 않는다. 첫 24시간의 urine output(소변량)은 믿기 어렵다. CRT, lactate(젖산) 추세, echocardiography(심초음파)를 함께 본다.;A22 Application
+SafeBoosC-III의 결과는?;28주 미만 1,601명에서 뇌 NIRS로 이끈 치료는 사망 또는 severe brain injury(중증 뇌손상)을 줄이지 못했다(35.2% 대 34.0%).;A22 Recall
+shock(쇼크)를 원인으로 나누는 다섯 묶음은?;hypovolemia(저혈량), cardiogenic(심장성), distributive(분포성), obstructive(폐쇄성), ductal dependence(동맥관 의존).;A22 Recall
+PICC가 있는 아기가 갑자기 무너졌다. 떠올릴 obstructive(폐쇄성) 원인과 조치는?;cardiac tamponade(심장눌림증). 바로 echocardiography(심초음파)로 확인하고 심낭천자를 한다. tension pneumothorax(긴장성 기흉)도 함께 찾는다.;A22 Application
+systole(수축기)만 낮을 때와 diastole(이완기)만 낮을 때의 추정은?;수축기는 decline in left ventricular ejection(좌심실 박출 저하)로 inotrope(강심제), 이완기는 낮은 저항이나 volume depletion(용적 부족)으로 원인 correction(교정)과 vasoconstrictor(혈관수축제)를 생각한다.;A22 Analysis
+미숙아의 낮은 혈압에 용적을 반사적으로 주지 않는 이유는?;첫 주에 hypovolemia(저혈량)은 드물고, 예방적 용적은 사망을 줄이지 못했다(RR 1.11). 저혈량의 증거가 있을 때 10–20 mL/kg을 준다.;A22 Application
+Dopamine과 dobutamine 가운데 혈압을 더 올리는 약과 SVC blood flow(혈류)를 더 올린 약은?;혈압은 dopamine, 혈류는 dobutamine이다. 사망 또는 장애는 비슷했다.;A22 Analysis
+Epinephrine을 쓰는 중 lactate(젖산)이 오를 때의 두 해석은?;perfusion(관류) 악화, 또는 β2 효과로 생긴 젖산이다. CRT, urine output(소변량), echocardiography(심초음파)로 가른다.;A22 Analysis
+Norepinephrine의 starting dose(시작 용량)과 맞는 병태는?;0.01–0.04 µg/kg/min으로 시작한다. 저항이 낮은 septic shock(패혈성 쇼크)에 맞다.;A22 Recall
+미숙아에게 milrinone을 예방으로 준 시험의 결과는?;낮은 SVC blood flow(혈류)를 막지 못했다. 심박수가 오르고 ductal contraction(동맥관 수축)이 늦어졌다.;A22 Recall
+Vasopressin 0.03 U/kg/h는 분당 얼마인가?;0.0005 U/kg/min이다. 60으로 나눈다. 단위를 바꾸어 읽으면 60배 틀린다.;A22 Application
+불응성 hypotension(저혈압)에 쓰는 hydrocortisone의 loading dose(부하용량)과 효과가 나는 때는?;1–2 mg/kg. 혈압은 2–4시간 안에 오른다. 첫 며칠에 indomethacin과 겹치면 intestinal perforation(장천공)을 조심한다.;A22 Recall
+HIP 시험의 primary outcome(1차 결과)와 읽는 법은?;dopamine 62%, placebo(위약) 69%, OR 0.74(0.25–2.18). 목표 830명 중 58명이라 동등을 증명하지 못한다.;A22 Analysis
+허용적 hypotension(저혈압)을 멈출 HIP의 구제 기준은?;MBP가 문턱값보다 5 mmHg 넘게 낮거나, 3 mmHg 낮음, lactate(젖산) 4 초과, CRT 4초 초과 가운데 둘 이상.;A22 Application
+SSC 소아 2020을 28주 아기에게 그대로 쓸 수 없는 이유는?;37주 미만을 대상에서 뺐다. 첫 1시간 40–60 mL/kg은 미숙아에게 옮길 수 없다.;A22 Application

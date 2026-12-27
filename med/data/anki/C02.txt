@@ -1,0 +1,20 @@
+기관에서 폐포까지 공기가 지나는 순서는?;기관 → bronchus(기관지) → bronchiole(세기관지) → terminal bronchiole(종말세기관지) → respiratory bronchiole(호흡세기관지) → alveolar duct(폐포관) → alveolar sac(폐포낭) → 폐포;C02 Recall
+conducting region(전도 부위)는 어디에서 끝나고, respiratory region(호흡 부위)는 어디에서 시작하나?;terminal bronchiole(종말세기관지)에서 끝나고 respiratory bronchiole(호흡세기관지)에서 시작한다.;C02 Recall
+bronchus(기관지)와 bronchiole(세기관지)를 가르는 조직학적 표지는?;cartilage(연골)이다. 기관지에는 있고 세기관지에는 없다.;C02 Recall
+가는 기도로 갈수록 공기가 느려지는 이유는?;수가 빨리 늘어 합친 cross-sectional area(단면적)이 약 2.5 cm²에서 약 300 cm²로 커지기 때문이다.;C02 Analysis
+조직 사진에서 기도와 나란히 달리는 큰 혈관과 단위 경계에 놓인 혈관은 각각?;기도와 나란한 것은 pulmonary artery(폐동맥), 경계에 놓인 것은 pulmonary vein(폐정맥)이다.;C02 Application
+adult alveolus(성인 폐포) 수의 두 가지 추정값은?;약 3억 개(StatPearls)와 평균 4억 8천만 개(Ochs 2004, 폐 6개를 직접 셈)다.;C02 Recall
+alveolar surface area(폐포 표면적)이 130 m²와 68–88 m²로 다르게 나오는 이유는?;앞은 electron microscopy(전자현미경)으로 주름까지 잰 값, 뒤는 공기가 찬 폐에서 액체가 주름을 메운 뒤 드러난 면이다.;C02 Analysis
+폐포는 임신 몇 주에 생기기 시작하고 언제 모두 보이나?;일부는 32주에 보이고 36주에는 모두 있다. 출생 뒤에도 늘어난다.;C02 Recall
+기도의 stem cell(줄기세포) 구실을 하는 epithelial cell(상피세포)는?;basal cell(기저세포)다. ciliated cell(섬모세포)와 secretory cell(분비세포)를 만든다.;C02 Recall
+AT1과 AT2의 수와 area(면적)은 어떻게 다른가?;AT2가 두 배쯤 많지만, 표면의 약 95%는 AT1이 덮는다.;C02 Recall
+AT1이 다쳤을 때 alveolar surface(폐포 표면)은 어떻게 메워지나?;AT2가 늘어나 AT1으로 분화해 메운다.;C02 Application
+mucociliary clearance(점액섬모청소)에 필요한 세 요소는?;cilia(섬모)의 움직임, mucus(점액), water(수분)(전해질)이다. 하나만 어긋나도 막힌다.;C02 Recall
+산소가 폐포에서 red blood cell(적혈구)까지 지나는 층은?;액체층과 surfactant → AT1 → basement membrane(기저막) → endothelium(내피) → plasma(혈장) → 적혈구;C02 Recall
+alveolar wall(폐포벽)의 얇은 쪽이 얇은 이유는?;epithelium(상피)와 endothelium(내피)의 basement membrane(기저막)이 하나로 합쳐져 사이에 interstitium(간질)이 없다. 장벽의 약 절반이 그렇다.;C02 Recall
+폐 전체의 mRNA가 변했을 때 먼저 따져야 할 것은?;세포 구성이 바뀐 것인지, 같은 세포의 발현이 바뀐 것인지 구분해야 한다.;C02 Analysis
+pulmonary circulation(폐순환)과 bronchial circulation(기관지순환)의 출발과 몫은?;폐순환은 우심실에서 cardiac output(심박출량) 전체, 기관지순환은 aorta(대동맥) 쪽에서 약 1%를 받는다.;C02 Recall
+건강한 사람에게도 작은 정상 shunt(단락)이 있는 이유는?;bronchial vein(기관지정맥)의 일부가 pulmonary vein(폐정맥)으로 들어가 산소가 적은 피가 섞이기 때문이다.;C02 Analysis
+pulmonary edema(폐부종)은 언제 생기나?;capillary(모세혈관)에서 새는 양이 lymphatic vessel(림프관)이 치우는 양을 넘을 때 생긴다.;C02 Recall
+left heart failure(좌심부전)의 pulmonary edema(폐부종)과 ARDS의 폐부종은 어떻게 다른가?;좌심부전은 압력이 높은 정수압성, ARDS는 벽이 새는 permeability(투과성)이다.;C02 Application
+mouse findings(마우스 결과)를 사람 말단 기도에 옮길 때 적어야 할 구조 차이는?;마우스에는 respiratory bronchiole(호흡세기관지)가 없고 기도가 바로 폐포로 넘어간다. RAS 세포도 없다.;C02 Application

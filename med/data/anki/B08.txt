@@ -1,0 +1,20 @@
+산소가 충분할 때 HIF-α가 분해되는 순서는?;PHD가 proline(프롤린)을 수산화 → VHL이 인식해 ubiquitin adhesion(부착) → proteasome에서 degradation(분해);B08 Recall
+PHD가 일하는 데 꼭 필요한 공동기질과 cofactor(보조인자)는?;공동기질은 산소와 α-ketoglutarate, 보조인자는 철(Fe2+);B08 Recall
+PHD와 FIH-1은 HIF-α의 무엇을 각각 조절하나?;PHD는 proline(프롤린)을 수산화해 양을, FIH-1은 아스파라긴을 수산화해 transcription(전사) 활성을 조절한다.;B08 Recall
+PHD가 oxygen sensor(산소 센서) 역할을 할 수 있는 효소학적 까닭은?;산소 Km이 대기 oxygen concentration(산소 농도)보다 조금 높다. 그래서 산소가 줄면 반응 속도도 따라 준다.;B08 Analysis
+HIF-1α와 HIF-2α가 주로 켜는 유전자의 차이는?;HIF-1α는 glycolysis enzyme(해당과정 효소), HIF-2α는 erythropoiesis(적혈구생성) 관련 유전자. 겹치는 target(표적)도 있다.;B08 Recall
+daprodustat과 belzutifan은 HIF에 어떻게 다르게 작용하나?;daprodustat은 PHD를 막아 HIF를 올린다. belzutifan은 HIF-2α를 막는다. 그래서 anemia(빈혈)에 대한 방향이 반대다.;B08 Application
+세포에서 HIF-1α가 올랐다. hypoxia(저산소)라고 단정할 수 있나?;없다. 철 킬레이터, 코발트, DMOG, VHL 이상도 산소와 상관없이 HIF-α를 올린다.;B08 Analysis
+carotid body(경동맥소체) glomus 세포가 hypoxia(저산소)를 neural signal(신경신호)로 바꾸는 순서는?;K 통로가 닫힘 → depolarization(탈분극) → Ca 유입 → 신경전달물질 분비 → 구심신경 → increase in ventilation(환기 증가);B08 Recall
+출생 당일 carotid body(경동맥소체)가 조용해지는 까닭은?;태아의 낮은 PaO2에 맞춰진 sensor(센서)가 갑자기 높은 산소를 만난다. 며칠에 걸쳐 감도가 다시 맞춰진다.;B08 Analysis
+Ndufs2를 없앤 마우스는 hypoxia(저산소)에 과호흡하지 못하지만 hypercapnia(고탄산)에는 반응했다. 무엇을 뜻하나?;화학수용세포 전체가 망가진 것이 아니라 oxygen sensing(산소감지)에 mitochondrial complex(미토콘드리아 복합체) I이 필요하다는 뜻이다.;B08 Analysis
+HPV에서 수축을 일으키는 핵심 장치는 어느 세포에 있나? endothelium(내피)의 역할은?;pulmonary artery smooth muscle cell, PASMC(폐동맥 평활근세포) 안에 있다. 내피는 세기를 조절한다.;B08 Recall
+동물의 급성 HPV가 시작하고, 절반에 이르고, 최대가 되는 PO2는?;약 83, 55, 19 mmHg;B08 Recall
+atelectasis(무기폐) 한 엽과 고지의 HPV는 pulmonary artery pressure(폐동맥압)에 어떻게 다른 영향을 주나?;한 엽은 blood flow(혈류)만 옮겨 폐동맥압이 거의 그대로다. 고지는 폐 전체가 수축해 폐동맥압이 오른다.;B08 Application
+superoxide가 물이 되기까지 필요한 효소는?;SOD가 H2O2로 바꾸고, catalase·GPX·peroxiredoxin이 H2O2를 물로 바꾼다.;B08 Recall
+SOD1, SOD2, SOD3의 위치는?;cytoplasm(세포질), mitochondria(미토콘드리아), extracellular space(세포 밖);B08 Recall
+KEAP1-NRF2와 VHL-HIF-α 회로의 닮은 점은?;평소에는 transcription factor(전사인자)를 E3 ligase로 보내 계속 부수고, 신호가 오면 degradation(분해)를 멈춰 빠르게 쌓이게 한다.;B08 Analysis
+100% 산소에 노출된 adult(성체) 쥐에서 가장 크게 다친 lung cell(폐세포)는?;pulmonary capillary endothelial cell(폐모세혈관 내피세포). 44%가 없어졌다.;B08 Recall
+90%가 넘는 산소에 immature rabbit(미숙 토끼)와 term rabbit(만삭 토끼)의 폐는 어떻게 다르게 반응했나?;만삭 토끼는 antioxidant enzyme(항산화 효소)를 올렸다. 미숙 토끼는 올리지 못했고 lung injury(폐손상)이 더 컸다.;B08 Application
+NeOProM에서 낮은 SpO2 목표(85–89%)는 사망, 치료한 ROP, 심한 NEC를 어떻게 바꿨나?;사망과 심한 NEC는 늘고 치료한 ROP는 줄었다. primary outcome(1차 결과)(사망 또는 주요 장애)는 차이가 없었다.;B08 Application
+32주 미만의 시작 산소에 대한 NETMOTION과 TORPIDO 30/60 결과는 어떻게 다른가?;NETMOTION은 FiO2 0.90 이상에서 사망이 적었다(확실성 낮음). TORPIDO는 0.60과 0.30에서 사망 또는 brain injury(뇌손상)에 차이가 없었다.;B08 Analysis

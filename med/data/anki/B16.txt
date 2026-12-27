@@ -1,0 +1,20 @@
+myocardial injury(심근손상)과 acute myocardial infarction(급성 심근경색)을 가르는 것은?;acute myocardial injury(급성 심근손상)(troponin 99백분위 초과, 오르내림)에 acute ischemia(급성 허혈)의 임상 증거가 있어야 infarction(경색)이다.;B16 Recall
+1형과 2형 myocardial infarction(심근경색)의 원인 차이는?;1형은 plaque rupture(플라크 파열)·미란에 이은 coronary thrombus(관상동맥 혈전), 2형은 acute thrombus(급성 혈전)과 무관한 산소 공급–수요 imbalance(불균형);B16 Recall
+wavefront 현상이란?;occlusion(폐색) 시간이 길수록 necrosis(괴사)가 endocardium(심내막) 아래에서 epicardium(심외막) 쪽으로 번지는 것;B16 Recall
+infarct size(경색 크기)를 정하는 세 가지는?;ischemia(허혈) 시간, area at risk(위험영역)의 크기, 측부혈류;B16 Recall
+V2–V3에서 ST 상승 기준(남자 40세 이상, 40세 미만, 여자)은?;각각 2 mm, 2.5 mm, 1.5 mm 이상. 다른 유도는 1 mm 이상;B16 Recall
+chest pain patient(흉통 환자)의 첫 ECG가 비진단적이다. 그래도 STEMI를 놓치지 않으려면?;ECG를 반복한다. V1–V3 ST 하강이 있으면 V7–V9도 찍어 후벽 infarction(경색)을 찾는다.;B16 Application
+미국 2025 지침의 일차 PCI 목표 시간은?;PCI 병원에 바로 오면 FMC에서 기구까지 90분 이내, 전원이면 120분 이내;B16 Recall
+120분 안에 PCI가 안 되는 12시간 이내 STEMI에서 할 일은?;contraindication(금기)가 없으면 thrombolysis(혈전용해). 유럽은 진단 뒤 10분 안에 투여하라고 한다.;B16 Application
+thrombolysis(혈전용해) 뒤에도 chest pain(흉통)과 ST 상승이 남으면?;reperfusion failure(재관류 실패)로 보고 바로 조영하고 구조 PCI를 한다.;B16 Application
+SpO2 96%인 myocardial infarction patient(심근경색 환자)에게 산소를 주나? 근거는?;주지 않는다. DETO2X에서 1년 사망이 5.0% 대 5.1%로 같았다. 90% 미만일 때 준다.;B16 Application
+ischemia(허혈) 중에는 닫혀 있던 mPTP가 reperfusion(재관류) 때 열리는 이유는?;산성 pH가 닫아 두었는데 pH가 빠르게 정상으로 돌아오고 ROS와 Ca2+가 는다. 첫 2–3분에 열린다.;B16 Analysis
+cyclosporine이 mPTP를 막는 target(표적)은?;cyclophilin D(CypD);B16 Recall
+원인 혈관은 열렸는데 myocardium(심근)에 피가 돌지 않는 상태와 prognosis(예후) 의미는?;미세혈관폐쇄(MVO, no-reflow). infarct size(경색 크기)를 보정해도 사망과 관련됐다.;B16 Analysis
+CIRCUS와 CONDI-2/ERIC-PPCI의 공통 결론은?;cyclosporine도 원격허혈처치도 clinical outcome(임상 결과)를 개선하지 못했다.;B16 Recall
+3시간 occlusion(폐색)에서 preconditioning effect(전처치 효과)가 사라진 것은 무엇을 뜻하나(Murry)?;preconditioning(전처치)는 세포의 죽음을 늦출 뿐이다. 늦어지는 reperfusion(재관류)를 대신하지 못한다.;B16 Analysis
+mouse infarction(마우스 경색)에서 1–4일과 5일 이후에 우세한 monocyte(단핵구)는?;Ly-6C(hi)는 CCR2로 먼저 오고, Ly-6C(lo)는 CX3CR1로 나중에 온다.;B16 Recall
+infarction(경색) 뒤 염증을 완전히 억제하는 것이 답이 아닌 이유는?;죽은 조직을 치우고 scar(흉터)를 만드는 데 inflammatory cell(염증세포)가 필요하다. 제때 끝내는 것이 목표다.;B16 Analysis
+papillary muscle rupture(유두근 파열)이 후내측에 잘 생기는 이유는?;한 혈관에서만 피를 받기 때문이다. 하벽·측벽 STEMI 뒤에 온다.;B16 Analysis
+P1 mouse cardiac regeneration(마우스 심장 재생)에 관해 맞서는 두 보고는?;Porrello는 P1에 재생하고 P7에 사라진다고 했고, Andersen은 400마리에서 완전한 regeneration(재생)을 보지 못했다.;B16 Analysis
+출생 뒤 cardiomyocyte(심근세포)가 division(분열)을 멈추는 경로(Puente)와 hyperoxia(고산소)의 영향은?;increase in oxygen(산소 증가) → ROS → DNA injury response(손상 반응) → cell cycle(세포주기) 정지. 100% 산소는 정지를 앞당긴다.;B16 Analysis

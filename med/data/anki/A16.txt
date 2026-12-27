@@ -1,0 +1,20 @@
+retinal vessel(망막혈관)은 언제 어디서 자라기 시작해 언제 귀쪽 끝에 닿나?;gestation(재태) 16주에 시신경유두에서 시작해 40주쯤 귀쪽 끝에 닿는다.;A16 Recall
+ROP의 두 단계를 한 줄씩 말하면?;1단계는 increase in oxygen(산소 증가)와 factor deficiency(인자 부족)으로 vascular growth(혈관 성장)이 멈춘다. 2단계는 hypoxia(저산소)가 된 retina(망막)에서 비정상 neovessel(신생혈관)이 자란다.;A16 Recall
+1,251 g 미만 아기에서 ROP가 시작하고 가장 심한 PMA는?;시작은 약 30주, 정점은 36–38주. gestational age(재태주수)와 상관없이 그랬다.;A16 Recall
+NeOProM에서 SpO2 85–89% 목표는 91–95%에 비해 무엇을 늘리고 줄였나?;사망(RR 1.17)과 심한 NEC(RR 1.33)를 늘리고 ROP 치료(RR 0.74)를 줄였다. primary outcome(1차 결과)인 사망 또는 장애는 차이가 없었다.;A16 Analysis
+STOP-ROP에서 산소를 더 준 결과는?;Threshold 진행 41% 대 48%로 유의하지 않았고(OR 0.72, 0.52–1.01) 폐 악화는 13.2% 대 8.5%로 많았다.;A16 Analysis
+Zone I의 정의는?;시신경유두를 중심으로 유두–중심와 거리의 2배를 radius(반지름)으로 하는 원.;A16 Recall
+ROP stage 1, 2, 3, 4, 5를 한마디씩 말하면?;1 경계선, 2 융기, 3 retina(망막) 밖 neovessel(신생혈관), 4 부분 박리(4A 중심와 보존, 4B 침범), 5 전체 박리.;A16 Recall
+Plus disease를 판단하는 법이 AAP 2018과 ICROP3에서 어떻게 다른가?;AAP는 2사분면 이상의 확장과 구불거림. ICROP3는 zone I 안의 혈관을 보고 사분면 수로 세지 않으며 연속선으로 본다.;A16 Analysis
+AAP 2018에서 모두 선별하는 기준은?;birth weight(출생체중) 1,500 g 이하 또는 gestation(재태) 30주 이하.;A16 Recall
+gestation(재태) 25주 아기와 29주 아기의 첫 안저검사 시기는?;25주는 PMA 31주(생후 6주), 29주는 PMA 33주(생후 4주). PMA 31주와 생후 4주 중 늦은 쪽이다.;A16 Application
+Zone I stage 1, plus 없음. 다음 검사는 언제까지?;1주 이내. Type 2이므로 치료하지 않고 촘촘히 본다.;A16 Application
+Type 1 ROP의 세 가지 소견은?;Zone I에서 plus가 있는 모든 stage, zone I stage 3(plus 없어도), zone II stage 2 또는 3에 plus.;A16 Recall
+Type 1을 확인하면 언제까지 치료하고 언제 다시 보나?;되도록 빨리, 늦어도 72시간 안에 치료하고 3–7일 뒤 다시 본다.;A16 Application
+BEAT-ROP에서 bevacizumab의 이득이 유의했던 zone은?;Zone I(재발 6% 대 42%). Posterior zone II는 5% 대 12%로 유의하지 않았다.;A16 Recall
+FIREFLEYE의 85.5% 대 82.1%를 어떻게 읽나?;차이의 lower limit(하한)이 −8.0%로 한계 −5%보다 낮아 noninferiority(비열등성)을 보이지 못했다. 열등하다는 뜻은 아니다.;A16 Analysis
+항VEGF 치료 뒤 PMA 45주에 ROP가 물러나 있다. 검사를 끝내도 되나?;안 된다. 늦은 reactivation(재활성화)가 있어 적어도 PMA 65주까지 본다. 위험이 큰 때는 45–55주다.;A16 Application
+PAR은 무엇이고 어느 치료 뒤에 더 흔한가?;혈관이 끝까지 가지 못하고 남은 persistence(지속) 무혈관 retina(망막). 항VEGF 뒤에 더 흔하고 넓다.;A16 Recall
+항VEGF와 neurodevelopmental impairment(신경발달장애)의 association(연관)을 causation(인과)로 읽기 어려운 이유는?;더 아픈 아기가 anesthesia(마취)를 피하려고 항VEGF를 받는 indication confounding(적응증 교란)이 있고, randomized data(무작위 자료)는 작다.;A16 Analysis
+rhIGF-1/IGFBP-3 2상의 primary outcome(1차 결과)는?;ROP는 줄지 않았다. BPD 감소는 2차 결과다.;A16 Recall
+RAINBOW 5세에서 고도근시와 visual acuity(시력)은 어땠나?;고도근시는 ranibizumab 0.2 mg 8%, laser(레이저) 24%로 적었다. primary outcome(1차 결과)인 시력은 66.8자와 62.1자로 비슷했다.;A16 Analysis

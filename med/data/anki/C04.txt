@@ -1,0 +1,20 @@
+폐를 실제로 펴는 압력의 이름과 식은?;transpulmonary pressure(폐경유압). alveolar pressure(폐포압) − pleural pressure(흉막압)이다;C04 Recall
+lung volume(폐용적) 네 가지는?;tidal volume, VT(일회호흡량), 들숨예비량(IRV), 날숨예비량(ERV), 잔기량(RV);C04 Recall
+기능잔기용량(FRC)은 어떤 조각의 합인가?;날숨예비량(ERV) + 잔기량(RV);C04 Recall
+spirometer(폐활량계)로 FRC와 TLC를 재지 못하는 까닭은?;둘 다 잔기량(RV)을 포함한다. RV는 내쉴 수 없어 폐활량계에 잡히지 않는다;C04 Analysis
+FRC에서 비기는 두 힘은?;안으로 줄어들려는 폐의 elastic recoil(탄성반동)과 바깥으로 펴지려는 chest wall(흉벽)의 힘;C04 Recall
+infant(영아)의 chest wall(흉벽)이 무른 것이 FRC에 왜 불리한가?;바깥으로 당기는 힘이 약해 수동적인 평형 volume(부피)가 작아진다. 영아의 흉벽은 폐보다 거의 3배 잘 늘어난다;C04 Analysis
+미숙아가 조용수면에서 expiration(날숨) 끝 lung volume(폐용적)을 지키는 방법 두 가지는?;날숨 중 diaphragm(횡격막) 활동으로 흐름을 늦춘다. expiratory time(날숨 시간)을 줄여 다 비기 전에 다음 숨을 시작한다;C04 Recall
+compliance(유순도)의 식은?;C = ΔV / ΔP. 역수는 탄성(elastance)이다;C04 Recall
+pressure-volume curve(압력-용적 곡선)에서 compliance(유순도)가 낮은 두 곳은?;volume(부피)가 너무 작은 아래쪽(허탈)과 너무 큰 위쪽(과팽창);C04 Recall
+lung compliance(폐 유순도) 5, chest wall compliance(흉벽 유순도) 15 mL/cmH2O일 때 호흡계 compliance(유순도)는?;1/5 + 1/15 = 4/15이므로 3.75 mL/cmH2O;C04 Application
+Laplace 관계와 읽는 법은?;P = 2T/r. surface tension(표면장력)이 크고 radius(반지름)이 작을수록 펴 두는 데 큰 압력이 든다;C04 Recall
+"거품 두 개" 설명이 폐포에 잘 맞지 않는 까닭은?;폐포는 독립된 balloon(풍선)이 아니라 벽을 나누어 쓰는 다면체이고, 이웃이 connective tissue(결합조직)으로 서로 당겨 준다;C04 Analysis
+중증 RDS 미숙아에게 surfactant를 넣고 1시간 뒤 FRC와 compliance(유순도)는?;FRC는 7.64에서 15.35 mL/kg으로 늘었고, 호흡계 유순도는 거의 그대로였다;C04 Recall
+층류에서 airway radius(기도 반지름)이 절반이 되면 저항은?;16배. 저항은 radius(반지름)의 네제곱에 반비례한다;C04 Application
+정상 폐에서 diameter(지름) 2 mm 미만 작은 기도의 저항 몫은?;아래쪽 airway resistance(기도 저항)의 작은 몫이다. emphysema(폐기종)에서는 작은 기도가 주된 막힘 자리가 된다;C04 Recall
+time constant(시간상수)의 식과 1τ, 3τ에 비는 비율은?;τ = R × C. 1τ에 63%, 3τ에 95%가 빈다;C04 Recall
+R 40 cmH2O/L/초, C 0.003 L/cmH2O일 때 95%를 비우는 시간은?;τ = 0.12초이므로 3τ = 0.36초;C04 Application
+VT 250 mL, dead space(사강) 150 mL, respiratory rate(호흡수) 24회의 alveolar ventilation(폐포환기량)은?;(250 − 150) × 24 = 2,400 mL/분. minute ventilation(분당환기량)은 6,000 mL다;C04 Application
+Bohr-Enghoff 식으로 PaCO2 40, expiratory mean(날숨 평균) CO2 28 mmHg의 VD/VT는?;(40 − 28) / 40 = 0.30;C04 Application
+작은 미숙아에서 체중당 dead space(사강)이 큰 까닭은?;관과 flow sensor(유량 센서)의 volume(부피)가 아기 크기만큼 줄지 않아 체중으로 나누면 커진다;C04 Analysis

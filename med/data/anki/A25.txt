@@ -1,0 +1,20 @@
+CDH에서 아기를 위험하게 만드는 세 가지는?;작은 폐, pulmonary hypertension(폐고혈압), decline in cardiac function(심기능 저하). diaphragm(횡격막)의 구멍 자체보다 이 셋이 급하다.;A25 Recall
+TOTAL 시험에서 중증 왼쪽 CDH의 정의는?;o/e LHR 25% 미만. 간의 위치와 무관하다.;A25 Recall
+중증 왼쪽 CDH에서 FETO의 이득과 대가는?;discharge survival(퇴원 생존) 40% 대 15%. 만삭 전 preterm premature rupture of membranes(조기양막파수)(47% 대 11%)와 preterm birth(조산)(75% 대 29%)이 늘었다.;A25 Recall
+antenatal(산전)에 CDH를 진단한 아기가 태어나 바로 respiratory distress(호흡곤란)을 보인다. 첫 처치는?;mask ventilation(마스크 환기)를 피하고 삽관한다. PIP는 25 cmH2O 이하로 두고 굵은 gastric tube(위관)으로 감압한다.;A25 Application
+CDH의 PaCO2 목표는 캐나다와 유럽에서 어떻게 다른가?;캐나다 2018은 45–60 mmHg, 유럽 2015는 50–70 mmHg.;A25 Recall
+CDH에서 preductal SpO2 70%를 받아들이는 조건은?;유럽 consensus(합의)의 첫 2시간 기준이다. SpO2가 오르고 있고 pH가 7.2를 넘고 PaCO2가 65 mmHg 미만일 때.;A25 Application
+VICI 시험이 CDH의 첫 ventilation(환기)에 대해 말한 것은?;사망 또는 BPD는 일반 환기 45.1%, HFOV 53.8%로 차이가 없었다. 일반 환기를 먼저 쓴다.;A25 Analysis
+CDH에서 iNO를 쓰기 전에 echocardiography(심초음파)로 무엇을 보나?;left ventricular function(좌심실 기능)과 shunt(단락) 방향. 캐나다는 systemic blood pressure(체혈압)을 넘는 pulmonary hypertension(폐고혈압), 좋은 좌심실 기능, 펴진 폐를 모두 요구한다.;A25 Application
+CDH의 ECMO registry data(등록 자료)에서 ECMO 중 수술의 사망이 많다. 바로 원인으로 읽지 못하는 이유는?;뗄 수 있을 만큼 나은 아기만 뗀 뒤 수술에 들어간다. 선택과 survival bias(생존 편향)이 크다.;A25 Analysis
+CDH 수술 전에 맞출 생리 기준은?;정상 mean blood pressure(평균혈압), FiO2 0.5 미만에서 SpO2 85–95%, lactate 3 mmol/L 미만, 소변 1 mL/kg/h 초과. 캐나다는 pulmonary artery pressure(폐동맥압)이 systemic blood pressure(체혈압)보다 낮기를 더한다.;A25 Recall
+gastric tube(위관)이 11–12 cm에서 멈추고 위장에 가스가 있다. 무엇을 뜻하나?;아래쪽 tracheoesophageal fistula(기관식도루)가 있는 esophageal atresia(식도폐쇄)다. 가스가 fistula(누공)을 지나 위로 들어간다.;A25 Application
+esophageal atresia(식도폐쇄)에서 일상적 intubation(삽관)을 피하는 이유는?;positive pressure gas(양압 가스)가 fistula(누공)으로 빠져 위가 부풀고 터질 수 있다. 꼭 삽관하면 관 끝을 누공 아래에 둔다.;A25 Recall
+gastroschisis(위벽갈림증)과 omphalocele(배꼽탈장)은 수술의 급함이 어떻게 다른가?;위벽갈림증은 장이 드러나 빨리 덮는다. 거대하지 않고 터지지 않은 배꼽탈장은 emergency(응급)이 아니므로 동반 이상을 먼저 찾는다.;A25 Analysis
+담즙성 vomiting(구토)를 한 신생아의 physical examination(진찰)과 X선이 정상이다. 무엇을 하나?;volvulus(꼬임)이 배제되지 않는다. fasting(금식), 위 decompression(감압), 외과 연락 뒤 바로 upper gastrointestinal series(상부위장관조영)을 한다.;A25 Application
+shock(쇼크)와 복막염이 있는 담즙성 vomiting(구토)에서 contrast imaging test(조영검사)를 하나?;하지 않는다. resuscitation(소생)과 함께 바로 수술한다.;A25 Application
+upper gastrointestinal series(상부위장관조영)에서 정상 회전을 알려 주는 표지는?;십이지장공장이음부가 spine(척추) 왼쪽으로 넘어와 십이지장구 높이까지 올라간다.;A25 Recall
+Hirschsprung disease(히르슈슈프룽병)이 의심되는데 contrast enema(조영 관장)이 정상이다. 다음은?;rectal biopsy(직장 생검)을 한다. neonatal contrast enema(신생아 조영 관장)의 sensitivity(민감도)는 65.5%다. 기다리는 동안 saline(식염수)로 rectum(직장)을 씻는다.;A25 Application
+태변성 intestinal obstruction(장폐쇄)의 고장성 관장 전에 꼭 할 일은?;수액을 채운다. 고장액이 water(수분)을 장으로 끌어내 circulation(순환)이 무너질 수 있다. perforation(천공)과 volvulus(꼬임)이 없는지도 본다.;A25 Application
+pediatric abdominal compartment syndrome(소아 복부구획증후군)의 정의는?;복강내압이 10 mmHg를 넘고 새 organ failure(장기부전)이 생긴 상태. adult criteria(성인 기준) 20 mmHg를 쓰지 않는다.;A25 Recall
+gastroschisis(위벽갈림증)을 닫은 뒤 소변이 줄고 PIP와 lactate가 오른다. 해석은?;abdominal compartment syndrome(복부구획증후군)을 의심한다. 방광압 하나로 정하지 말고 외과를 부르며 위와 장을 감압한다.;A25 Analysis

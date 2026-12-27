@@ -1,0 +1,20 @@
+acute heart failure(급성 심부전)을 네 칸으로 나누는 두 질문은?;congestion(울혈)이 있는가(젖음·마름)와 perfusion(관류)가 나쁜가(차가움·따뜻함)다. 452명 연구에서 따뜻하고 젖음이 222명으로 가장 많았다.;B22 Recall
+찬 extremities(사지)와 기좌호흡이 함께 있을 때 수액이 답이 아닌 이유는?;찬 사지는 hypoperfusion(저관류)를 뜻하고 기좌호흡은 congestion(울혈)을 뜻한다. 차갑고 젖은 환자이므로 cardiogenic shock(심인성 쇼크)를 평가하고 perfusion(관류)를 회복한다.;B22 Analysis
+venous diuretic(정맥 이뇨제) 뒤 2시간과 6시간의 목표는?;2시간 소변 Na 50–70 mmol/L 이상, 6시간 소변 시간당 100–150 mL 이상이다. 모자라면 용량을 두 배로 올린다.;B22 Application
+ADVOR와 PUSH-AHF가 보인 것과 못 보인 것은?;congestion(울혈) 해소와 Na excretion(배설)은 늘었다. 사망·readmission(재입원)은 줄지 않았다.;B22 Recall
+acute pulmonary edema(급성 폐부종)에서 noninvasive ventilation(비침습 환기)의 근거는 어떻게 어긋나나?;3CPO의 7일 사망은 9.8 vs 9.5%로 같았다. Cochrane 2019는 원내 사망 RR 0.65로 봤지만 certainty(확실성)이 낮다.;B22 Analysis
+shock(쇼크) 네 유형의 CO와 SVR은?;hypovolemia(저혈량)·cardiogenic(심인성)·obstructive(폐쇄성)은 CO가 낮고 SVR이 높다. distributive(분포성)은 CO가 정상이거나 높고 SVR이 낮다.;B22 Recall
+SCAI A–E를 한 단어씩으로 말하면?;A 위험, B 시작, C 전형, D 악화, E 극한이다. C부터 hypoperfusion(저관류)가 있다. hypotension(저혈압)은 필수가 아니다.;B22 Recall
+SCAI C와 D를 가르는 것은?;첫 치료의 실패다. lactate가 2를 넘은 채 이어지거나 오르고 약이나 기구를 더하면 D다.;B22 Application
+CPO 0.53 W는 어디서 나온 문턱인가?;catheter(도자)를 넣은 cardiac patient(심장 환자) 349명에서 0.53 W 이하의 원내 사망이 49 vs 20%였다.;B22 Recall
+PAPi 0.9와 2.0의 대상은 어떻게 다른가?;0.9는 right ventricular dysfunction(우심실 기능장애)가 의심된 inferior infarction(하벽경색) 20명과 control group(대조군), 2.0은 LVAD를 받은 85명이다. outcome variable(결과변수)도 다르다.;B22 Analysis
+pulmonary artery pressure(폐동맥압) 30/18, right atrial pressure(우심방압) 16이면 PAPi는?;(30 − 18) ÷ 16 = 0.75다. inferior infarction(하벽경색)이라면 right ventricular failure(우심실부전)을 시사한다.;B22 Application
+cardiogenic shock(심인성 쇼크)의 첫 vasopressor(승압제)와 근거는?;Norepinephrine이다. SOAP II에서 dopamine은 arrhythmia(부정맥)이 24.1 vs 12.4%로 많았고 cardiogenic subgroup(심인성 하위군)의 사망도 많았다.;B22 Recall
+renal function(신기능)이 나쁜 저박출 환자에게 milrinone을 조심하는 이유는?;kidney(신장)으로 배설되어 쌓이고 hypotension(저혈압)이 온다. DOREMI에서 milrinone과 dobutamine의 결과는 다르지 않았다.;B22 Application
+STEMI shock(쇼크)에서 생존을 바꾼 첫 치료는?;emergency recanalization(응급 재개통)이다. SHOCK의 6개월 사망은 50.3 vs 63.1%였다. 첫 procedure(시술)은 원인 혈관만 연다.;B22 Application
+DanGer 시험의 이득과 해는?;180일 사망 45.8 vs 58.5%로 줄었다. safety(안전) 복합은 24.0 vs 6.2%, 신대체는 41.9 vs 26.7%로 늘었다.;B22 Recall
+IABP와 VA-ECMO를 일상적으로 쓰지 않는 이유는?;IABP-SHOCK II와 ECLS-SHOCK의 30일 사망이 control group(대조군)과 같았다. ECMO는 출혈과 peripheral vascular complication(말초혈관 합병증)이 늘었다.;B22 Analysis
+right ventricular infarct-related cardiogenic shock(우심실경색 쇼크)에서 피할 약과 수액의 양은?;nitrate(질산염)과 아편유사제를 피한다. central venous pressure(중심정맥압)이 높지 않으면 250 mL로 시험하고, 압력만 오르면 멈춘다.;B22 Application
+septic shock(패혈성 쇼크)에서 norepinephrine 다음 약은?;Vasopressin이다. SSC 2021은 norepinephrine 0.25–0.5 µg/kg/min에서 더하도록 제안한다. 그다음은 epinephrine이다.;B22 Application
+SSC 2026이 65세 이상에게 제안한 mean arterial pressure(평균동맥압) 범위는?;처음 목표로 60–65 mmHg다. 65세 미만의 처음 목표는 65 mmHg다.;B22 Recall
+pediatric septic shock(소아 패혈성 쇼크)에서 혈압을 기다리지 않는 이유는?;소아는 심박수와 vasoconstriction(혈관수축)으로 혈압을 버텨 hypotension(저혈압)이 늦다. tachycardia(빈맥), 긴 CRT, lactate로 먼저 의심한다.;B22 Analysis

@@ -1,0 +1,20 @@
+2026 AHA/ACC 지침이 massive와 submassive 대신 쓰는 classification(분류)는?;A에서 E까지 다섯 임상 범주. hypoxia(저산소)나 tachypnea(빈호흡)이 있으면 C-E에 호흡 수식어 R을 붙인다.;B23 Recall
+pulmonary embolism(폐색전)의 severity(중증도)는 막힌 혈관의 양으로 정하나?;아니다. 우심실이 그 부하를 견디는지가 정한다. 2026 지침은 thrombus(혈전) 부담을 위험 classification(분류)에 쓰지 말라고 한다.;B23 Recall
+pulmonary embolism(폐색전)에서 circulation(순환)이 스스로 무너지는 고리를 순서대로 말하라.;PVR 상승 → right ventricular dilation(우심실 확장) → septum(중격)이 밀려 좌심실 충만 감소 → cardiac output(심박출량)과 reduction in blood pressure(혈압 감소) → 우심실 관류압 감소 → right ventricular ischemia(우심실 허혈) → decline in contraction(수축 저하);B23 Analysis
+연령 adjustment(보정) D-이합체 문턱과 그 근거는?;50세를 넘으면 나이 곱하기 10 µg/L. ADJUST-PE에서 75세 이상 배제 비율이 6.4%에서 29.7%로 늘고 3개월 실패율은 0.3%였다.;B23 Recall
+YEARS 알고리즘의 세 항목과 두 문턱은?;DVT sign(징후), hemoptysis(객혈), PE가 가장 그럴듯함. 항목이 없으면 1000 ng/mL, 하나라도 있으면 500 ng/mL다.;B23 Application
+PERC는 어떤 환자에게만 쓰나?;임상 의심이 매우 낮은 환자에게만. PROPER에서 3개월 thromboembolism(혈전색전증) 0.1%로 비열등했고 CTPA가 23%에서 13%로 줄었다.;B23 Application
+sPESI 0점과 1점 이상의 30일 mortality(사망률)은?;0점 1.0%, 1점 이상 10.9%. sPESI 항목은 나이, 암, 만성 심폐질환, 심박수, systolic blood pressure(수축기혈압), oxygen saturation(산소포화도)다.;B23 Recall
+2026 범주 C3의 정의와 ESC 대응은?;점수가 높으면서 우심실 이상과 elevation in biomarker(바이오마커 상승)이 둘 다 있는 상태. ESC 중간-고위험에 해당한다.;B23 Application
+범주 D2 정상압 shock(쇼크)를 알아보는 지표는?;혈압은 정상인데 lactate 2 mmol/L 초과, 소변 0.5 mL/kg/h 미만, decline in consciousness(의식 저하) 같은 hypoperfusion findings(저관류 소견)이 있는 상태다.;B23 Application
+혈압이 정상이고 troponin만 오른 범주 C2 환자에게 systemic thrombolysis(전신 혈전용해)를 줄까?;주지 않는다. 범주 A에서 C2까지 일상적 전신 혈전용해는 해롭다는 3등급 권고다.;B23 Application
+adult pulmonary embolism(성인 폐색전)의 alteplase systemic dose(전신 용량)은?;100 mg을 2시간에 걸쳐 정맥 주입한다. FDA 라벨 값이다.;B23 Recall
+PEITHO 결과를 한 문장으로 어떻게 읽나?;tenecteplase가 7일 사망이나 hemodynamics(혈역학) 붕괴를 2.6% 대 5.6%로 줄였지만 두개외 major bleeding(대출혈) 6.3% 대 1.2%, stroke(뇌졸중) 2.4% 대 0.2%였고 사망은 줄지 않았다.;B23 Analysis
+HI-PEITHO의 대상과 primary outcome(1차 결과)는?;중간-고위험에 생리적 스트레스 지표 2개 이상인 544명. 7일 복합이 4.0% 대 10.3%로 줄었고 두개내 출혈은 없었다.;B23 Recall
+PEERLESS가 증명한 것과 증명하지 못한 것은?;기계적 혈전제거가 catheter thrombolysis(카테터 혈전용해)보다 악화와 intensive care unit(중환자실) 사용을 줄였다. 사망과 major bleeding(대출혈)에는 차이가 없었고 outcome variable(결과변수)가 자원 사용 중심이다.;B23 Analysis
+systolic blood pressure(수축기혈압) 85 mmHg인 pulmonary embolism patient(폐색전 환자)에게 수액을 얼마나 주나?;central venous pressure(중심정맥압)이 낮을 때만 500 mL 이하로 준다. 늘어난 우심실에 더 채우면 좌심실 충만이 줄어 cardiac output(심박출량)이 떨어진다.;B23 Application
+범주 D인 환자에게 깊은 sedation(진정)과 intubation(삽관)을 피하는 까닭은?;마취유도가 compensation(보상) 중인 sympathetic nerve(교감신경) 긴장을 꺾고 positive pressure(양압)이 venous return(정맥환류)를 줄이면서 right ventricular afterload(우심실 후부하)를 올린다. 지침은 3등급 해로 두었다.;B23 Application
+pig pulmonary embolism model(돼지 폐색전 모델)에서 산소를 올렸을 때 우심실에 생긴 변화는?;mPAP와 PVR, right ventricular volume(우심실 용적)과 일이 모두 줄었다. 최대 효과는 FiO2 40%에서 나왔고 더 올려도 이득이 없었다.;B23 Analysis
+HOME-PE가 Hestia와 sPESI를 비교해 보인 것은?;30일 복합이 3.82% 대 3.57%로 비열등했고 실제 재택 treatment ratio(치료 비율)도 38.4% 대 36.6%로 차이가 없었다.;B23 Recall
+RENOVE 결과를 정확히 읽으면?;감량 DOAC의 5년 recurrence(재발)은 2.2% 대 1.8%로 비열등이 증명되지 않았다. 분명히 줄어든 것은 출혈 9.9% 대 15.2%다.;B23 Analysis
+hemodynamics(혈역학) 붕괴가 있는 pediatric pulmonary embolism(소아 폐색전)의 치료는?;ASH/ISTH 2024는 thrombolysis(혈전용해) 뒤 anticoagulation(항응고)를 조건부로 제안한다. 붕괴가 없으면 right ventricular dysfunction(우심실 기능장애)가 있어도 항응고 단독이다.;B23 Application

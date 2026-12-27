@@ -1,0 +1,20 @@
+대정맥에서 pulmonary artery(폐동맥)까지 피가 지나는 방과 valve(판막)의 순서는?;right atrium(우심방) → tricuspid valve(삼첨판) → 우심실 → pulmonary valve(폐동맥판) → 폐동맥;C03 Recall
+atrioventricular valve(방실판막) 두 개와 semilunar valve(반달판막) 두 개는?;방실판막은 tricuspid valve(삼첨판)과 mitral valve(승모판), 반달판막은 pulmonary valve(폐동맥판)과 aortic valve(대동맥판)이다.;C03 Recall
+papillary muscle(유두근)과 chordae tendineae(힘줄끈)이 하는 일은?;닫힌 atrioventricular valve(방실판막)이 심방 쪽으로 뒤집히지 않게 붙든다. 여는 일이 아니다.;C03 Recall
+pulmonary artery(폐동맥)에 산소가 적은 피가 흐르는데도 동맥이라 부르는 이유는?;이름을 피의 색이 아니라 방향으로 붙이기 때문이다. 심장에서 나가면 동맥이다.;C03 Analysis
+성인의 left ventricular wall(좌심실벽)이 우심실벽보다 두꺼운 이유는?;높은 systemic pressure(체순환 압력)을 넘겨야 하기 때문이다. 쉴 때 mean pulmonary artery pressure(평균 폐동맥압)은 약 14 mmHg로 낮다.;C03 Analysis
+heart wall(심장벽) 세 층을 안에서 밖으로 말하면?;endocardium(심내막), myocardium(심근), epicardium(심외막);C03 Recall
+conduction system(전도계)의 순서는?;sinoatrial node(동결절) → 심방 → atrioventricular node(방실결절) → bundle of His(히스다발) → 좌우 갈래 → Purkinje fiber(섬유) → ventricular myocardium(심실근);C03 Recall
+atrioventricular node(방실결절)이 느린 것의 이점은?;심방이 다 수축해 심실을 채울 시간을 번다. 심방이 너무 빨리 뛸 때 자극도 거른다.;C03 Analysis
+사람의 PR 간격은 보통 얼마이고 무엇을 담나?;120–200 ms다. 심방, atrioventricular node(방실결절), 히스–Purkinje를 지나는 시간이고 많은 몫이 방실결절이다.;C03 Recall
+좌심실의 coronary blood flow(관상동맥 혈류)가 주로 diastole(이완기)에 들어오는 이유는?;systole(수축기)에는 myocardium(심근)이 자기 안의 혈관을 눌러 유입이 멎기 때문이다.;C03 Analysis
+운동할 때 myocardium(심근)이 산소를 더 얻는 주된 방법은?;coronary blood flow(관상동맥 혈류)를 늘린다. 쉴 때 이미 산소의 약 75%를 뽑아 쓰기 때문이다.;C03 Application
+coronary artery(관상동맥)의 우세형은 무엇을 말하고 어느 쪽이 가장 흔한가?;심장의 아래·뒤쪽을 맡는 쪽을 말한다. 오른쪽 우세가 약 82%다.;C03 Recall
+intercalated disc(사이원반)의 세 가지 연결과 하는 일은?;adherens junction(접착연접)은 힘을, desmosome은 binding(결합)을, gap junction(틈새연접)은 전기를 맡는다.;C03 Recall
+사람 심실에서 핵으로 센 cardiomyocyte(심근세포)의 비율은?;약 49%다. 나머지는 벽세포, fibroblast(섬유모세포), endothelium(내피), immune cell(면역세포)다.;C03 Recall
+세포를 통째로 푼 표본과 핵만 뽑은 표본에서 endothelial ratio(내피 비율)이 크게 다르면 어떻게 읽나?;표본 처리법이 비율을 바꾼 것일 수 있다. tissue staining(조직 염색) 같은 다른 방법으로 확인한다.;C03 Application
+vessel wall(혈관벽)의 세 층과 주된 성분은?;intima(내막)은 endothelial cell(내피세포), media(중막)은 smooth muscle(평활근)과 elastic fiber(탄성 섬유), adventitia(외막)은 섬유성 connective tissue(결합조직)이다.;C03 Recall
+resistance vessel(저항혈관)과 capacitance vessel(용량혈관)은 각각 무엇인가?;저항혈관은 small artery(작은동맥)과 arteriole(세동맥), 용량혈관은 정맥이다. 정맥에 피의 약 70%가 있다.;C03 Recall
+연속형, 창문형, 불연속형 capillary(모세혈관)의 대표 장기는?;연속형은 폐·근육·뇌, 창문형은 renal glomerulus(콩팥 사구체)와 장, 불연속형은 간·지라·bone marrow(골수)다.;C03 Recall
+출생 뒤 사람 폐동맥벽은 어떻게 변하나?;200 µm보다 가는 동맥은 곧바로, 더 굵은 동맥은 4개월까지 걸려 얇아진다.;C03 Recall
+Fulton index는 어떻게 구하고 무엇을 뜻하나?;우심실 무게를 좌심실과 septum(중격)의 합으로 나눈다. 압력이 아니라 우심실 근육량을 본다.;C03 Application

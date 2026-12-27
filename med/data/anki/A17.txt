@@ -1,0 +1,20 @@
+fetal hemoglobin, HbF(태아혈색소)와 adult hemoglobin, HbA(성인혈색소)의 사슬 구성은?;HbF는 α2γ2, HbA는 α2β2. 출생 뒤 몇 달에 걸쳐 γ가 β로 바뀐다.;A17 Recall
+term infant(만삭아)와 미숙아의 Hb 최저점은 각각 언제인가?;만삭아 10–12주, 미숙아 4–6주;A17 Recall
+anemia of prematurity(미숙아 빈혈)에서 EPO가 모자란 까닭은?;주로 간에서 만들고, 간은 kidney(신장)보다 anemia(빈혈)과 hypoxia(저산소)에 둔감하다. bone marrow(골수)는 EPO에 잘 반응한다.;A17 Recall
+28주 미만 아기가 첫 4주에 blood sampling(채혈)과 procedure(시술)로 잃는 혈액은?;median(중앙값) 24.2 mL/kg. blood volume(혈액량)을 85 mL/kg로 보면 28.5%다.;A17 Recall
+term infant(만삭아)에서 cord clamping(제대 결찰)을 늦추면 얻는 것과 살펴야 할 것은?;초기 Hb와 철 저장이 늘어난다. phototherapy(광선치료)가 필요한 jaundice(황달)을 살핀다.;A17 Application
+23–27주 아기에게 umbilical cord milking(제대 훑기)를 delayed cord clamping(지연 결찰) 대신 쓰지 않는 이유는?;시험에서 중증 IVH가 22% 대 6%로 훑기 군에 많았고 일찍 중단되었다.;A17 Analysis
+TOP 시험의 primary outcome(1차 결과)와 그 차이는?;correction(교정) 22–26개월의 사망 또는 NDI. 높은 문턱 50.1%, 낮은 문턱 49.8%로 차이가 없었다.;A17 Recall
+30주 미만, 생후 1주, respiratory support(호흡 보조) 중인 아기의 권장 Hb transfusion threshold(수혈 문턱)은?;11 g/dL. 2주는 10, 3주 이후는 9다.;A17 Application
+transfusion(수혈) 뒤 NEC가 관찰되어도 causation(인과)라고 하기 어려운 이유는?;수혈받는 아기는 이미 anemia(빈혈)이 있고 더 아프다. randomized trial(무작위 시험)에서 수혈을 더 받은 군의 NEC가 많지 않았다.;A17 Analysis
+neonatal polycythemia(신생아 적혈구증가증)의 정의와 확인에 쓰는 specimen(검체)는?;Hct 65% 이상. 모세혈은 높게 나오므로 venous blood(정맥혈)로 확인한다.;A17 Recall
+미숙아가 생후 72시간 뒤 platelet(혈소판)이 급히 떨어지면 먼저 생각할 두 가지는?;bacterial infection(세균 감염)과 NEC;A17 Application
+건강해 보이는 term infant(만삭아)의 심한 thrombocytopenia(혈소판감소), maternal platelet(산모 혈소판) 정상이면?;NAIT. 가장 중요한 antigen(항원)은 HPA-1a이고 첫 임신에도 생긴다.;A17 Application
+NAIT에서 HPA를 맞춘 platelet(혈소판)이 바로 없으면?;맞추지 않은 혈소판을 바로 준다. confirmation(확진)을 기다리지 않는다.;A17 Application
+PlaNeT-2의 primary outcome(1차 결과)는?;28일까지 사망 또는 새 주요 출혈. 50,000 문턱 26%, 25,000 문턱 19%로 높은 문턱이 나빴다.;A17 Recall
+후기 vitamin K deficiency bleeding(비타민 K 결핍 출혈)의 시기와 두 가지 risk factor(위험 인자)는?;1주–6개월, 정점 2–8주. breast milk(모유)만 먹는 것과 cholestasis(담즙정체).;A17 Recall
+AAP 2022의 vitamin(비타민) K preventive dose(예방 용량)은?;1,500 g 초과는 1 mg, 1,500 g 이하는 0.3–0.5 mg/kg을 한 번 근육주사한다.;A17 Recall
+platelet(혈소판)과 fibrinogen은 정상, PT와 aPTT는 길고 아기는 건강하다. 진단은?;vitamin K deficiency bleeding(비타민 K 결핍 출혈);A17 Analysis
+남아의 blood sampling site hemorrhage(채혈 부위 출혈)이 멎지 않고 aPTT만 길다. 진단은?;hemophilia(혈우병). VIII과 IX factor(인자)를 잰다.;A17 Analysis
+신생아 DIC 치료의 중심은?;sepsis(패혈증), asphyxia(가사), NEC 같은 원인을 고치는 것. 출혈하면 모자란 성분을 보충한다.;A17 Recall
+maternal hypertension(산모 고혈압)이 있는 아기가 첫날 건강한데 neutrophil(호중구)만 낮다면?;대개 며칠 안에 저절로 오른다. infection sign(감염 징후)를 보며 다시 잰다.;A17 Application

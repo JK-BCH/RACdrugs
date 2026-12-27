@@ -1,0 +1,20 @@
+PPHN에서 hypoxemia(저산소혈증)이 생기는 핵심 경로는?;출생 뒤에도 PVR이 떨어지지 않아 foramen ovale(난원공)과 ductus arteriosus(동맥관)에서 피가 우좌로 흘러 폐를 건너뛴다.;A23 Recall
+전환 실패의 세 유형과 대표 원인은?;적응 failure(부전)(MAS, 폐렴, RDS), 발달 이상(특발성, ACDMPV), hypoplasia(저형성)(CDH, 양수과소).;A23 Recall
+iNO에 덜 반응할 것으로 예상하는 유형은? 그 이유는?;발달 이상과 hypoplasia(저형성). 혈관이 고정되어 있거나 수가 적어 수축만 풀어서는 저항이 충분히 떨어지지 않는다.;A23 Analysis
+의미 있는 전·후 ductus arteriosus(동맥관) 차의 기준은?;SpO2 차이 5–10% 초과 또는 PaO2 차이 10–20 mmHg.;A23 Recall
+손과 발의 SpO2가 모두 82%로 같다. PPHN을 배제할 수 있나?;배제할 수 없다. shunt(단락)이 주로 foramen ovale(난원공)에서 생기면 차이가 없다. echocardiography(심초음파)로 확인한다.;A23 Application
+PFO는 좌우, PDA는 우좌로 흐른다. 무엇을 뜻하나?;left ventricular failure(좌심실 부전)이나 pulmonary venous hypertension(폐정맥 고혈압). pulmonary vascular dilator(폐혈관 확장제)가 pulmonary edema(폐부종)을 만들 수 있어 cardiac function(심기능) 지지를 먼저 한다.;A23 Analysis
+OI의 계산식은?;mean airway pressure, cmH2O(평균기도압) × FiO2 × 100 ÷ PaO2(mmHg). 높을수록 나쁘다.;A23 Recall
+mean airway pressure(평균기도압) 16, FiO2 1.0, PaO2 50 mmHg의 OI와 다음 판단은?;32. iNO recommendation criteria(권고 기준)인 25를 넘는다. 폐 모집과 echocardiography(심초음파)를 확인하고 iNO를 시작하며 ECMO 병원과 연락한다.;A23 Application
+PPHN의 preductal(전동맥관) SpO2 목표는?;EPPVDN 91–95%, 미국 병원 지침 92–97%. 만삭에서 목표를 정한 randomized trial(무작위시험)은 없고 100%는 목표가 아니다.;A23 Recall
+iNO를 시작하기 전에 폐를 먼저 펴야 하는 이유는?;iNO는 환기되는 폐포 옆 혈관에 작용한다. 폐가 허탈하면 약이 닿지 않는다. X선에서 뒤쪽 rib(갈비뼈) 8–9개를 본다.;A23 Analysis
+PPHN에서 surfactant가 도움이 되는 경우와 아닌 경우는?;RDS, MAS, pneumonia(폐렴) 같은 lung parenchymal disease(폐실질 질환)에서 도움이 된다. idiopathic(특발성) PPHN에는 이득을 기대하기 어렵다.;A23 Recall
+right-to-left shunt(우좌 단락)을 뒤집으려고 혈압을 정상보다 높게 올려야 하나?;아니다. 이제 표준이 아니다. 정상 범위의 혈압과 perfusion(관류)를 목표로 하고 소변, lactate(젖산), echocardiography(심초음파)를 본다.;A23 Application
+iNO의 starting dose(시작 용량)과 반응의 정의는?;20 ppm. 30–60분 안에 PaO2나 P/F 비가 20 mmHg 이상 오르면 반응이다.;A23 Recall
+iNO의 절대 contraindication(금기) 세 가지는?;우좌 ductus arteriosus(동맥관)에 systemic blood flow(전신 혈류)를 기대는 heart disease(심장병), 심한 left ventricular failure(좌심실 부전), 심한 congenital(선천) 메트헤모글로빈혈증.;A23 Recall
+NINOS와 CINRGI에서 iNO가 바꾼 결과와 바꾸지 못한 결과는?;ECMO를 줄였다. 사망은 차이가 없었다. Cochrane의 사망 또는 ECMO NNTB는 5.3이다.;A23 Recall
+미숙아에게 BPD를 막으려고 iNO를 일상으로 쓰나?;쓰지 않는다. 17개 RCT에서 사망 또는 BPD가 유의하게 줄지 않았다. PPHN 생리가 뚜렷할 때의 선택적 사용은 단체마다 의견이 다르다.;A23 Application
+iNO에 반응하지 않는 아기에서 먼저 볼 것은?;iNO 전달, 관 위치, pneumothorax(기흉), lung volume(폐 부피). 그다음 echocardiography(심초음파)를 다시 해 ventricular function(심실 기능)과 놓친 heart disease(심장병)을 찾는다.;A23 Application
+sildenafil과 milrinone을 고르는 기준은?;혈압과 ventricular function(심실 기능)이 좋으면 sildenafil, left ventricular failure(좌심실 부전)이 있고 혈압이 유지되면 milrinone. 둘 다 hypotension(저혈압)을 만들 수 있다.;A23 Analysis
+ECMO를 고려하는 OI는?;최적 치료에도 40 이상이 4시간 이어지거나 20 초과가 24시간 이어질 때(병원 지침). UK 시험의 등록 기준도 40 이상이다.;A23 Recall
+term infant(만삭아)가 iNO에 잠깐 반응했다가 다시 나빠진다. 폐와 cardiac structure(심장 구조)는 정상이다. 무엇을 의심하나?;ACDMPV. FOXF1을 포함한 genetic testing(유전자 검사)와 lung biopsy(폐생검)을 의논한다. lesion(병변)이 고르지 않아 biopsy(생검) 한 조각은 음성일 수 있다.;A23 Application

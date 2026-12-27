@@ -1,0 +1,20 @@
+열을 잃는 네 가지 길은?;evaporation(증발), conduction(전도), convection(대류), 복사;A04 Recall
+humidity(습도)가 낮은 환경에서 가장 미숙한 아기가 열을 가장 많이 잃는 길은?;evaporation(증발). 더 자란 아기는 복사와 convection(대류)의 몫이 크다.;A04 Recall
+신생아가 떨지 않고 열을 만드는 방법은?;brown fat(갈색지방)이 fatty acid(지방산)과 glucose(포도당)을 태워 바로 열을 낸다(비떨림 열생산). 산소가 필요하다.;A04 Recall
+thermoneutral environment(중성온도 환경)의 뜻은?;정상 body temperature(체온)을 지키면서 에너지와 산소를 가장 적게 쓰는 환경;A04 Recall
+admission temperature(입원 체온)과 나쁜 결과의 관계는 어떤 모양이고 가장 좋은 구간은?;U자. 33주 미만에서 36.5–37.2 °C(캐나다 자료);A04 Recall
+hypothermia(저체온)과 사망의 OR가 2.02에서 adjustment(보정) 뒤 1.55로 준 것은 무엇을 뜻하는가?;더 아픈 아기가 더 차가워지는 몫이 섞여 있다. observational study(관찰연구)라 원인이라고 쓰지 않는다.;A04 Analysis
+30주 아기가 태어난다. hypothermia(저체온)을 막는 기본 준비는?;delivery room(분만실) 23 °C 이상, 비닐로 감싸고 머리 덮기, 복사 가온기. hyperthermia(고체온)이 되지 않는지 계속 잰다.;A04 Application
+25주 아기의 skin water loss(피부 수분 손실)은 term infant(만삭아)의 몇 배인가?;15배. 넓은 surface area(표면적), 미숙한 skin barrier(피부 장벽), 많은 skin blood flow(피부 혈류) 때문이다.;A04 Recall
+incubator humidity(보육기 습도)를 계속 90%로 두지 않는 이유는?;water loss(수분 손실)은 줄지만 감염이 는다(RR 1.26). BPD와 사망은 차이가 없었다.;A04 Analysis
+term infant(만삭아)가 첫 며칠에 잃는 체중과 그 정체는?;5–10%. 주로 extracellular fluid(세포외액)의 물이다.;A04 Recall
+preterm infant(조산아)에게 물을 적게 준 시험들의 결과는?;체중은 더 줄고 PDA와 NEC가 적었다. BPD, cerebral hemorrhage(뇌출혈), 사망은 유의하지 않았다.;A04 Recall
+체중이 많이 줄고 sodium(나트륨)이 높다. 무엇이 문제인가?;물이 모자란다. humidity(습도)를 확인하고 수액을 늘린다.;A04 Application
+26주 아기의 3일째 sodium(나트륨)이 130 미만이고 체중이 늘었다. 원인과 대응은?;물이 많다. 나트륨을 더 주기보다 수액을 줄인다.;A04 Application
+preterm infant(조산아)가 둘째 주에 hyponatremia(저나트륨혈증)에 잘 빠지는 이유는?;renal tubule(세뇨관)이 미숙해 소변으로 sodium(나트륨)을 잃고 breast milk(모유)의 나트륨이 모자라기 때문이다.;A04 Analysis
+고나트륨 dehydration(탈수)를 고치는 속도는?;시간당 0.5 mEq/L 이하. 더 빨리 내린 군에서 사망이나 seizure(경련)이 많았다.;A04 Application
+비핍뇨성 hyperkalemia, NOHK(고칼륨혈증)의 정의는?;생후 72시간 안에 소변이 시간당 1 mL/kg 이상이면서 potassium(칼륨)이 7 mmol/L 이상인 것;A04 Recall
+hyperkalemia(고칼륨혈증)에서 calcium과 salbutamol의 역할은 어떻게 다른가?;calcium은 myocardium(심근)을 보호하고 potassium(칼륨)을 낮추지 않는다. salbutamol은 칼륨을 세포 안으로 넣는다.;A04 Analysis
+이른 hypocalcemia(저칼슘혈증)과 늦은 저칼슘혈증을 나누는 때는?;72시간. 이른 쪽은 흔하고 증상이 적다. 늦은 쪽은 드물고 증상이 많다.;A04 Recall
+amino acid(아미노산)을 일찍 주기 시작한 preterm infant(조산아)에서 인이 떨어지는 이유는?;자라는 세포가 인을 끌어 쓴다. 인을 함께 주지 않으면 떨어진다.;A04 Analysis
+산모가 MgSO4를 맞은 preterm infant(조산아)의 첫 parenteral nutrition(정맥영양)에서 조심할 것은?;magnesium(마그네슘)이 이미 높다. 바로 넣지 않고 수치를 본다.;A04 Application

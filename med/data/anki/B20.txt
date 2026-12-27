@@ -1,0 +1,20 @@
+우심실이 잘 견디는 부하와 못 견디는 부하는?;increase in volume(용적 증가)는 잘 견디고, 압력이 갑자기 오르는 것은 못 견딘다. 벽이 얇고 저항이 낮은 pulmonary circulation(폐순환)을 맡기 때문이다.;B20 Recall
+precapillary(전모세혈관성) PH의 hemodynamics(혈역학) 정의는?;mPAP 20 mmHg 초과, PAWP 15 mmHg 이하, PVR 2 WU 초과.;B20 Recall
+PVR과 PAC의 계산식은?;PVR = (mPAP − PAWP) ÷ CO. PAC = SV ÷ pulmonary artery pulse pressure(폐동맥 맥압). PAC는 실제 compliance(순응도)를 크게 잡는다.;B20 Recall
+RC 시간이 거의 일정하면 초기 pulmonary vascular disease(폐혈관 질환)에서 무엇이 먼저 크게 변하나?;compliance(순응도)다. PVR이 2에서 4 WU로 오르면 PAC가 절반이 되고, 10에서 12로 오르면 조금만 준다.;B20 Analysis
+Ees와 Ea는 각각 무엇을 나타내나?;Ees는 부하의 영향이 적은 contractility(수축력), Ea는 pulmonary artery(폐동맥) 쪽 부하를 합친 값(수축기말 압력 ÷ SV)이다.;B20 Recall
+단일박동법에서 Ees를 구하는 식은?;(Pmax − 수축기말 압력) ÷ SV. Pmax는 등용성 구간에 사인파를 맞추어 추정한다.;B20 Recall
+end-systolic pressure(수축기말 압력) 자리에 mPAP를 넣으면 Ees/Ea는 어떻게 되나?;Ea는 낮고 Ees는 높아져 비율이 커진다. 14절 예제에서 0.71이 1.6이 된다.;B20 Analysis
+efficiency(효율)이 가장 좋은 Ees/Ea는?;1.5–2.0. 좌심실에서 Ea ÷ Ees로 쓰는 0.5가 여기서는 2다.;B20 Recall
+Ees/Ea 문턱으로 보고된 네 값은?;0.805, 0.70, 0.68(동물), 0.65. 대상, 방법, outcome variable(결과변수)가 달라 하나로 합치지 않는다.;B20 Recall
+우심실 적응에서 부적응으로 가는 순서는?;increase in contractility(수축력 증가)와 비후, reserve(예비력) 소진, 확장, tricuspid regurgitation(삼첨판 역류), 심실 상호의존, 저심박출량과 venous congestion(정맥 울혈).;B20 Recall
+PH에서 septum(중격)이 왼쪽으로 밀리는 까닭은?;right ventricular contraction(우심실 수축)이 길어져 좌심실이 이완을 시작한 뒤에도 이어진다. 최대 단축이 약 94 ms 늦었다.;B20 Analysis
+우심실 Eed를 올리는 두 가지는?;extracellular space(세포 밖)의 fibrosis(섬유화)와 cardiomyocyte(심근세포) 자체의 변화(비대, titin 인산화 감소).;B20 Recall
+TAPSE/PASP 0.31은 무엇을 가른 값인가?;PAH·CTEPH 52명에서 Ees/Ea 0.805 미만을 sensitivity(민감도) 87.5%, specificity(특이도) 75.9%로 구분했다. 소아에 그대로 쓰지 않는다.;B20 Recall
+V0가 0보다 크면 SV/ESV는 Ees/Ea와 비교해 어떤가?;작게 나온다. SV/ESV는 V0를 0으로 둔 값이고 EF ÷ (1 − EF)와 같다.;B20 Analysis
+PH에서 우관상동맥의 systolic blood flow(수축기 혈류)가 주는 까닭과 대처는?;right ventricular pressure(우심실압)이 높아 systolic perfusion(수축기 관류)가 막힌다. systemic blood pressure(체순환 혈압)을 지켜 관류압을 유지한다.;B20 Application
+acute load(급성 부하)에 우심실이 약한 까닭은?;두꺼워질 시간이 없다. pig embolus(돼지 색전)에서 Ees는 1.01에서 2.35로 오른 뒤 더 오르지 못하고 심실이 늘어났다.;B20 Analysis
+치료 뒤 PVR이 내렸다. 우심실도 좋아졌다고 보나?;아니다. PVR이 내린 PAH 환자의 25%에서 right ventricular function(우심실 기능)이 나빠졌다. EF와 용적을 다시 잰다.;B20 Application
+afterload(후부하)를 낮춘 뒤 Ees도 내렸다. 나쁜 신호인가?;그것만으로는 아니다. Ea와 함께 내릴 수 있다. 비율, 용적, cardiac output(심박출량)을 함께 본다.;B20 Analysis
+개와 pig(돼지)에서 dobutamine과 norepinephrine은 어떻게 달랐나?;비율을 뚜렷이 올린 것은 dobutamine이다. norepinephrine은 혈압을 지켰다. 사람의 survival evidence(생존 근거)가 아니다.;B20 Application
+Pmax 130, end-systolic pressure(수축기말 압력) 76 mmHg, SV 50 mL이면 Ees/Ea는?;Ees 54 ÷ 50 = 1.08, Ea 76 ÷ 50 = 1.52, 비율 0.71. SV는 약분되어 130 ÷ 76 − 1과 같다.;B20 Application

@@ -1,0 +1,20 @@
+ventricular myocardium action potential(심실근 활동전위) 0단계를 만드는 ion(이온)과 통로는?;sodium influx(나트륨 유입), Nav1.5(SCN5A);B05 Recall
+plateau phase(고원기)(2단계)에 흐르는 두 방향의 current(전류)는?;calcium influx(칼슘 유입)(Cav1.2)과 potassium(칼륨) 유출이 균형을 이룬다.;B05 Recall
+mature ventricular myocardium(성숙 심실근)의 resting membrane potential(안정막전위)와 이를 유지하는 current(전류)는?;약 −85 mV, IK1(Kir2.1, Kir2.2);B05 Recall
+마우스의 action potential outcome(활동전위 결과)를 사람에게 바로 옮기기 어려운 까닭은?;mouse ventricular myocardium(마우스 심실근)에는 뚜렷한 plateau phase(고원기)가 없다.;B05 Application
+CICR을 한 문장으로 설명하면?;L형 통로로 들어온 적은 칼슘이 RyR2를 열어 SR에서 훨씬 많은 칼슘이 나오는 과정이다.;B05 Recall
+한 beat(박동)에 SR 칼슘의 어느 정도가 나오나?;약 50%;B05 Recall
+CICR이 양의 되먹임인데도 SR이 한꺼번에 비지 않는 까닭은?;방출이 자리마다 따로 일어나 옆자리를 켜지 않는다. 켜지는 spark(스파크) 수가 L형 current(전류)에 맞춰 늘어난다.;B05 Analysis
+myocardium(심근)은 바깥 칼슘을 없애면 수축하지 못하고 skeletal muscle(골격근)은 수축한다. 까닭은?;심근은 들어온 칼슘이 RyR2를 연다. 골격근은 L형 통로가 RyR1을 기계적으로 연다.;B05 Application
+diastole(이완기)에 칼슘을 치우는 두 주된 단백은?;SERCA2a(SR로)와 NCX(세포 밖으로);B05 Recall
+PLN이 인산화되면 SERCA는 어떻게 되나?;억제가 풀려 calcium affinity(칼슘 친화도)가 오르고 SR로 더 빨리 퍼 올린다.;B05 Recall
+RyR만 더 잘 열리게 하면 increase in contractility(수축력 증가)가 오래가지 않는 까닭은?;커진 change in calcium(칼슘 변화)가 NCX로 칼슘을 많이 내보내 SR 칼슘이 줄기 때문이다.;B05 Analysis
+SR leak(누출)이 arrhythmia(부정맥)으로 이어지는 길은?;칼슘 파동 → NCX가 양전하를 들임 → 지연 afterdepolarization(후탈분극);B05 Application
+β1 수용체에서 PKA까지의 순서는?;Gs → adenylyl cyclase → cAMP → PKA;B05 Recall
+β 자극이 이완을 빠르게 하는 두 target(표적)은?;PLN(SERCA 억제 해제)과 troponin(트로포닌) I(칼슘 친화도 감소);B05 Application
+PKA가 Cav1.2의 calcium influx(칼슘 유입)을 늘릴 때 인산화하는 억제 단백은?;Rad;B05 Recall
+neonatal(신생) 포유류 myocardium(심근)과 adult myocardium(성체 심근)에서 CICR이 change in calcium(칼슘 변화)에 차지하는 몫은?;신생 약 40%, adult(성체) 약 70–90%;B05 Recall
+neonatal rabbit myocardium(신생 토끼 심근)에서 SR을 비워도 전기 자극 수축이 거의 그대로다. 해석은?;SR은 칼슘을 담고 있지만 수축은 주로 cell membrane(세포막)으로 들어온 칼슘에 기댄다.;B05 Analysis
+neonatal echocardiographic study(신생아 심초음파 연구)에서 기저 수축 상태와 afterload sensitivity(후부하 민감도)는 소아와 비교해 어떤가?;기저 수축 상태는 높고 afterload(후부하)에 더 민감하다.;B05 Application
+infant cardiac surgery(영아 심장 수술) 뒤 칼슘 정주가 많았던 군에서 survival rate(생존율)이 낮았다. 바로 칼슘이 해롭다고 결론 내릴 수 없는 까닭은?;관찰 연구라서 더 아픈 아기가 칼슘을 더 받았을 수 있다.;B05 Analysis
+perinatal period(주산기)에 올라 SERCA 발현과 myocardial maturation(심근 성숙)을 돕는 hormone(호르몬)은?;thyroid hormone(갑상선 호르몬) T3;B05 Recall

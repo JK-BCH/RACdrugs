@@ -1,0 +1,20 @@
+Berlin 정의에서 mild(경증), moderate(중등증), 중증의 P/F 범위는?;경증 200 초과 300 이하, 중등증 100 초과 200 이하, 중증 100 이하(PEEP 5 cmH2O 이상에서);B12 Recall
+Global 정의가 새로 받아들인 것 세 가지는?;HFNO 30 L/min 이상의 비삽관 환자, SpO2/FiO2 315 이하(SpO2 97% 이하일 때), lung ultrasound(폐 초음파);B12 Recall
+SpO2 99%인 환자에게 S/F를 쓰지 않는 까닭은?;oxygen dissociation curve(산소해리곡선)이 평평한 구간이라 PaO2가 크게 달라도 SpO2는 거의 같다.;B12 Analysis
+PALICC-2에서 삽관한 소아의 diagnostic criteria(진단 기준)과 severe criteria(중증 기준)은(OI)?;진단은 OI 4 이상, 중증은 진단 4시간 이상 뒤 OI 16 이상;B12 Recall
+mean airway pressure(평균기도압) 16, FiO2 0.6, PaO2 60 mmHg이면 OI는?;16 × 0.6 × 100 ÷ 60 = 16;B12 Application
+직접 lung injury(폐손상)과 간접 폐손상에서 상대적으로 높은 plasma biomarker(혈장 표지자)는?;직접은 SP-D(상피), 간접은 Ang-2(내피);B12 Recall
+삼출기 DAD의 특징적인 tissue findings(조직 소견)은?;hyaline membrane(유리막). edema(부종), neutrophil(호중구), fibrin(섬유소)도 보인다.;B12 Recall
+임상 ARDS로 부검한 환자에서 DAD는 얼마나 있었고 무엇을 뜻하나?;45%. clinical diagnosis(임상 진단)과 tissue findings(조직 소견)은 같은 말이 아니다.;B12 Analysis
+사람 ARDS의 electron microscopy(전자현미경)에서 epithelium(상피)와 endothelium(내피)는 어떻게 다르게 보였나?;AT1 상피는 떨어져 basement membrane(기저막)이 드러났고 내피는 대부분 이어져 있었다.;B12 Recall
+ARDS가 있는 sepsis patient(패혈증 환자)에서 AM의 efferocytosis는 어떻게 달랐나?;7.6%로, ARDS가 없는 환자의 22.7%보다 낮았다.;B12 Recall
+AM의 inflammatory gene(염증 유전자) 묶음이 첫날 높은 것과 8일째 높은 것은 각각 어떤 경과와 이어졌나?;첫날은 살아서 respiratory system(호흡기)를 뗀 경과, 8일째는 사망했거나 호흡기를 떼지 못한 경과;B12 Analysis
+ARDS에서 FiO2를 올려도 PaO2가 잘 오르지 않는 까닭은?;shunt(단락)을 지난 피는 alveolar air(폐포 공기)를 만나지 못하기 때문이다. 폐포를 다시 열어야 한다.;B12 Analysis
+dead space(사강) 분율이 0.05 오를 때 death odds ratio(사망 교차비)는?;1.45(환자 179명의 연구);B12 Recall
+과염증형 ARDS의 특징은?;IL-6, IL-8, sTNFR1이 높고 bicarbonate가 낮다. vasopressor(승압제)와 sepsis(패혈증)이 많고 mortality(사망률)이 높다.;B12 Recall
+HARP-2의 아형 분석으로 과염증형에 simvastatin을 권할 수 있나?;아니다. 이차 분석이고 사망의 interaction(상호작용) 검정이 p = 0.14로 유의하지 않았다.;B12 Analysis
+급성 저산소성 respiratory failure(호흡부전)으로 숨진 환자 중 oxygenation(산소화)나 ventilation(환기)를 더 유지할 수 없던 비율은?;2%. sepsis(패혈증)과 lung dysfunction(폐 기능부전)이 가장 흔한 사인이었다.;B12 Recall
+ARMA에서 비교한 tidal volume(일회환기량)과 mortality(사망률)은?;예측체중 kg당 6 대 12 mL, 사망 31.0 대 39.8%;B12 Recall
+성인에서 엎드린 자세의 대상과 한 번의 시간은(PROSEVA)?;P/F 150 미만의 intubation patient(삽관 환자), 한 번에 16시간 이상;B12 Application
+소아의 엎드린 자세를 본 PROSpect의 결과는?;respiratory system(호흡기) 없는 날에 차이가 없었고 기도 막힘과 욕창이 더 많았다.;B12 Recall
+초기 중증 ARDS의 neuromuscular blocker(근이완제)에 대한 미국과 유럽 지침은 어떻게 다른가?;ATS 2024는 조건부로 제안하고 ESICM 2023은 일상 사용을 권하지 않는다.;B12 Analysis

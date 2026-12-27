@@ -1,0 +1,20 @@
+CPAP이 폐에 하는 일 세 가지는?;end-expiratory alveolar collapse(호기말 폐포 허탈)을 막아 FRC를 유지하고, upper airway collapse(상기도 허탈)을 줄이고, chest wall(흉벽)을 안정시켜 work of breathing(호흡일)을 줄인다. 숨을 대신 쉬어 주지는 않는다.;A20 Recall
+유럽 RDS 지침의 CPAP 시작 압력과 흔히 쓰는 범위는?;6–8 cmH2O로 시작, 흔히 5–9 cmH2O.;A20 Recall
+COIN 시험에서 CPAP군의 이득과 대가는?;사망 또는 BPD는 33.9% 대 38.9%로 유의하지 않았다. 46%가 5일 안에 삽관했고 pneumothorax(기흉)이 9% 대 3%로 많았다.;A20 Analysis
+2024 review article(종설)이 적은 NIPPV의 PIP, PEEP, 횟수는?;PIP 15–22, PEEP 5–8 cmH2O, 분당 20–50회.;A20 Recall
+PIP 20, PEEP 6, 분당 30회, inspiration(흡기) 0.5초인 NIPPV의 MAP는? 이 값이 왜 중요한가?;6 + 14 × 1/4 = 9.5 cmH2O. CPAP 6과 비교하면 MAP부터 달라, 효과가 방식 때문인지 압력 때문인지 나누기 어렵다.;A20 Analysis
+HFNC의 주된 작용과 flow rate(유량) 범위는?;데우고 가습한 가스와 비인두 dead space(사강)의 CO2 씻어 내기. 2–8 L/min. 생긴 압력은 재지 못한다.;A20 Recall
+HFNC를 첫 보조로 쓰려면 병원에 무엇이 있어야 하나?;CPAP이나 NIPPV로 바로 올릴 수 있는 여건. 유럽 지침은 이 조건에서만 일부 아기의 대안으로 둔다.;A20 Application
+HIPSTER에서 HFNC의 treatment failure(치료 실패)는 많은데 삽관율은 비슷했던 이유는?;실패 25.5% 대 13.3%였지만, HFNC가 실패하면 CPAP으로 구할 수 있었다. intubation(삽관)은 15.5% 대 11.5%로 유의하지 않았다.;A20 Analysis
+NHFOV의 시작 설정은 Li 2025와 NASONE에서 어떻게 다른가?;frequency(빈도)는 둘 다 10 Hz. MAP는 6 대 10 cmH2O, 진폭은 15 대 25 cmH2O.;A20 Recall
+NIV-NAVA를 쓰지 못하는 경우 세 가지는?;해부학적 이상, neuromuscular blocker(근이완제)나 깊은 sedation(진정), phrenic nerve injury(횡격막신경 손상).;A20 Recall
+26주 아기가 CPAP 7 cmH2O에서 FiO2 0.36이고 spontaneous breathing(자발호흡)이 좋다. RDS다. 다음은?;CPAP을 유지한 채 LISA로 surfactant를 준다. 0.30 초과는 surfactant의 문턱이지 intubation criteria(삽관 기준)이 아니다.;A20 Application
+noninvasive support(비침습 보조)의 실패를 보는 네 갈래는?;elevation in oxygen requirement(산소 요구 상승), respiratory acidosis(호흡성 산증), 반복되는 apnea(무호흡), emergency intubation(응급 삽관)이 필요한 상태.;A20 Recall
+CPAP에 실패한 25–28주 아기의 사망 또는 BPD가 39%, 성공한 아기가 20%다. 실패가 BPD를 일으킨다고 말할 수 있나?;없다. 더 아픈 아기가 실패한다. 관찰 자료의 association(연관)이다.;A20 Analysis
+CPAP 중인 아기가 갑자기 나빠졌고 한쪽 breath sounds(호흡음)이 작다. 먼저 할 일은?;pneumothorax(기흉)을 찾는다. transillumination(투과조명)과 ultrasound(초음파)나 X선. 압력을 올리는 것은 그다음이다.;A20 Application
+LISA를 하던 중 apnea(무호흡)과 bradycardia(서맥)이 왔다. 어떻게 하나?;관을 빼고 positive pressure ventilation(양압환기)를 준다. 무호흡이 이어지면 삽관해서 surfactant를 준다.;A20 Application
+NASONE에서 extubation(발관) 준비의 조건은?;caffeine 부하, pH 7.20 초과, PaCO2 60 mmHg 이하, MAP 7–8(고빈도는 8–9) cmH2O, FiO2 0.30 이하, 충분한 spontaneous breathing(자발호흡).;A20 Recall
+28주 미만의 extubation(발관) 뒤 CPAP 압력을 비교한 ÉCLAT의 결과는?;9–11 cmH2O가 6–8보다 실패가 적었다(35% 대 57%). pneumothorax(기흉)은 군마다 1명이지만 138명이라 드문 해를 판단하기 어렵다.;A20 Application
+extubation(발관) 뒤 NIPPV는 무엇을 줄이고 무엇은 줄이지 못했나?;extubation failure(발관 실패)를 줄였다(RR 0.75). chronic lung disease(만성폐질환)은 유의하게 줄지 않았다(RR 0.93, 0.84–1.05).;A20 Analysis
+Tang 2015의 CPAP weaning(이탈) 조건에서 압력, FiO2, respiratory rate(호흡수)는?;5 cmH2O 이하, 0.25 이하이고 오르지 않음, 60회 이하. 12시간 동안 안정해야 한다.;A20 Recall
+CPAP의 코 손상을 줄인 방법 두 가지는?;하이드로콜로이드 드레싱(RR 0.40)과 프롱 대신 코 마스크(RR 0.62).;A20 Recall

@@ -1,0 +1,20 @@
+apnea of prematurity(미숙아 무호흡)의 흔한 기준은?;20초 이상 멈추거나, 더 짧아도 bradycardia(서맥)이나 decline in oxygen saturation(산소포화도 저하)가 함께 있는 것.;A09 Recall
+가슴은 움직이는데 코 airflow(기류)가 없으면 어떤 무호흡인가?;obstructive apnea(폐쇄성 무호흡). upper airway(상기도)가 막혔다.;A09 Recall
+impedance monitor(모니터)가 놓치기 쉬운 apnea(무호흡)과 그 이유는?;obstructive apnea(폐쇄성 무호흡). 가슴이 움직이면 숨을 쉰다고 읽는다.;A09 Application
+periodic breathing(주기호흡)이 평소보다 갑자기 늘면 무엇을 생각하나?;sepsis(패혈증)이나 NEC. 늘지 않았다고 배제하지는 못한다.;A09 Application
+미숙아가 hypoxia(저산소)에 보이는 두 단계 반응은?;잠깐 ventilation(환기)가 늘었다가 중추 억제로 환기가 준다.;A09 Recall
+peripheral chemoreceptor(말초 화학수용기)가 중추보다 먼저 성숙하면 왜 periodic breathing(주기호흡)이 도나?;말초가 예민하게 숨을 늘려 CO2가 떨어지고, CO2가 떨어지면 숨이 멈춘다.;A09 Analysis
+gestation(재태) 28주 미만과 34주에서 apnea(무호흡)의 frequency(빈도)는?;28주 미만은 거의 모두, 34주는 약 20%.;A09 Recall
+apnea(무호흡)은 대개 언제 없어지나?;correction(교정) 34–36주. 아주 일찍 태어나면 43–44주까지 간다.;A09 Recall
+AOP로 보기 어려운 시작 시기 두 가지는?;생후 첫날, 그리고 잘 지내다가 생후 14일이 지난 뒤.;A09 Application
+apnea(무호흡)이 있는 미숙아에게 위산억제제를 쓰지 않는 이유는?;역류가 무호흡과 이어지는 일은 드물고, 위산억제는 NEC·sepsis(패혈증)·사망과 association(연관)이 있다.;A09 Analysis
+ductus arteriosus(동맥관)을 열어 두는 약 가운데 apnea(무호흡)을 일으키는 것은?;PGE1;A09 Recall
+caffeine이 호흡을 자극하는 기전은?;adenosine A1과 A2A 수용체를 막아 respiratory center(호흡중추)의 억제를 푼다.;A09 Recall
+CPAP이 central(중추성)보다 obstructive(폐쇄성)·혼합성 apnea(무호흡)에 맞는 이유는?;upper airway(상기도)를 받쳐 열고 FRC를 높이지만 중추의 respiratory signal(호흡 신호)를 만들지는 않는다.;A09 Analysis
+caffeine citrate의 부하와 maintenance dose(유지 용량)은?;부하 20 mg/kg, 유지 5–10 mg/kg/일(FDA 라벨은 5 mg/kg/일).;A09 Recall
+CAP 시험의 primary outcome(1차 결과)와 값은?;correction(교정) 18–21개월의 사망 또는 neurodevelopmental impairment(신경발달장애). 40.2% vs 46.2%, OR 0.77.;A09 Recall
+CAP의 11세 추적에서 유의했던 것과 유의하지 않았던 것은?;합친 기능 장애는 유의하지 않았고 motor impairment(운동 장애)는 줄었다(OR 0.66).;A09 Analysis
+MoCHA에서 caffeine 연장은 무엇을 바꾸었고 무엇을 바꾸지 못했나?;apnea(무호흡)은 일찍 없어졌지만 퇴원까지의 일수는 줄지 않았다.;A09 Analysis
+caffeine을 끊은 날 바로 퇴원시키지 않는 이유는?;끊고도 5–10일 동안 약이 남아 apnea(무호흡)을 가릴 수 있다.;A09 Application
+퇴원 전 apnea(무호흡) 없는 기간은 흔히 며칠이고, 누구에게 더 길게 잡나?;흔히 5–7일. gestation(재태) 30주 이하이거나 correction(교정) 36주 뒤에도 무호흡이 있던 아기.;A09 Application
+COT 사후 분석에서 늦은 사망·장애와 연관된 hypoxia(저산소)는?;1분 이상 이어진 저산소. association(연관)이고 causation(인과)를 보인 것은 아니다.;A09 Analysis

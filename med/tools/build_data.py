@@ -2,6 +2,7 @@
 """syllabus.md + anki/*.txt + cards/*.md + textbook/*.md + exams/bank_*.md -> data/decks.json
 
 대시보드(index.html)가 읽는 단일 데이터 파일을 만든다. 내용을 고치면 다시 돌린다.
+영어 병기본(data/text, data/cards, data/anki)도 여기서 만든다. 원본 폴더에는 한국어만 둔다.
 
     D:/RAC/.venv/Scripts/python.exe tools/build_data.py
 """
@@ -10,6 +11,8 @@ import json
 import pathlib
 import re
 import sys
+
+from bilingual import Glosser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ANKI = ROOT / "anki"
@@ -150,8 +153,40 @@ def parse_bank(path, stage=""):
     return items
 
 
+def write(folder, name, text):
+    path = OUT.parent / folder / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8", newline="\n")
+    return path.relative_to(ROOT).as_posix()
+
+
+def gloss_deck(g, deck, cards):
+    """덱 요약, 카드, Anki 파일, 덱 문서에 영어를 붙인다."""
+    cid = deck["id"]
+    for c in cards:
+        seen = set()
+        for side in ("front", "back"):
+            new = g.text(c[side], cid, seen)
+            if new.count(";") != c[side].count(";"):
+                sys.exit(f"{c['id']}: 병기에 ';'가 들어갔다")
+            c[side] = new
+    deck["title"] = g.title(deck["title"], cid)
+    deck["summary"] = g.markdown(deck["summary"], cid)
+    tags = [x.split(";")[2] for x in (ANKI / f"{cid}.txt").read_text(encoding="utf-8").splitlines() if x.strip()]
+    write("anki", f"{cid}.txt", "".join(f"{c['front']};{c['back']};{t}\n" for c, t in zip(cards, tags)))
+    deck["md"] = write("cards", f"{cid}.md", g.markdown((CARDS / f"{cid}.md").read_text(encoding="utf-8"), cid))
+
+
+def gloss_question(g, q):
+    q["title"] = g.title(q["title"], q["deck"])
+    q["stem"] = g.text(q["stem"], q["deck"])
+    q["options"] = [g.text(o, q["deck"]) for o in q["options"]]
+    q["expl"] = g.text(q["expl"], q["deck"])
+
+
 def main():
     chapters, stages = load_syllabus()
+    g = Glosser()
     by_id = {c["id"]: c for c in chapters}
     for folder, pattern in ((ANKI, "*.txt"), (EXAMS, "bank_*.md"), (TEXTBOOK, "*.md")):
         for p in folder.glob(pattern):
@@ -167,15 +202,22 @@ def main():
         if has_deck:
             deck = parse_deck(ch)
             deck_cards = parse_cards(ch)
+            gloss_deck(g, deck, deck_cards)
             deck["n"] = len(deck_cards)
             decks.append(deck)
             cards.extend(deck_cards)
-        textbooks.append({"id": cid, "title": ch["title"], "stage": ch["stage"],
-                          "path": f"textbook/{cid}.md" if has_text else None,
+        if has_text:
+            text = (TEXTBOOK / f"{cid}.md").read_text(encoding="utf-8")
+            text_path = write("text", f"{cid}.md", g.markdown(text, cid))
+        textbooks.append({"id": cid, "title": g.title(ch["title"], cid), "stage": ch["stage"],
+                          "path": text_path if has_text else None,
                           "decks": [cid] if has_deck else []})
         bank_path = EXAMS / f"bank_{cid}.md"
         if bank_path.exists():
-            bank.extend(parse_bank(bank_path, ch["stage"]))
+            questions = parse_bank(bank_path, ch["stage"])
+            for q in questions:
+                gloss_question(g, q)
+            bank.extend(questions)
     ids = [b["id"] for b in bank]
     if len(ids) != len(set(ids)):
         sys.exit("duplicate bank id")

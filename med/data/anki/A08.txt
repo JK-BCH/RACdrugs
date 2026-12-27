@@ -1,0 +1,20 @@
+출생 무렵 fetal lung fluid(폐액)이 빠지는 세 가지 힘은?;labor(진통) 중 uterine contraction(자궁 수축)에 따른 압력, 아드레날린이 켠 ENaC의 sodium absorption(나트륨 흡수), inspiration(들숨)이 만드는 transpulmonary pressure(경폐압);A08 Recall
+labor(진통) 전 cesarean section(제왕절개)로 태어난 아기에게 fetal lung fluid(폐액)이 더 많은 이유는?;uterine contraction(자궁 수축)으로 기관을 거쳐 빠지는 단계가 없고, 진통 때의 아드레날린 급증도 약하다.;A08 Application
+fetal lung fluid(폐액) 제거에서 PEEP이 하는 일은?;interstitium(간질)로 나간 물이 expiration(날숨) 때 기도로 되돌아오는 것을 막아 FRC를 지킨다.;A08 Application
+반복 elective cesarean section(선택 제왕절개) 뒤 TTN incidence(발생률)은 37주와 39주에 각각 얼마였나(Tita 2009)?;37주 4.8%, 39주 2.7%. observational study(관찰 연구)다.;A08 Recall
+TTN의 Cochrane 정의는?;34주 이상 아기에서 생후 2시간 안에 시작한 분당 60회 초과의 tachypnea(빈호흡);A08 Recall
+TTN의 lung ultrasound findings(폐초음파 소견)은?;B-line이 많은 곳과 정상 A-line인 곳이 섞인다. pleural line(흉막선)이 고르고 lung consolidation(폐경화)가 없다.;A08 Recall
+double lung point가 보이지 않으면 TTN을 배제할 수 있나?;없다. Raimondi 2019에서는 TTN 아기의 47.6%에서만 보였다.;A08 Analysis
+TTN에 diuretic(이뇨제)를 쓰지 않는 이유는?;Cochrane의 연구 2개, 100명에서 효과가 없었다. 치료는 산소와 CPAP 같은 지지 요법이다.;A08 Application
+meconium(태변)이 폐를 해치는 네 가지 기전은?;airway obstruction(기도 폐쇄), surfactant 기능 상실, 염증, pulmonary hypertension(폐고혈압);A08 Recall
+meconium(태변)이 기도를 일부만 막으면 왜 pneumothorax(기흉)이 생기나?;inspiration(들숨)에 들어간 공기가 expiration(날숨)에 나오지 못해 갇힌다. 과팽창한 폐포가 터진다.;A08 Analysis
+meconium-stained amniotic fluid(태변 착색 양수)로 태어났지만 잘 우는 아기의 처치는?;흡인하지 않고 엄마와 피부를 맞대고 둔다(AHA/AAP 2025).;A08 Application
+meconium-stained amniotic fluid(태변 착색 양수)로 태어나 숨을 쉬지 않는 아기에게 먼저 할 일은?;positive pressure ventilation(양압환기). 일상적 tracheal suctioning(기관 흡인)은 ventilation(환기)를 늦춘다. correction(교정) 단계를 거쳐도 막힌 증거가 있을 때 기관 흡인을 고려한다.;A08 Application
+MAS에서 surfactant 투여가 줄인 결과와 줄이지 못한 결과는?;ECMO를 줄였다(RR 0.64). 사망은 차이가 없었다(RR 0.98).;A08 Analysis
+iNO의 starting dose(시작 용량)과 oxygenation(산소화)가 좋아지는 비율은?;20 ppm, 약 절반;A08 Recall
+폐간질기종(PIE)은 어디에 공기가 있는 상태이고 누구에게 잘 생기나?;lung interstitium(폐 간질)과 bronchial blood vessel(기관지혈관) 다발 둘레. positive pressure ventilation(양압환기)를 받는 extremely preterm infant(초미숙아)에게 잘 생긴다.;A08 Recall
+pneumothorax(기흉)의 lung ultrasound findings(폐초음파 소견) 세 가지는?;폐 미끄러짐 없음, B-line 없음, lung point;A08 Recall
+큰 pneumothorax(기흉)에서 lung point가 보이지 않는 이유는?;폐가 chest wall(흉벽)에 닿는 곳이 거의 없어 미끄러지는 곳과 멈춘 곳의 경계가 화면에 잡히지 않는다.;A08 Analysis
+transillumination(투과조명)이 거짓 음성이 되는 조건은?;두꺼운 chest wall(흉벽), 짙은 skin color(피부색), 어둡지 않은 방;A08 Recall
+ventilation(환기) 중인 아기가 갑자기 bradycardia(서맥)과 hypotension(저혈압)에 빠지고 tension pneumothorax(긴장성 기흉)이 의심되면?;X선을 기다리지 않고 바늘로 공기를 뺀 뒤 chest tube(흉관)을 준비한다.;A08 Application
+증상이 있는 pneumothorax(기흉)에서 needle aspiration(바늘 흡인)을 먼저 하면 chest tube(흉관)은 얼마나 줄었나?;6시간 안에 흉관을 넣은 비율이 55% 대 100%였다. 사망에 대한 우열은 확실하지 않다.;A08 Analysis

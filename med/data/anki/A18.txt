@@ -1,0 +1,20 @@
+cyanosis(청색증)은 무엇이 일정 수준을 넘어야 보이나?;deoxyhemoglobin(환원혈색소)의 절대 농도. 흔히 5 g/dL, 자료에 따라 3 g/dL를 기준으로 든다.;A18 Recall
+anemia(빈혈)이 있는 아기에서 cyanosis(청색증)이 늦게 보이는 이유는?;같은 saturation(포화도)에서도 deoxyhemoglobin(환원혈색소)의 절대 농도가 낮기 때문이다.;A18 Application
+HbF가 많으면 cyanosis(청색증)을 알아보기가 왜 늦어지나?;같은 PaO2에서 saturation(포화도)가 더 높다. PaO2가 40 mmHg보다 훨씬 낮아질 때까지 안 보일 수 있다.;A18 Application
+100% 산소를 주어도 고정된 right-to-left shunt(우좌 단락)에서 PaO2가 거의 오르지 않는 이유는?;단락된 피는 산소가 찬 폐포를 지나지 않기 때문이다.;A18 Recall
+hyperoxia test가 틀리는 두 방향의 예는?;TAPVR은 PaO2가 250 mmHg를 넘은 case report(증례)가 있다(위음성). PPHN은 cardiac structure(심장 구조)가 정상이어도 오르지 않는다(위양성).;A18 Analysis
+CDC가 드는 CCHD screening(선별)의 7개 target(표적)은?;TOF, D-TGA, tricuspid atresia(삼첨판폐쇄), pulmonary atresia(폐동맥폐쇄), CoA, HLHS, TAPVR;A18 Recall
+CCHD screening(선별)은 언제, 어디서, 어떤 조건에서 재나?;생후 24시간 이후(일찍 퇴원하면 직전), 오른손과 한쪽 발, FiO2 21%.;A18 Recall
+2025년 AAP 기준의 통과 조건은?;오른손과 발이 모두 95% 이상이고 차이가 3% 이하;A18 Recall
+2025년 AAP 개정에서 바뀐 두 가지는?;95% 기준이 어느 한 곳에서 두 곳 모두로 바뀌었다. 재검이 두 번에서 한 번으로 줄었다.;A18 Analysis
+CoA가 pulse oximetry screening(맥박산소 선별)을 통과하는 일이 많은 이유는?;arterial blood oxygen saturation(동맥혈 산소포화도)가 정상일 수 있다. sensitivity(민감도)가 21%까지 낮은 보고가 있다.;A18 Application
+ductus arteriosus(동맥관)이 pulmonary circulation(폐순환)을 맡는 lesion(병변)과 systemic circulation(전신순환)을 맡는 병변의 예는?;폐순환은 pulmonary atresia(폐동맥폐쇄)와 심한 TOF, 전신순환은 HLHS와 심한 CoA, IAA.;A18 Recall
+D-TGA에서 PGE1로도 oxygen saturation(산소포화도)가 낮으면 다음 처치는?;balloon(풍선) 심방중격절개술(BAS)로 심방에서 섞이게 한다.;A18 Application
+HLHS에서 SpO2 95%가 나쁜 신호일 수 있는 이유는?;피가 폐로 몰려 systemic blood flow(전신 혈류)가 줄었다는 뜻일 수 있다. 수술 전 목표는 75–85%다.;A18 Analysis
+폐쇄형 TAPVR의 근본 처치는?;emergency surgery(응급 수술). PGE1의 이득은 자료가 갈린다.;A18 Recall
+PGE1의 미국 라벨 starting dose(시작 용량)은?;0.05–0.1 mcg/kg/min venous continuous infusion(정맥 지속주입). 반응하면 최소 유효량으로 내린다.;A18 Recall
+PGE1 시작 때 가장 먼저 대비할 adverse effect(부작용)은?;apnea(무호흡)(10–12%). 2 kg 미만, infusion(주입) 첫 1시간에 많다.;A18 Recall
+PGE1의 효과를 systemic circulatory dependence lesion(전신순환 의존 병변)에서는 무엇으로 보나?;혈압, pulse(맥박), 소변, pH와 lactate. SpO2만 보지 않는다.;A18 Application
+큰 VSD의 heart failure(심부전)이 term infant(만삭아)에서 4–8주에 나타나는 이유는?;출생 뒤 PVR이 서서히 떨어지면서 left-to-right shunt(좌우 단락)이 늘기 때문이다.;A18 Analysis
+D-TGA에서 발의 SpO2가 오른손보다 높을 수 있는 이유는?;pulmonary artery(폐동맥)의 산소 많은 피가 ductus arteriosus(동맥관)을 지나 하체로 가기 때문이다(역차등 청색증).;A18 Analysis
+antenatal ultrasound(산전 초음파)의 네 방 cross-section(단면)이 정상이어도 놓칠 수 있는 lesion(병변)은?;TOF, D-TGA, CoA. outflow tract(유출로)와 대혈관 단면이 필요하다.;A18 Recall

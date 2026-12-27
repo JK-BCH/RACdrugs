@@ -1,0 +1,20 @@
+atherosclerotic lesion(죽상경화 병변)이 시작하는 vessel wall(혈관벽)의 층과 호발 부위는?;intima(내막). 큰 동맥의 굽은 곳과 갈라지는 곳에서 시작한다.;B14 Recall
+LDL이 endothelium(내피)를 건너는 주 경로는?;세포 사이가 아니라 caveolae를 이용한 transcytosis다. 정상 junction(이음부)는 LDL이 지나가기에 너무 좁다.;B14 Recall
+LDL transcytosis에 관여하는 수용체 세 가지는?;SR-B1, LDLR, ALK1. LDLR의 기여는 IL-1β가 있을 때 늘어난다.;B14 Recall
+들어온 LDL이 intima(내막)에 남는 이유는?;내막 proteoglycan이 apoB를 붙잡기 때문이다. 이것을 response-to-retention이라 한다.;B14 Application
+LDL이 원인이라는 근거를 하나가 아니라 여러 갈래로 묶는 이유는?;genetic study(유전 연구), prospective cohort(전향 코호트), Mendelian randomization, randomized study(무작위 연구)가 서로 다른 방식으로 confounding(교란)을 피하기 때문이다.;B14 Analysis
+lesion macrophage(병변 대식세포)가 늘어나는 주된 방식은?;local proliferation(국소 증식)이다. 고콜레스테롤 식이 마우스에서 aortic macrophage(대동맥 대식세포)의 92%가 4주 안에 BrdU 양성이었다.;B14 Recall
+사람 coronary plaque(관상동맥 플라크)에서 foam cell(거품세포)의 절반은 어디서 오나?;smooth muscle cell(평활근세포)다. 거품세포의 50%가 SMC 유래였고 CD68 양성 세포의 40%가 원래 SMC였다.;B14 Recall
+진행된 plaque(플라크)에서 efferocytosis가 실패하는 두 기전은?;CD47 같은 먹지 말라는 신호의 증가, 그리고 ADAM17이 MerTK를 잘라 내는 수용체 소실;B14 Analysis
+necrotic core(괴사핵)은 어떻게 만들어지나?;치우지 못한 세포가 이차 necrosis(괴사)에 빠지고 그 내용물이 쌓여 생긴다.;B14 Application
+OCT에서 얇은 피막 섬유죽종(TCFA)의 정의는?;lipid(지질)이 2사분면 이상이고 가장 얇은 피막이 65 µm 미만인 lesion(병변);B14 Recall
+plaque rupture(플라크 파열)과 얕은 침식을 tissue findings(조직 소견)으로 구별하면?;rupture(파열)은 얇은 피막과 큰 necrotic core(괴사핵)에 macrophage(대식세포)가 많다. 침식은 두꺼운 피막에 lipid(지질)이 적고 SMC와 기질이 많으며 neutrophil(호중구)가 는다.;B14 Analysis
+얕은 침식에서 endothelium(내피)가 떨어져 나가게 만드는 축은?;hyaluronan 조각이 내피 TLR2를 자극해 VE-cadherin을 줄이고 neutrophil(호중구)와 NET이 손상을 키운다.;B14 Analysis
+OCT 연구에서 ACS 원인의 분포는?;rupture(파열) 43.7%, 침식 31.0%, 석회결절 7.9%;B14 Recall
+전단율이 아주 높은 협착부에서 platelet aggregation(혈소판 응집)을 혼자서도 끌고 가는 binding(결합)은?;GPIb와 VWF. 5,000 s⁻¹을 넘으면 integrin activation(활성화) 없이도 aggregation(응집)이 일어난다.;B14 Application
+파열된 plaque(플라크)에서 coagulation(응고)가 시작되는 물질과 짝은?;necrotic core(괴사핵)의 tissue factor(조직인자)가 VIIa와 complex(복합체)를 이뤄 thrombin 생성을 시작한다.;B14 Recall
+arterial thrombus(동맥 혈전)과 venous thrombus(정맥 혈전)의 조성 차이는?;동맥은 fibrin(섬유소) 43.3%에 platelet(혈소판) 31.3%, 정맥은 섬유소 35.0%에 red blood cell(적혈구) 63.4%다.;B14 Recall
+CANTOS가 inflammatory hypothesis(염증 가설)에서 뜻하는 것은?;canakinumab이 lipid(지질)을 전혀 바꾸지 않고 사건을 줄였다. HR 0.85로 원리 증명이 되었지만 all-cause mortality(총사망)은 줄지 않았다.;B14 Analysis
+CIRT와 ZEUS가 서로 다른 이유로 음성인 까닭은?;CIRT의 methotrexate는 target cytokine(표적 사이토카인)을 아예 내리지 못했고, ZEUS의 ziltivekimab은 IL-6와 CRP를 크게 내렸는데도 사건이 줄지 않았다.;B14 Analysis
+CHIP 보유자의 심혈관 위험과 그 기전은?;coronary artery disease(관상동맥질환) 1.9배, 조기 myocardial infarction(심근경색) 4.0배. TET2 deficient macrophage(결손 대식세포)가 NLRP3로 IL-1β를 더 낸다.;B14 Recall
+aspirin 1차 예방이 2차 예방과 결론이 달라지는 이유는?;상대 효과는 비슷하지만 바탕 위험이 낮으면 이득의 절대값이 출혈의 절대값에 묻히기 때문이다.;B14 Analysis

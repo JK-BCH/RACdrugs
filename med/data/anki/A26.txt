@@ -1,0 +1,20 @@
+22주 survival rate(생존율)이 10.9%와 30.0%로 함께 나온다(미국 NICHD). 무엇이 다른가?;denominator(분모). 앞은 산 출생 전체(549명), 뒤는 적극 치료를 받은 아기(200명)다.;A26 Recall
+22–23주에서 병원 사이 survival rate(생존율) 차이의 78%를 설명한 것은?;적극 치료를 시작한 비율. 25–26주에서는 설명하지 못했다.;A26 Recall
+치료받은 22주 아기의 survival rate(생존율)을 모든 22주 아기에게 그대로 쓰면 안 되는 이유는?;상태가 좋은 아기를 골라 치료했을 수 있다. 치료받지 않은 아기의 결과를 대신하지 못한다.;A26 Analysis
+23주 분만을 앞둔 부모에게 CPS는 무엇을 의논하라고 하나?;집중치료와 완화 돌봄 둘 다. 추가 위험이 없는 25주부터는 집중치료를 권한다.;A26 Application
+부모에게 생존 숫자를 말하는 방법은?;denominator(분모)를 하나로 맞추고 "10명 중 6명"처럼 자연수로, 사는 쪽과 숨지는 쪽을 모두 말한다.;A26 Application
+23–27주에서 umbilical cord milking(탯줄 훑기)를 하지 않는 이유는?;심한 IVH가 많았다(22% 대 6%). 대신 60초 이상 지연한다.;A26 Recall
+첫 1시간이 끝날 때 admission temperature(입원 체온)의 목표는?;36.5–37.5 °C. 처치를 서두르느라 아기를 식히지 않는다.;A26 Recall
+생후 36시간의 23주 아기가 체중이 줄고 sodium(나트륨)이 152 mmol/L로 올랐다. 해석과 조치는?;물의 부족이다. humidity(습도)를 올리고 물을 늘린 뒤 몇 시간 안에 다시 잰다.;A26 Application
+높은 humidity(습도)의 이득과 해는?;물과 열의 손실을 줄이지만 감염이 늘 수 있다(RR 1.26). 피부가 자라면 내린다.;A26 Analysis
+very low birth weight infant(극소저체중아)에게 preventive insulin(예방 인슐린)을 하지 않는 이유는?;hypoglycemia(저혈당)이 늘었고(29% 대 17%) 28일 사망이 많았다.;A26 Recall
+뇌 보호 묶음의 adjusted odds ratio(보정 오즈비) 0.42를 머리 자세의 효과로 읽어도 되나?;안 된다. 여러 요소를 함께 바꾼 전후 비교이고 결과도 IVH·낭성 PVL·사망의 합이다.;A26 Analysis
+생후 14일에 apnea(무호흡)이 갑자기 늘고 배가 불렀다. 다음 조치는?;수유를 멈추고 배양, 배 사진, hemoglobin(혈색소)를 함께 확인한다. antibiotics(항생제)를 시작한다.;A26 Application
+23주 5일 live births(출생아)의 첫 ROP 검사는 언제인가?;생후 8주. PMA 31주와 생후 4주 가운데 늦은 때다.;A26 Application
+P가 낮고 PTH가 높고 TRP가 낮다. 무엇이 부족한가?;칼슘. 칼슘을 먼저 준다. 인만 주면 부갑상샘항진이 심해진다.;A26 Analysis
+preterm infant metabolic bone disease(미숙아 대사성 뼈질환)을 의심하는 P와 ALP 값은?;P 4 mg/dL 미만이 1–2주 넘게 이어지거나 ALP 600 IU/L 초과. ALP 하나로 정하지 않는다.;A26 Recall
+퇴원을 정하는 네 가지 생리적 maturation(성숙)은?;body temperature(체온) 유지, 호흡 조절, 호흡 안정, 먹기와 increase in body weight(체중 증가). 여기에 family(가족)의 준비를 더한다.;A26 Recall
+퇴원 전 caffeine을 끊고 며칠을 보나? 이유는?;5–7일. half-life(반감기)가 약 100시간이라 약이 오래 남는다.;A26 Recall
+카시트 검사에서 AAP와 CPS는 어떻게 다른가?;AAP는 37주 미만 모두에게 권해 왔고 CPS는 일상 검사를 권하지 않는다. 카시트 자체는 반드시 쓴다.;A26 Recall
+입원 중인 24주 live births(출생아)의 2개월 vaccination(접종)은 어느 나이로, 어떻게 하나?;생후 나이로 맞히고 48시간 동안 apnea(무호흡)을 살핀다.;A26 Application
+correction(교정) 5개월 전에 cerebral palsy high risk(뇌성마비 고위험)을 찾는 세 도구는?;만삭 MRI, 전신운동평가, Hammersmith neurologic examination(신경검사). high risk(고위험)이면 진단명을 기다리지 않고 재활을 시작한다.;A26 Recall

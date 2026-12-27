@@ -1,0 +1,20 @@
+BPD의 1988년 정의(Shennan)는?;36주 PMA에 산소를 쓴다. 2세까지의 비정상 respiratory findings(호흡기 소견)에 대한 positive predictive value(양성예측도)가 28일의 38%에서 63%로 올랐다.;A24 Recall
+2001년 NICHD 정의에서 36주에 중증이라고 부르는 기준은?;산소를 28일 이상 쓴 아기가 36주에 30% 이상의 산소나 positive pressure(양압)을 쓴다.;A24 Recall
+2019년 Jensen 정의의 세 등급은?;1등급은 NC 2 L/min 이하, 2등급은 NC 2 L/min 초과나 noninvasive positive pressure(비침습 양압), 3등급은 invasive ventilation(침습 환기)다. oxygen concentration(산소 농도)는 보지 않는다.;A24 Recall
+36주에 CPAP 21%인 아기를 1988, 2001, 2018, 2019로 분류하면?;차례로 아님, 중증, I, 2등급이다. 산소를 28일 이상 쓴 아기라는 전제다.;A24 Application
+36주에 NC 0.5 L/min 100%인 아기의 2018과 2019 등급은?;2018은 oxygen concentration(산소 농도)가 70%를 넘어 II, 2019는 flow rate(유량)이 2 L/min 이하라 1등급이다.;A24 Application
+논문마다 BPD 비율이 다를 때 먼저 확인할 것은?;정의의 연도와 denominator(분모)다. 같은 중국 자료에서 2001 정의는 51.1%, 2018과 2019는 37.0%였다.;A24 Analysis
+old BPD와 new BPD의 pathology(병리) 차이는?;old는 심한 airway injury(기도 손상)과 hyperinflation(과팽창)·fibrosis(섬유화)의 교대, new는 크고 단순한 폐포와 비정상 capillary(모세혈관)이다.;A24 Recall
+BPD 예측에서 첫날과 7일 이후에 가장 중요한 factor(인자)는(2011년 모형)?;첫날은 주수, 7일부터는 respiratory support(호흡지원)이다. C 통계량은 0.793에서 28일 0.854로 올랐다.;A24 Recall
+antenatal corticosteroids(산전 스테로이드)가 사망·BPD는 줄이고 BPD만은 줄이지 않는 까닭은?;사망이 줄어 합친 결과가 좋아진다. RR은 0.90(0.83–0.98)과 1.04(0.93–1.15)다.;A24 Analysis
+OPTIMIST-A를 LISA가 BPD를 줄였다는 증명으로 쓸 수 없는 까닭은?;primary outcome(1차 결과)인 사망·BPD는 43.6% 대 49.6%로 유의하지 않았다. 생존아 BPD 감소는 2차 결과다.;A24 Analysis
+vitamin(비타민) A의 경로에 따른 BPD 결과는?;intramuscular injection(근주)는 사망·BPD 55% 대 62%로 줄었다. 경장은 38% 대 38%로 같았다.;A24 Recall
+7일 전 dexamethasone을 쓰지 않는 까닭은?;BPD는 줄지만 cerebral palsy(뇌성마비)가 는다. RR 1.77(1.21–2.58)이다.;A24 Recall
+AAP 2022가 권하지 않는 dexamethasone 용량은?;하루 0.5 mg/kg 이상의 high dose(고용량)이다. 쓰기로 하면 부모와 함께 정하고 기록한다.;A24 Recall
+BPD 위험이 30%인 아기와 70%인 아기에서 steroid(스테로이드) 판단이 다른 까닭은?;위험 35% 미만에서는 사망·cerebral palsy(뇌성마비)가 늘고 65% 초과에서는 줄었다. 회귀 분석의 결과다.;A24 Application
+surfactant에 섞은 budesonide를 일상으로 쓰지 않는 까닭은?;큰 시험 PLUSS와 BiB에서 효과가 없었다. BiB에서는 hyperglycemia(고혈당)이 66.7% 대 49.8%로 많았다.;A24 Analysis
+굳어진 중증 BPD의 ventilation(환기) 설정은(2017년 전문가 의견)?;Vt 8–12 mL/kg, Ti 0.5–0.8초, 흔히 20회 미만, PEEP 6–8 cmH2O보다 높게. clinical trial(임상시험)의 근거는 없다.;A24 Application
+중증 BPD에서 따로 찾아야 할 세 phenotype(표현형)은?;lung parenchymal disease(폐실질 질환), pulmonary hypertension(폐고혈압), 큰기도 질환이다. 셋 다인 아기가 가장 많았고 여럿일수록 결과가 나빴다.;A24 Recall
+furosemide 뒤 compliance(유순도)가 좋아졌다. BPD를 치료한 증거인가?;아니다. 한 번 투여의 효과는 1시간이고 clinical outcome(임상 결과)의 근거가 부족하다. 목표와 중단 날짜를 정한다.;A24 Analysis
+중증 BPD의 nutritional target(영양 목표)와 추적 지표는?;review article(종설)은 하루 130–150 kcal/kg, 단백질 3.5–4 g/kg을 제시한다. 체중과 함께 길이를 잰다.;A24 Recall
+가정 산소를 정하는 1세 미만의 hypoxic criteria(저산소증 기준)은?;기록 시간의 5% 이상이 SpO2 90% 이하이거나 따로 잰 값 셋이 90% 이하다. 유지 목표는 이보다 높다.;A24 Application

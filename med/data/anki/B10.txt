@@ -1,0 +1,20 @@
+정상 상처 healing(치유)와 fibrosis(섬유화)는 myofibroblast(근섬유모세포)의 운명에서 어떻게 다른가?;정상에서는 세포자멸사하거나 비활성으로 돌아간다. 섬유화에서는 살아남아 기질을 계속 만든다.;B10 Recall
+현재 IPF의 onset(발병)을 설명하는 기본 생각은?;inheritance(유전) 소인이 있고 나이 든 사람의 alveolar epithelium(폐포 상피)가 반복해서 다치고 회복이 잘못된다.;B10 Recall
+fibrotic lung(섬유화 폐)의 transitional state epithelium(이행 상태 상피)를 마우스와 사람에서 각각 어떤 표지로 부르나?;마우스는 Krt8 양성 transitional state(이행 상태), 사람은 KRT5 음성/KRT17 양성(aberrant basaloid) 세포다.;B10 Recall
+사람 IPF 조직에 KRT17 양성 epithelium(상피)가 많다는 것만으로 원인이라고 말할 수 없는 이유는?;한 시점의 조직이라 원인과 결과를 가를 수 없다. 선택 제거로 fibrosis(섬유화)가 준 근거는 mouse data(마우스 자료)다.;B10 Analysis
+epithelium(상피)의 integrin αvβ6는 TGF-β를 어떻게 켜나?;잠복 단백 LAP에 붙어 그 자리에서 TGF-β를 활성화한다.;B10 Recall
+β6가 없는 마우스에 bleomycin을 주면 염증과 fibrosis(섬유화)는?;염증은 심하지만 섬유화는 막힌다. 두 과정이 따로 움직일 수 있다는 근거다.;B10 Application
+기질이 단단해지면 fibroblast(섬유모세포)에서 fibrosis(섬유화)가 스스로 이어지는 경로는?;YAP/TAZ가 핵으로 들어가 기질 합성과 수축을 늘리고 기질이 더 단단해진다.;B10 Application
+SPP1 양성 macrophage(대식세포)가 fibrosis(섬유화)에 충분하지 않다고 보는 근거는?;저절로 회복되는 LPS 손상과 사람의 비섬유화 lung disease(폐질환)에서도 비슷한 세포가 나왔다(King 2024).;B10 Analysis
+IPF에서 가장 강한 흔한 inheritance(유전) 소인은?;MUC5B 프로모터 variant(변이) rs35705950. 이형접합 OR은 연구에 따라 9.0과 5.45다.;B10 Recall
+MUC5B 위험 allele(대립유전자)는 risk of onset(발병 위험)과 생존에 각각 어떤 방향인가?;발병 위험은 높지만, 발병한 환자의 생존은 더 길었다는 retrospective data(후향 자료)가 있다.;B10 Analysis
+bleomycin 마우스에서 항섬유화 효과를 보려면 언제 치료를 시작하나?;acute inflammation(급성 염증)이 지난 뒤, 대체로 7일 이후. 그 전에 주면 항염증 효과와 구별되지 않는다.;B10 Application
+HRCT에서 UIP와 probable UIP를 가르는 소견은?;honeycombing(벌집). UIP에는 있고 probable UIP에는 없다. 둘 다 pleura(흉막) 아래와 폐 바닥 우세다.;B10 Recall
+honeycombing(벌집)과 중격옆 emphysema(폐기종)을 어떻게 가르나?;벌집은 대개 3–10 mm의 두꺼운 벽 낭이 모인다. 중격옆 폐기종은 대개 1 cm를 넘는 낭이 한 줄로 상엽에 많다.;B10 Application
+24주에 FVC 예측치가 5–10% 떨어진 IPF 환자의 의미는?;1년 안의 risk of death(사망 위험)이 2배를 넘었다. 검사 노력과 다른 원인도 함께 확인한다.;B10 Application
+PPF의 기준은?;IPF가 아닌 ILD에서 지난 1년 안에 증상 악화, 생리적 진행, 영상 진행 중 둘 이상이고 다른 설명이 없을 때.;B10 Recall
+PANTHER 시험에서 배운 것은?;prednisone, azathioprine, N-acetylcysteine 조합은 IPF에서 사망과 입원을 늘렸다. 유지 치료로 쓰지 않는다.;B10 Recall
+nintedanib와 pirfenidone의 효과를 환자에게 어떻게 설명하나?;FVC가 떨어지는 속도를 늦춘다. 이미 생긴 fibrosis(섬유화)를 되돌리지는 않는다.;B10 Application
+nerandomilast는 IPF에서 무엇을 보였고 무엇을 보이지 못했나?;primary outcome(1차 결과)인 52주 FVC 감소를 줄였다. acute exacerbation(급성 악화)·respiratory hospitalization(호흡기 입원)·사망의 composite outcome(복합 결과)는 줄지 않았다.;B10 Analysis
+새 BPD와 IPF의 구조 차이는?;새 BPD는 크고 단순한 폐포와 비정상 capillary(모세혈관)이 중심이다. IPF는 honeycombing(벌집)과 fibroblast focus(섬유모세포 병소)가 중심이다.;B10 Recall
+BPD에 성인 항섬유화 전략을 그대로 옮기기 어려운 이유는?;neonatal lung(신생아 폐)에서는 myofibroblast(근섬유모세포)가 septum(중격)을 만드는 정상 세포이기도 하다. 발달을 방해할 수 있다.;B10 Analysis

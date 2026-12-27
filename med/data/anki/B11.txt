@@ -1,0 +1,20 @@
+COPD를 확진하는 lung function criteria(폐기능 기준)은?;맞는 증상과 위험 노출이 있는 사람에서 bronchodilator(기관지확장제)를 쓴 뒤 FEV1/FVC가 0.7 미만이다.;B11 Recall
+GINA 2026과 ERS/ATS 2022의 reversibility criteria(가역성 기준)은 어떻게 다른가?;GINA는 12% 이상이면서 성인은 200 mL 이상, ERS/ATS는 예측치의 10%를 넘는 증가다. GINA는 과소진단이 는다며 새 기준을 받지 않았다.;B11 Recall
+38세 흡연자의 dilator(확장제) 후 FEV1/FVC가 0.68이다. 한 번의 값으로 COPD를 확진해도 되나?;안 된다. 0.6–0.8이면 다른 날 다시 잰다. 50세 미만이면 정상 lower limit, LLN(하한)과도 견줘 본다.;B11 Application
+airway epithelium(기도 상피)가 내는 2형 경보 물질 세 가지는?;TSLP, IL-33, IL-25다. dendritic cell(수지상세포)를 거쳐 Th2를 만들고 ILC2를 바로 자극한다.;B11 Recall
+Th2와 ILC2는 무엇이 같고 무엇이 다른가?;둘 다 GATA3를 쓰고 IL-5와 IL-13을 만든다. Th2는 antigen receptor(항원 수용체)로 켜지고 ILC2에는 항원 수용체가 없다.;B11 Recall
+IL-4, IL-5, IL-13의 주된 일을 하나씩 대라.;IL-4는 IgE로 antibody(항체) 종류 바꿈, IL-5는 eosinophil differentiation(호산구 분화)와 모집, IL-13은 increase in mucus(점액 증가)와 epithelial barrier(상피 장벽) 약화다.;B11 Recall
+asthma(천식)의 염증이 가라앉았는데 airflow limitation(기류 제한)이 남을 수 있는 이유는?;increase in smooth muscle(평활근 증가)와 epithelium(상피) 아래 fibrosis(섬유화) 같은 개형이 남는다. 벽이 두꺼우면 같은 수축에도 lumen(내강)이 더 좁아진다.;B11 Analysis
+asthma(천식)에서 SABA만 쓰는 치료를 권하지 않는 이유는?;수축만 풀고 염증을 그대로 둔다. GINA는 모든 환자에게 ICS가 든 치료를 권한다.;B11 Recall
+SYGMA 1에서 증상 조절과 severe exacerbation(중증 악화)의 결론은 어떻게 갈렸나?;조절이 잘된 주는 유지 ICS가 많았다(44.4% vs 34.4%). 중증 악화는 필요시 ICS-formoterol 0.07, 유지 ICS 0.09로 비슷했다.;B11 Analysis
+severe asthma(중증 천식)으로 의뢰된 환자에게 생물학적 formulation(제제)보다 먼저 확인할 것은?;inhalation(흡입) 방법, compliance(순응도), exacerbation(악화) 요인이다. 이를 바로잡고 high dose(고용량) ICS-LABA를 써도 조절되지 않아야 중증 천식이다.;B11 Application
+COPD에서 airflow(기류)가 막히는 세 가지 이유는?;소기도 질환, emphysema(폐기종)에 따른 elasticity(탄성)과 alveolar adhesion(폐포 부착)의 손실, mucus(점액) 과분비다. 섞인 비율은 사람마다 다르다.;B11 Recall
+McDonough 2011의 terminal bronchiole outcome(종말세기관지 결과)와 그 해석의 한계는?;GOLD 4에서 수가 72–89% 적었다. 소기도 손실이 emphysema(폐기종)보다 앞선다고 해석했지만 cross-section data(단면 자료)다.;B11 Analysis
+α1-antitrypsin deficiency(결핍)에서 간과 폐가 다치는 이유는 어떻게 다른가?;간은 잘못 접힌 Z형 단백이 쌓여서 다친다. 폐는 혈중 억제제가 모자라 elastase를 막지 못한다.;B11 Recall
+Lange 2015가 보인 COPD의 두 궤적은?;정상 정점에서 1년 53 mL씩 빨리 떨어지는 길과, 처음부터 낮고 27 mL씩 주는 길이다. 거의 반반이었다.;B11 Recall
+PRISm의 정의와 경과는?;dilator(확장제) 후 비는 0.7 이상인데 FEV1이 80% 미만이다. 약 20–30%가 폐쇄로 옮겨가고 정상으로 돌아가기도 한다.;B11 Recall
+GOLD E군이고 blood eosinophil(혈액 호산구)가 420이다. 첫 치료로 무엇을 고려하나?;LABA+LAMA에 ICS를 더한 3제다. 문턱은 300이고 LABA+ICS 2제는 권하지 않는다.;B11 Application
+asthma attack patient(천식 발작 환자)가 지쳐 보이는데 pCO2가 정상이다. 어떻게 읽나?;나쁜 신호다. 초기에는 hyperventilation(과환기)로 낮아야 한다. 정상이거나 오르면 호흡근이 지치는 중이다.;B11 Application
+흡연자가 COPD로 보이는데 asthma history(천식 병력)도 있다. 지속성 dilator(확장제)만 주면 안 되는 이유는?;asthma(천식)에서 ICS 없이 지속성 확장제만 쓰면 severe exacerbation(중증 악화)와 risk of death(사망 위험)이 있다. ICS가 든 치료를 한다.;B11 Application
+preterm adult(조산 성인)의 lung function(폐기능)이 "정점이 낮은 길"과 맞는다고 보는 근거는?;평균 21세에 이미 FEV1 z가 0.78, FEV1/FVC z가 0.74 낮고 FVC는 0.25만 낮다. 감소 속도는 자료가 갈린다.;B11 Analysis
+wheeze(천명)이 있는 BPD survivor(생존자)를 2형 asthma(천식)으로 단정하면 안 되는 이유는?;preterm infant(조산아)의 FeNO는 term infant(만삭아)와 비슷하고 염증은 대체로 호중구성이다. reversibility(가역성), FeNO, eosinophil(호산구)를 먼저 잰다.;B11 Application

@@ -1,0 +1,20 @@
+positive pressure ventilation(양압환기)는 venous return(정맥환류)를 왜 줄이나?;pleural pressure(흉막압)이 오르면 right atrial pressure(우심방압)이 올라 돌아오는 피가 준다. 혈량이 부족하면 더 크게 떨어진다.;B24 Recall
+systolic pressure(수축기압) 120 mmHg에서 pleural pressure(흉막압)이 −20일 때와 +10일 때 좌심실이 견디는 pressure difference(압력차)는?;140과 110 mmHg. 흉막압이 낮을수록 left ventricular afterload(좌심실 후부하)가 크다.;B24 Application
+lung volume(폐용적)과 PVR의 U자 관계에서 양쪽이 오르는 까닭은?;너무 작으면 폐포 바깥 혈관이 좁아지고 hypoxic vasoconstriction(저산소 혈관수축)이 온다. 너무 크면 alveolar wall capillary(폐포벽 모세혈관)이 늘어나고 눌린다.;B24 Recall
+PEEP을 올렸을 때 PVR은 오르나, 내리나?;폐에 달렸다. 허탈된 폐가 열리면 내리고, 열릴 곳이 없으면 hyperinflation(과팽창)으로 오른다.;B24 Analysis
+plateau pressure(고원압) 28, 총 PEEP 10 cmH2O이면 driving pressure(구동압)은?;18 cmH2O. ARDS에서 acute cor pulmonale(급성 폐성심)의 risk factor(위험인자)에 드는 값이다.;B24 Application
+acute cor pulmonale(급성 폐성심)의 echocardiographic criteria(심초음파 기준)은?;우심실/left ventricular end-diastolic(좌심실 이완기말) 면적비 >0.6과 septum(중격)의 이상 운동. 비가 1 이상이면 심한 ACP다.;B24 Recall
+ARDS에서 ACP의 risk factor(위험인자) 네 가지는?;pneumonia(폐렴), driving pressure(구동압) ≥18, PaO2/FiO2 <150, PaCO2 ≥48 mmHg.;B24 Recall
+plateau pressure(고원압)을 그대로 두고 PEEP을 올렸더니 산소는 좋아지고 cardiac output(심박출량)이 떨어졌다. 무엇을 의심하나?;Vt가 줄어 PaCO2가 올랐고 우심실이 커졌을 수 있다. blood gas(혈액가스)와 echocardiography(심초음파)를 본다.;B24 Analysis
+ARDS의 엎드린 자세는 언제, 얼마나 하나?;P/F <150일 때 16시간 이상. 우심실의 부담도 줄인다.;B24 Recall
+cardiogenic pulmonary edema(심인성 폐부종)의 NIV에서 death data(사망 자료)는 어떻게 다른가?;Cochrane은 RR 0.65(확실성 낮음), 3CPO는 9.5% 대 9.8%로 차이가 없었다. 증상과 intubation(삽관)은 줄었다.;B24 Analysis
+weaning-induced pulmonary edema(이탈 유발 폐부종)은 왜 생기나?;positive pressure(양압)을 떼면 venous return(정맥환류), left ventricular afterload(좌심실 후부하), 호흡 일이 한꺼번에 늘어 left ventricular filling pressure(좌심실 충만압)이 오른다.;B24 Recall
+SBT 중 혈압이 오르고 숨이 차다. E/e′도 올랐다. 다음은?;다시 ventilation(환기)를 연결하고 diuresis(이뇨)로 water(수분)을 뺀다. hypertension(고혈압)이 앞서면 vasodilator(혈관확장제)를 생각한다.;B24 Application
+최대 pulse pressure(맥압) 50, 최소 맥압 40 mmHg이면 pulse pressure variation(맥압변이)는?;(50 − 40) ÷ 45 × 100 = 22%.;B24 Application
+Vt 6 mL/kg에서 pulse pressure variation(맥압변이)가 낮다. 수액이 필요 없다고 해도 되나?;안 된다. 가짜 음성일 수 있다. Vt를 8 mL/kg으로 1분 올려 3.5%포인트 이상 느는지 본다.;B24 Analysis
+pulse pressure variation(맥압변이)가 큰데 우심실이 커져 있다. 어떻게 읽나?;가짜 양성일 수 있다. inspiration(흡기)마다 right ventricular afterload(우심실 후부하)가 오른 결과다. 수액보다 우심실을 먼저 본다.;B24 Analysis
+심한 pulmonary hypertension patient(폐고혈압 환자)의 intubation(삽관)이 위험한 세 가지 까닭은?;마취유도가 혈압을 내리고, positive pressure(양압)이 preload(전부하)를 줄이고, apnea(무호흡)의 hypoxia(저산소)와 hypercapnia(고탄산)이 PVR을 올린다.;B24 Recall
+pulmonary hypertension patient(폐고혈압 환자)를 꼭 삽관해야 한다. 유도 전에 무엇을 준비하나?;echocardiography(심초음파), norepinephrine 시작 또는 연결, etomidate, apnea oxygen(무호흡 산소) 공급. propofol은 피한다.;B24 Application
+HFOV로 폐를 여는 중 혈압이 떨어지고 산소가 다시 나빠졌다. 다음은?;hyperinflation(과팽창)을 의심한다. 압력을 더 올리지 않고 가슴사진을 보며 mean airway pressure(평균기도압)을 내린다.;B24 Application
+굳어진 심한 BPD에서 느린 속도를 쓰는 까닭은?;airway resistance(기도저항)이 높고 time constant(시간상수)가 길어 expiration(날숨)이 오래 걸린다. 빠르면 공기가 갇힌다.;B24 Recall
+Glenn 수술 뒤 산소가 낮다. 과환기하면 왜 나빠지나?;PaCO2가 내려가 cerebral blood flow(뇌혈류)가 줄고, superior vena cava(상대정맥)으로 폐에 가는 피도 줄기 때문이다.;B24 Analysis

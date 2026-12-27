@@ -1,0 +1,20 @@
+DAD의 급성기(삼출기)에 폐포에서 보이는 소견 세 가지는?;단백 많은 edema(부종), neutrophil(호중구), hyaline membrane(유리막). AT1이 벗겨져 basement membrane(기저막)이 드러난다.;B09 Recall
+초기 ARDS의 electron microscopy(전자현미경)에서 epithelium(상피)와 endothelium(내피)의 모습은 어떻게 다른가?;AT1은 군데군데 파괴된다. 내피는 대개 모양이 유지되지만 permeability(투과성)은 올라 있다.;B09 Analysis
+neutrophil(호중구)가 폐포로 건너오며 내는 물질 중 장벽을 다치게 하는 것은?;protease(단백분해효소), reactive oxygen species(활성산소), neutrophil extracellular trap, NET(호중구 세포외 덫);B09 Recall
+acute inflammation(급성 염증)에서 lipid mediator(지질 매개체)의 교체란?;초기의 leukotriene·prostaglandin에서 lipoxin으로 바뀌는 것. PGE2에 노출된 neutrophil(호중구)가 LTB4 대신 LXA4를 만들었다.;B09 Recall
+Rag-1 deficiency mouse(결핍 마우스)의 LPS lung injury(폐손상)은 정상 마우스와 무엇이 달랐나?;4일까지의 injury size(손상 크기)는 비슷했고 회복이 늦었다. Treg을 넣으면 해소가 정상으로 돌아왔다.;B09 Analysis
+ARDS가 cardiogenic edema(심인성 부종)보다 alveolar fluid(폐포액)이 느리게 빠지는 이유는?;epithelium(상피)가 벗겨지거나 ion transport protein(이온 이동 단백)이 고장 나서 Na+ absorption(흡수)가 떨어진다.;B09 Application
+AT2가 AT1으로 가는 네 단계는?;proliferation(증식), cell cycle(세포주기) 정지, transitional state(이행 상태)(KRT8 높음), AT1 differentiation(분화);B09 Recall
+AT2 regeneration(재생)에서 TGF-β가 필요한 단계와 꺼져야 하는 단계는?;cell cycle(세포주기) 정지에는 필요하고 AT1 differentiation(분화) 때는 꺼져야 한다.;B09 Analysis
+PATS, Krt8+ ADI, DATP의 공통점은?;손상 뒤 AT2와 AT1 사이에서 보이는 KRT8 높은 transitional state(이행 상태)를 부르는 이름들이다. 서로 많이 겹친다.;B09 Recall
+IL-1β가 짧을 때와 오래 남을 때 DATP에 미치는 영향은?;짧으면 DATP를 유도한다. 오래 남으면 DATP에서 멈춰 성숙한 AT1이 되지 못한다.;B09 Analysis
+ARDS autopsy(부검)에서 KRT8 높은 세포가 많다. fibrosis(섬유화)라고 말해도 되나?;안 된다. 14일 안에 숨진 ARDS에서는 섬유화 없이도 많았다. collagen(콜라겐), myofibroblast(근섬유모세포), 노화 표지를 함께 본다.;B09 Application
+BASC의 폐포 기여를 두고 2009년과 2019년 mouse study(마우스 연구)의 결론은?;2009년 Scgb1a1 추적은 기여를 찾지 못했다. 2019년 이중 marker tracing(표지 추적)은 AT1과 AT2를 만든다고 보고했다.;B09 Analysis
+손상 뒤 Notch가 계속 켜진 Krt5+ 세포는 어떻게 되나?;AT2·AT1로 가지 못하고 작은 honeycombing(벌집) 모양 낭으로 남는다.;B09 Recall
+늙은 마우스가 sepsis(패혈증) 뒤 lung endothelium(폐 내피)를 재생하지 못한 이유는?;endothelium(내피)에서 FoxM1을 켜지 못했다. 유전자 전달이나 decitabine으로 회복했다.;B09 Recall
+HIF-1α의 효과가 endothelium(내피)와 airway progenitor cell(기도 전구세포)에서 어떻게 다른가?;내피에서는 FoxM1을 통해 회복을 돕는다. 기도 전구세포에서는 Notch를 켜 Krt5+ 쪽으로 민다.;B09 Analysis
+섬유화형 fibroblast(섬유모세포)를 막은 마우스에서 얻은 것과 잃은 것은?;fibrosis(섬유화)는 없어졌지만 염증이 나빠졌다. 억제 시기가 중요하다.;B09 Application
+monocyte(단핵구)가 lung regeneration(폐 재생)을 돕는다는 mouse evidence(마우스 근거)는?;한쪽 폐를 뗀 뒤 최적의 재성장에 CCR2+ 단핵구와 bone marrow-derived macrophage(골수유래 대식세포)가 필요했다.;B09 Recall
+neonatal mouse hyperoxia(신생 마우스 고산소) 뒤 epithelial recovery(상피 회복)은 adult(성체)와 어떻게 다른가?;성체는 AT2가 AT1을 만든다. neonatal(신생)은 이 방향이 약하고 AT1이 AT2로 바뀌는 쪽이 두드러진다.;B09 Analysis
+LPS를 준 neonatal mouse(신생 마우스)에서 NF-κB를 막으면 염증은?;심해졌다. neonatal lung(신생 폐)에서는 NF-κB가 염증을 낮추는 일도 한다. adult outcome(성체 결과)를 그대로 옮기지 않는다.;B09 Application
+BASC 결과를 사람에 바로 옮기기 어려운 구조 차이는?;사람에는 respiratory bronchiole(호흡세기관지)와 RAS 세포가 있다. 마우스에는 호흡세기관지가 없다.;B09 Application

@@ -1,0 +1,20 @@
+τ의 3배가 지나면 폐는 몇 % 비워지나?;95%. 1τ에는 63%다.;A21 Recall
+BPD의 폐에 60회, Ti 0.50초를 걸었다. expiration(날숨) τ가 0.30초라면 무엇이 생기나?;expiratory time(날숨 시간) 0.50초가 3τ 0.90초보다 짧다. 공기가 갇힌다. ventilation rate(환기수)를 줄여 날숨을 늘린다.;A21 Analysis
+신생아의 흔한 목표 Vt와 minute ventilation(분당환기량)은?;Vt 4–6 mL/kg, 분당환기량 0.2–0.3 L/kg/분.;A21 Recall
+surfactant(표면활성제) 뒤 pressure-targeted ventilation(압력 목표 환기)의 PIP를 그대로 두면?;compliance(유순도)가 좋아져 Vt가 커진다. hyperinflation(과팽창)과 hypocapnia(저탄산)이 온다. PIP를 내리거나 VTV를 쓴다.;A21 Application
+VTV는 압력 제한 ventilation(환기)보다 무엇을 줄였나(코크란)?;사망 또는 36주 BPD, pneumothorax(기흉), hypocapnia(저탄산혈증), 3–4등급 IVH. 사망만 보면 차이가 확실하지 않다.;A21 Recall
+AC에서 이탈할 때 무엇을 낮추나?;PIP. ventilation rate(환기수)를 낮추면 백업 횟수만 바뀐다.;A21 Application
+pressure-targeted ventilation(압력 목표 환기)에서 PIP를 그대로 두고 PEEP만 올리면 PaCO2는?;오른다. ΔP가 줄어 Vt가 작아진다. MAP은 올라 PaO2는 좋아진다.;A21 Analysis
+MAP을 올리는 다섯 길은?;inspiratory flow rate(흡기 유량), PIP, Ti, PEEP, ventilation rate(환기수). review article(종설)은 PEEP을 가장 안전하고 효과적일 것으로 보았다.;A21 Recall
+surfactant(표면활성제) 뒤 FiO2는 내려가는데 PaCO2가 오르고 혈압이 떨어진다. 먼저 의심할 것은?;hyperinflation(과팽창). dead space(사강)이 늘고 venous return(정맥 환류)가 준다. 압력을 내린다.;A21 Analysis
+HFOV에서 oxygenation(산소화)와 CO2 제거의 손잡이는?;산소화는 CDP(MAP)와 FiO2, CO2 제거는 진폭과 frequency(주파수).;A21 Recall
+VG 없는 HFOV에서 PaCO2가 높다. 진폭을 올려도 모자라면 frequency(주파수)를 어떻게 하나?;내린다. 진동 volume, VO(용적)이 커져 DCO2 = VO² × f가 는다. VG가 있으면 반대로 올린다.;A21 Application
+고식적 ventilation(환기)에서 HFOV로 바꿀 때 첫 MAP은?;앞의 MAP보다 1–3 cmH2O 위. 유럽 review article(종설)은 2 mbar 위라고 적었다.;A21 Recall
+신생아 모세혈 가스로 판단하면 안 되는 것은?;PO2로 보는 oxygenation(산소화). pH와 PCO2는 perfusion(관류)가 좋으면 쓸 수 있다.;A21 Recall
+pH 7.20, PaCO2 38, HCO3 14다. PaCO2가 정상이니 ventilation(환기)는 충분한가?;아니다. 예상 PaCO2는 29쯤이다. metabolic acidosis(대사성 산증)에 ventilation deficiency(환기 부족)이 겹쳤다.;A21 Analysis
+ventilation(환기) 중인 미숙아에서 유럽 지침의 PaCO2 lower limit(하한)과 weaning(이탈) 중 pH 기준은?;PaCO2 35 mmHg 미만을 피한다. pH가 7.22를 넘으면 가벼운 hypercapnia(고탄산)을 받아들인다.;A21 Recall
+PHELBI에서 높은 PaCO2 목표는 사망 또는 BPD를 줄였나?;아니다. 36% 대 30%(p = 0.18)였고 interim analysis(중간분석) 뒤 중단했다.;A21 Recall
+ventilation(환기) 중 갑자기 나빠졌다. DOPE의 네 가지와 첫 동작은?;weaning(이탈), 막힘, pneumothorax(기흉), 장비. 먼저 기계를 떼고 손으로 환기하며 가슴을 본다.;A21 Application
+VG에서 PIP가 높지 않은데 expiration(날숨) Vt가 0에 가깝고 가슴이 멈췄다. 관 막힘을 배제할 수 있나?;없다. 벤치 실험에서 한 기기는 완전히 막혔을 때 PIP를 최고값과 PEEP의 중간쯤에 두었다.;A21 Analysis
+extubation(발관)을 앞둔 미숙아에게 먼저 주는 약과 용량은?;caffeine(카페인). 부하 20 mg/kg, 유지 5–10 mg/kg/일. 메틸잔틴은 1주 안의 extubation failure(발관 실패)를 줄였다(위험비 0.48).;A21 Application
+SBT를 통과했으니 extubation(발관)이 성공한다고 말할 수 있나?;없다. 5분 시험의 sensitivity(민감도)는 96%지만 specificity(특이도)는 22%로, 실패할 아기를 잘 가려내지 못한다.;A21 Analysis

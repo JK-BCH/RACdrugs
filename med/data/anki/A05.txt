@@ -1,0 +1,20 @@
+very low birth weight infant(극소저체중아)에게 amino acid(아미노산)을 일찍 주면 무엇이 좋아지는가(Cochrane 2013)?;nitrogen(질소) 균형이 양이 된다. 단백질이 쌓인다는 뜻이고, 사망이나 발달의 이득을 보인 것은 아니다.;A05 Recall
+preterm infant(조산아) PN의 에너지 권고 범위(2일째부터, ESPGHAN 2018)는?;90–120 kcal/kg/일. 첫날은 45–55 kcal/kg/일;A05 Recall
+preterm infant(조산아) EN의 에너지와 protein recommendation(단백질 권고)(ESPGHAN 2022)는?;115–140 kcal/kg/일, 단백질 3.5–4.0 g/kg/일;A05 Recall
+EN의 caloric target(열량 목표)가 PN보다 큰 이유는?;먹은 것이 모두 흡수되지 않고, 소화와 새 tissue synthesis(조직 합성)에도 에너지가 든다.;A05 Analysis
+10% glucose(포도당)을 80 mL/kg/일로 주면 GIR은?;5.6 mg/kg/분 (80 × 10 × 10 ÷ 1,440);A05 Application
+amino acid(아미노산)을 올린 extremely low birth weight infant(초극소저체중아)에서 인이 떨어졌다. 기전과 대응은?;세포가 자라며 인을 끌어들인다. 인을 일찍 충분히 주고 자주 잰다.;A05 Application
+강화하지 않은 breast milk(모유)로 protein recommendation(단백질 권고)를 못 채우는 이유는?;단백질 1.2 g/dL 모유 160 mL/kg/일은 1.9 g/kg/일이다. 권고 3.5–4.0의 절반쯤이다.;A05 Analysis
+breast milk(모유) 강화의 확인된 이득은(Cochrane 2020)?;입원 중 체중(하루 +1.76 g/kg), 키, head circumference(머리둘레)의 성장. 퇴원 뒤의 이득은 증거가 모자란다.;A05 Recall
+donor human milk(기증모유)와 formula(분유)를 비교하면 무엇이 다른가?;NEC가 준다(RR 0.53). increase in body weight(체중 증가)는 느리고 cognitive score(인지 점수)는 같다.;A05 Recall
+enteral nutrition(장관영양)을 천천히 늘리면 NEC가 주는가?;줄지 않았다(RR 1.06, 0.83–1.37). 느린 증량은 하루 15–24, 빠른 증량은 30–40 mL/kg이다.;A05 Analysis
+점진적 증량의 시작을 미루면 무엇이 늘었나?;침습성 감염(RR 1.44). NEC는 뚜렷한 차이가 없었다.;A05 Recall
+Fenton 3판을 쓰자 같은 집단의 small for gestational age infant(부당경량아)가 12.0%에서 23.0%가 되었다. 어떻게 읽나?;아기가 아니라 도표가 바뀐 것이다. 연구마다 몇 판인지 확인한다.;A05 Analysis
+빨리 자란 extremely low birth weight infant(초극소저체중아)의 발달이 좋았다는 2006년 연구의 한계는?;observational study(관찰연구)다. 덜 아픈 아기가 잘 자라고 발달도 좋았을 수 있다.;A05 Analysis
+정상 신생아의 blood glucose(혈당)이 첫 몇 시간에 낮은 기전은?;낮은 glucose(포도당)에서도 insulin(인슐린)이 나오는 fetal period(태아기)의 문턱이 며칠 남는다.;A05 Recall
+AAP가 증상 없는 위험군에 정하는 재검·intravenous therapy criteria(정맥 치료 기준)은?;생후 0–4시간 25 mg/dL 미만, 4–24시간 35 mg/dL 미만. 수유하고 다시 재어도 낮으면 intravenous glucose(정맥 포도당);A05 Recall
+PES가 high-risk neonate(고위험 신생아)에서 유지하라는 blood glucose(혈당)은?;48시간까지 50 mg/dL 초과, 그 뒤 60 mg/dL 초과. congenital hypoglycemia disease(선천 저혈당 질환)이 의심되면 70 초과;A05 Recall
+AAP와 PES의 숫자가 다른 이유는?;AAP는 첫 24시간의 이행기를, PES는 48시간 뒤에도 남는 병을 겨눈다. 묻는 것이 다르다.;A05 Analysis
+생후 10시간 아기가 늘어지고 blood glucose(혈당)이 28 mg/dL다. 첫 처치는?;10% glucose(포도당) 2 mL/kg(200 mg/kg)을 intravenously(정맥으로) 주고 이어서 persistence(지속) 주입한다. specimen(검체)는 보내되 기다리지 않는다.;A05 Application
+첫날 GIR이 8 mg/kg/분을 넘어야 blood glucose(혈당)이 유지된다. 의심할 것은?;hyperinsulinism(고인슐린혈증). 혈당이 낮은 순간의 specimen(검체)로 insulin(인슐린), ketone(케톤), free fatty acid(유리지방산)을 잰다.;A05 Application
+very low birth weight infant(극소저체중아)에게 insulin(인슐린)을 미리 준 NIRTURE 시험의 결과는?;hyperglycemia(고혈당)은 줄고(21%와 33%) hypoglycemia(저혈당)은 늘었다(29%와 17%). 28일 사망은 insulin group(인슐린 군)에서 더 많았다.;A05 Recall
